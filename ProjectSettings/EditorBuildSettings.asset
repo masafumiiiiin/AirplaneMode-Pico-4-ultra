@@ -1,0 +1,14 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/AirplaneMode/Scenes/Stage12_FlightSelectionUI.unity
+    guid: b2485683c6ce99b4889578e245d12a32
+  m_configObjects:
+    Unity.XR.PXR.Settings: {fileID: 11400000, guid: 42f5c2fb77a4e7b48af4646c004cfad8, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 88b16873d5d95af4391b0fb59ae3898c, type: 2}
