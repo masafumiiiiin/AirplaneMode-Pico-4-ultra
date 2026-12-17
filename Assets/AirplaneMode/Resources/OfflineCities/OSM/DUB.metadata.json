@@ -1,0 +1,24 @@
+{
+  "airportId": "DUB",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/DUB",
+  "longitude": -6.262121,
+  "latitude": 53.428713,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "3afbd30bd4a2a7fde0629d938a22180a778c9665232b910eddd66f0da79512bb",
+  "meshSha256": "55725b656eccc2153e5e0a2261a4a2e1c93d71e840011d26d577400d1c5a5729",
+  "bytes": 26339216,
+  "chunks": 592,
+  "triangles": 731513,
+  "stats": {
+    "building_polygons": 56550,
+    "assumed_9m": 46351,
+    "courtyards": 56,
+    "levels_times_3m": 10118,
+    "height_tag": 81,
+    "invalid_min_height_reset": 1
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

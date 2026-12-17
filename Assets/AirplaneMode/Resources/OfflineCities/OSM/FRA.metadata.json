@@ -1,0 +1,25 @@
+{
+  "airportId": "FRA",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/FRA",
+  "longitude": 8.55835,
+  "latitude": 50.026706,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "38a4719015d92f9185c58bbd7816893df5ad5d4d3467d39c297a79a7bdbcbe2c",
+  "plateauMaskSha256": null,
+  "meshSha256": "d9d8e381752b1e33b07c72396b11b877036cba79fda0a1aa4ea81a9d8059696c",
+  "bytes": 6350368,
+  "chunks": 350,
+  "triangles": 176321,
+  "stats": {
+    "building_polygons": 11483,
+    "levels_times_3m": 2264,
+    "courtyards": 45,
+    "assumed_9m": 9162,
+    "height_tag": 57,
+    "invalid_min_height_reset": 1
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

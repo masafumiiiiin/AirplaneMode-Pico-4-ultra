@@ -1,0 +1,24 @@
+{
+  "airportId": "EZE",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/EZE",
+  "longitude": -58.5358,
+  "latitude": -34.8222,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "9f7293ae2bb53234fd73ee6c763c979c8a8790ac7142a37a350ebb4f8d8d40e8",
+  "plateauMaskSha256": null,
+  "meshSha256": "d69a3d3171607cf64745cbfe47194d968a932e278f3ded72eaead4c915a5d145",
+  "bytes": 803020,
+  "chunks": 251,
+  "triangles": 22250,
+  "stats": {
+    "building_polygons": 1507,
+    "levels_times_3m": 55,
+    "courtyards": 2,
+    "assumed_9m": 1448,
+    "height_tag": 4
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

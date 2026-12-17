@@ -1,0 +1,24 @@
+{
+  "airportId": "EVN",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/EVN",
+  "longitude": 44.397887,
+  "latitude": 40.148941,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "7b7ee4602bb9b2248bd1c6e8573b69cc79ded0bfb4d52b52c292dd60a1dd5bbd",
+  "plateauMaskSha256": null,
+  "meshSha256": "c3ea3a4453672b7b30db9c2c643caac54dba14061b387f322872fb65d90d5f51",
+  "bytes": 7537044,
+  "chunks": 540,
+  "triangles": 209242,
+  "stats": {
+    "building_polygons": 17572,
+    "levels_times_3m": 1714,
+    "courtyards": 15,
+    "assumed_9m": 15812,
+    "height_tag": 46
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

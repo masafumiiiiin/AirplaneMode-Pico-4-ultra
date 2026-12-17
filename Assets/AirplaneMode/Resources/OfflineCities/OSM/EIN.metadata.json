@@ -1,0 +1,24 @@
+{
+  "airportId": "EIN",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/EIN",
+  "longitude": 5.37452983856,
+  "latitude": 51.4500999451,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "b33682e7145eaa91379bfe50c33317347e5c05972c4dc8605c961074d0952670",
+  "plateauMaskSha256": null,
+  "meshSha256": "99065cea9157f5dcf94e134672004d34396459970e7a7cd57092355abdb6779a",
+  "bytes": 36093136,
+  "chunks": 512,
+  "triangles": 1002473,
+  "stats": {
+    "building_polygons": 49465,
+    "levels_times_3m": 3207,
+    "courtyards": 62,
+    "assumed_9m": 46256,
+    "height_tag": 2
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

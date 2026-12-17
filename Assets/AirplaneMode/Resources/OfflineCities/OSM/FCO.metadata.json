@@ -1,0 +1,25 @@
+{
+  "airportId": "FCO",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/FCO",
+  "longitude": 12.251998,
+  "latitude": 41.804532,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "9ab1bd888c8d8847b2aee313797b749ef1072d513b5d5405fd7ce2468b370633",
+  "plateauMaskSha256": null,
+  "meshSha256": "d140b75536bba64235f653657ce1d3bab0475521b6cfaee0822b2ac0512c0bc9",
+  "bytes": 4475264,
+  "chunks": 421,
+  "triangles": 124219,
+  "stats": {
+    "building_polygons": 7183,
+    "assumed_9m": 6575,
+    "courtyards": 30,
+    "height_tag": 409,
+    "levels_times_3m": 199,
+    "invalid_min_height_reset": 2
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}
