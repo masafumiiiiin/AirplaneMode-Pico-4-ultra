@@ -1,0 +1,12 @@
+{
+  "airportId": "BER",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/BER/Ground",
+  "tileCount": 9,
+  "buildingObjects": 8957,
+  "chunks": 405,
+  "colouredVertices": 420840,
+  "sourceMeshSha256": "4feb1f85d5c028e07d052eebb361264454bd84a40ef46c6664754818d5ff464f",
+  "colourSha256": "e128e3d91ad431a57cfdc7afd28981f9749449284b5cf0b8a5cd8b78616dacc9",
+  "bytes": 1685024
+}

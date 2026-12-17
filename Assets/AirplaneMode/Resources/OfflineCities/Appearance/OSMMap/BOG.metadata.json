@@ -1,0 +1,12 @@
+{
+  "airportId": "BOG",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/BOG/Ground",
+  "tileCount": 9,
+  "buildingObjects": 5662,
+  "chunks": 502,
+  "colouredVertices": 258210,
+  "sourceMeshSha256": "6f224d8de0682dc0014edf6b03412bba4b90310344c07dfe5012c61ffff08d1a",
+  "colourSha256": "66abf6f09cd673b1040fd7bc5c87d3711b273c9072db29486e982bcc30b09812",
+  "bytes": 1034892
+}

@@ -1,0 +1,12 @@
+{
+  "airportId": "NRT",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/NRT/Ground",
+  "tileCount": 121,
+  "buildingObjects": 4266,
+  "chunks": 433,
+  "colouredVertices": 190905,
+  "sourceMeshSha256": "97104ba3af3ddc985f61e84f09bc03b7b8cb4ace5dfbc9eaf78ddb495beed1b2",
+  "colourSha256": "7ea5f420de552354f94a056147d37c11614abb3e9cb931f1e501ed9ca35378b0",
+  "bytes": 765396
+}

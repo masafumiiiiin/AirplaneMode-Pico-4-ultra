@@ -1,0 +1,12 @@
+{
+  "airportId": "BNE",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/BNE/Ground",
+  "tileCount": 9,
+  "buildingObjects": 2595,
+  "chunks": 300,
+  "colouredVertices": 204237,
+  "sourceMeshSha256": "1ced502e6b20247a6d39722aacbd96d644c4e49784451d464ec3164bb73573bd",
+  "colourSha256": "9f292bc09b4434737e082f2263d9990919cb9f0874bb3b391c6d12776cab2a7e",
+  "bytes": 818192
+}

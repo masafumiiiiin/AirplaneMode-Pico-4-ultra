@@ -1,0 +1,12 @@
+{
+  "airportId": "ADD",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/ADD/Ground",
+  "tileCount": 9,
+  "buildingObjects": 8698,
+  "chunks": 474,
+  "colouredVertices": 395919,
+  "sourceMeshSha256": "96e2d3490800129b43f630c844afd2ada2da163523df73d1edd366122ad87317",
+  "colourSha256": "6ea6ab180132f6ff2f01b55890650e6618c91c87b25d7516969f29b1a8377993",
+  "bytes": 1585616
+}

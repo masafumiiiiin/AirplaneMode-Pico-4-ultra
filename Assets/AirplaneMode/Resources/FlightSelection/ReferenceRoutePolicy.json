@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "excludedAirportIds": [
+    "ATH",
+    "BOS",
+    "BRU",
+    "CTS",
+    "DEL",
+    "HEL",
+    "HIJ"
+  ],
+  "reason": "Explicit user airport exclusions and user-requested removal after unsuccessful bounded acquisition. Raw observations and personal journeys are retained.",
+  "acquisitionExclusions": [
+    {
+      "airportId": "CTS",
+      "reason": "HTTP 502 after full and buildings-only attempts; removed from active recommendations per user instruction, not proof of absent map data",
+      "date": "2026-12-14"
+    },
+    {
+      "airportId": "DEL",
+      "reason": "HTTP 502 after full and buildings-only attempts; removed from active recommendations per user instruction, not proof of absent map data",
+      "date": "2026-12-14"
+    },
+    {
+      "airportId": "ATH",
+      "reason": "HTTP 502 after full and buildings-only attempts; removed from active recommendations per user instruction, not proof of absent map data",
+      "date": "2026-12-14"
+    },
+    {
+      "airportId": "BOS",
+      "reason": "HTTP502 after full and buildings-only attempts; active recommendation exclusion requested by user; not proof of absent physical scenery",
+      "date": "2026-12-14"
+    },
+    {
+      "airportId": "HEL",
+      "reason": "HTTP502 after full and buildings-only attempts; active recommendation exclusion requested by user; not proof of absent physical scenery",
+      "date": "2026-12-14"
+    },
+    {
+      "airportId": "BRU",
+      "reason": "HTTP502 after full and buildings-only attempts; active recommendation exclusion requested by user; not proof of absent physical scenery",
+      "date": "2026-12-14"
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+﻿scope,key,en,zh,legacy_zh
+Scene,AIRPLANE MODE,AIRPLANE MODE,AIRPLANE MODE,飞行模式
+Scene,Focus Flight,Focus MODE,专注模式,专注航班
+Scene,Destination Journey,Destination MODE,目的地模式,目的地航程
+Scene,FOCUS FLIGHT    >,FOCUS MODE    >,专注模式  ›,专注航班  ›
+Scene,DESTINATION  >,DESTINATION MODE >,目的地模式  ›,目的地航程  ›
+Scene,RESUME  >,RESUME  >,继续航程  ›,继续航程  ›
+Scene,Set focus time,Set focus time,设置专注时长,设置专注时长
+Scene,QUICK SELECT,QUICK SELECT,快速选择,快速选择
+Scene,FIND FLIGHTS,FIND FLIGHTS,查找航班,查找航班
+Scene,Search flights,Search flights,搜索航班,搜索航班
+Scene,Session time,Session time,本次专注时长,本次专注时长
+Scene,Flight duration,Flight duration,航班时长,航班时长
+Scene,APPLY TIME,APPLY TIME,确认时长,确认时长
+Scene,EDIT TIME,EDIT TIME,调整时长,调整时长
+Scene,Places,Places,地点,地点
+Scene,H,H,H,时
+Scene,M,M,M,分
+Scene,FLIGHT RECOMMENDATIONS,FLIGHT RECOMMENDATIONS,推荐航班,推荐航班
+Scene,Best match,Best match,最佳匹配,最佳匹配
+Scene,Any origin,Any origin,任意出发地,任意出发地
+Scene,Best match (time),Best match,最佳匹配,最佳匹配（时间）
+Scene,Distance ↓,Distance ↓,距离 ↓,航程距离 ↓
+Scene,Region preferences,Preferences,偏好,地点偏好
+Scene,DEMO DATA,DEMO DATA,演示数据,演示数据
+Scene,Choose origin,Choose origin,选择出发地,选择出发地
+Scene,Choose a route,Choose a route,选择航线,选择航线
+Scene,Confirm departure,Confirm departure,确认,确认出发地
+Scene,CHOOSE DEPARTURE,CHOOSE DEPARTURE,选择出发地,
+Scene,ADD,+,+,添加
+Scene,No matching flights. Adjust your focus time or filters and search again.,No matching flights. Adjust your focus time or filters and search again.,未找到合适的航班。请调整专注时长或筛选条件后重新搜索。,
+Scene,No verified routes available,No verified routes available,暂无已核实航线,暂无已核实航线
+Scene,Asia,Asia,亚洲,亚洲
+Scene,Europe,Europe,欧洲,欧洲
+Scene,Americas,Americas,美洲,美洲
+Scene,Oceania,Oceania,大洋洲,大洋洲
+Scene,Africa,Africa,非洲,非洲
+Scene,City,City,城市,城市
+Scene,Destination,Destination,目的地,目的地
+Scene,DESTINATIONS,DESTINATIONS,目的地,
+Scene,Search city or country,Search city or country,搜索城市或国家,搜索城市或国家
+Scene,Search departure city,Search departure city,搜索出发城市,搜索出发城市
+Scene,All durations,All durations,不限时长,不限时长
+Scene,Any,Any,不限,不限
+Scene,Retry,Retry,重试,重试
+Scene,Reset,Reset,重置,重置
+Scene,Clear,Clear,清除,清除
+Scene,OK,OK,确定,确定
+Scene,CONTINUE  ›,CONTINUE  ›,继续  ›,继续  ›
+Scene,CONTINUE ›,CONTINUE ›,继续 ›,继续 ›
+Scene,JOURNEY CONFIRMATION,JOURNEY CONFIRMATION,航程确认,航程确认
+Scene,DESTINATION JOURNEY,DESTINATION JOURNEY,目的地航程,
+Scene,YOUR FOCUS FLIGHT,YOUR FOCUS FLIGHT,本次专注航班,本次专注航班
+Scene,RESUME JOURNEY,RESUME JOURNEY,继续航程,继续航程
+Scene,UNFINISHED JOURNEYS,UNFINISHED JOURNEYS,未完成航程,未完成航程
+Scene,→   Continue your journey      ›,→   Continue your journey      ›,→   继续航程      ›,→   继续航程      ›
+Scene,End journey,End journey,终止航程,终止航程
+Scene,Ready to focus?,Ready to focus?,准备开始？,准备开始专注？
+Scene,THIS FOCUS SESSION,THIS FOCUS SESSION,本次专注,本次专注
+Scene,Reference journey,Reference journey,参考航程,参考航程
+Scene,After this session,After this session,本次结束后,本次结束后
+Scene,Already completed,Already completed,已完成,已完成
+Scene,You will arrive when this focus session ends.,You will arrive when this focus session ends.,本次自习结束时抵达。,本次自习结束时抵达。
+Scene,Journey data could not be read or saved. Please retry.,Journey data could not be read or saved. Please retry.,无法读取或保存航程，请重试。,无法读取或保存航程，请重试。
+Scene,Could not start this journey. Please try again.,Could not start this journey. Please try again.,无法开始本次航程，请重试。,无法开始本次航程，请重试。
+Scene,Adapted simulation,Adapted simulation,已适配模拟航程,已适配模拟航程
+Scene,Simulated journey adapted to your focus time,Simulated journey adapted to your focus time,模拟航程已按专注时长调整,模拟航程已按专注时长调整
+Scene,Continue your journey later,Continue your journey later,可稍后继续航程,可稍后继续航程
+Scene,Resume saved journey,Resume saved journey,继续已保存航程,继续已保存航程
+Scene,Pending verification,Pending verification,待核实,待核实
+Scene,No unfinished journeys,No unfinished journeys,没有未完成航程,没有未完成航程
+Scene,Needs source verification,Needs source verification,待核实数据来源,待核实数据来源
+Scene,Legacy record retained,Legacy record retained,已保留旧版记录,已保留旧版记录
+Scene,Next page,Next,下一页,下一页
+Scene,Previous page,Previous,上一页,上一页
+Scene,START FOCUS,START FOCUS,开始专注,开始专注
+Scene,‹  Change plan,‹  Change plan,‹  更改计划,‹  更改计划
+Scene,Home Airport · Last arrival · Previously visited,Home Airport · Last arrival · Previously visited,常用机场 · 上次抵达 · 曾到访,常用机场 · 上次抵达 · 曾到访
+Scene,Save departure preference,Save departure preference,保存出发偏好,保存出发偏好
+Scene,Room scan,Room scan,扫描房间,扫描房间
+Scene,SCAN ROOM,SCAN ROOM,开始扫描,开始扫描
+Scene,USE VIRTUAL DESK,USE VIRTUAL DESK,使用虚拟桌面,使用虚拟桌面
+Scene,CONFIRM,CONFIRM,确认,确认
+Scene,Waiting for a desk...,Waiting for a desk...,正在等待桌面…,正在等待桌面…
+Scene,PICO Room Capture  /  Desk candidate  /  Confirm,PICO Room Capture  /  Desk candidate  /  Confirm,PICO 房间扫描  /  桌面候选  /  确认,PICO 房间扫描  /  桌面候选  /  确认
+Scene,Detected desk,Detected desk,真实桌面,真实桌面
+Scene,Virtual desk,Virtual desk,虚拟桌面,虚拟桌面
+Scene,Desk not detected,Desk not detected,桌面未识别,桌面未识别
+Scene,Floor,Floor,地板,地板
+Scene,Floor not detected,Floor not detected,待识别地板,待识别地板
+Scene,Insufficient space,Insufficient space,空间不足,空间不足
+Scene,Confirmed,Confirmed,已确认,已确认
+Scene,Awaiting confirmation,Awaiting confirmation,待确认,待确认
+Scene,In-flight focus,In-flight focus,飞行专注,飞行专注
+Scene,Pause focus,Pause focus,暂停专注,暂停专注
+Scene,Paused,Paused,已暂停,已暂停
+Scene,MR window,MR window,MR 舷窗,MR 舷窗
+Scene,Unselected route,Unselected route,未选航线,未选航线
+Scene,No meal,No meal,无餐食,无餐食
+Scene,Meal not scheduled,Meal not scheduled,机餐待排程,机餐待排程
+Scene,Meal delivered,Meal delivered,机餐已送达,机餐已送达
+Scene,Focus session complete · Saving arrival,Focus session complete · Saving arrival,本次专注时段完成 · 正在保存抵达记录,本次专注时段完成 · 正在保存抵达记录
+Scene,Flight changed. Check in and print a new pass.,Flight changed. Check in and print a new pass.,航程已变更，请重新值机并出票,
+Scene,Scan your simulated boarding pass first.,Scan your simulated boarding pass first.,请先完成本次模拟登机牌验票,请先完成本次模拟登机牌验票
+Scene,In-flight meal,In-flight meal,机上餐食,机上餐食
+Scene,Drink reminder,Drink reminder,饮品提醒,饮品提醒
+Scene,Rest reminder,Rest reminder,休息提醒,休息提醒
+Scene,Water,Water,饮水,饮水
+Scene,Drink water,Drink water,喝水,喝水
+Scene,Rest,Rest,休息,休息
+Scene,Confirm meal,Confirm meal,确认本次餐食,确认本次餐食
+Scene,Dismiss reminder,Dismiss reminder,关闭提醒,关闭提醒
+Scene,Remind me later,Remind me later,稍后提醒,稍后提醒
+Scene,Skip this reminder,Skip this reminder,跳过本次,跳过本次
+Scene,Water reminder acknowledged,Water reminder acknowledged,已记录饮水提醒,已记录饮水提醒
+Scene,Rest noted · Focus timer continues,Rest noted · Focus timer continues,已记录休息提醒，专注计时继续,已记录休息提醒，专注计时继续
+Scene,Simulated meal confirmed,Simulated meal confirmed,已确认本次模拟餐食,已确认本次模拟餐食
+Scene,Reminder skipped,Reminder skipped,已跳过本次提醒,已跳过本次提醒
+Scene,Break reminder,Break reminder,饮品休息提醒,饮品休息提醒
+Scene,Drink delivered · Take a break,Drink delivered · Take a break,饮品已送达 · 可以休息一下,饮品已送达 · 可以休息一下
+Scene,Break reminder complete,Break reminder complete,已完成本次休息提醒,已完成本次休息提醒
+Scene,Could not save reminder. Resume and try again.,Could not save reminder. Resume and try again.,无法保存提醒，请继续自习后重试,无法保存提醒，请继续自习后重试
+Scene,Got it,Got it,知道了,知道了
+Scene,Next break,Next break,下次休息,下次休息
+Scene,Reminders turned off,Reminders turned off,提醒已关闭,提醒已关闭
+Scene,Reminder postponed,Reminder postponed,已延后提醒,已延后提醒
+Scene,餐食已送达,Meal delivered,餐食已送达,餐食已送达
+Scene,Drink delivered,Drink delivered,饮品已送达,饮品已送达
+Scene,Time for a break,Time for a break,该休息了,该休息了
+Scene,Meal placement point,Meal placement point,桌面餐食定位点,桌面餐食定位点
+Scene,Virtual service position · No clear desk space confirmed,Virtual service position · No clear desk space confirmed,虚拟服务位置 · 未确认真实桌面空位,虚拟服务位置 · 未确认真实桌面空位
+Scene,Confirmed desk · Virtual collision check only,Confirmed desk · Virtual collision check only,已确认桌面 · 仅检查虚拟碰撞体,已确认桌面 · 仅检查虚拟碰撞体
+Scene,Editor / Manual virtual desk,Editor / Manual virtual desk,Editor/手动虚拟桌面,Editor/手动虚拟桌面
+Scene,Standard meal,Standard meal,标准套餐,标准套餐
+Scene,Vegetarian meal,Vegetarian meal,素食套餐,素食套餐
+Scene,Light meal,Light meal,轻食套餐,轻食套餐
+Scene,Meal set,Meal set,餐食套餐,餐食套餐
+Scene,Coffee,Coffee,咖啡,咖啡
+Scene,Cola,Cola,可乐,可乐
+Scene,Every 25 min,Every 25 min,每25分钟,每25分钟
+Scene,Every 50 min,Every 50 min,每50分钟,每50分钟
+Scene,Arrived,Arrived,已抵达,已抵达
+Scene,Collect ticket,Collect ticket,收藏票根,收藏票根
+Scene,Continue focus,Continue focus,继续专注,继续专注
+Scene,Progress restored,Progress restored,进度已恢复,进度已恢复
+Scene,Ticket collected,Ticket collected,票根已收藏,票根已收藏
+Scene,Journey backup failed. Your journey is still active.,Journey backup failed. Your journey is still active.,航程备份失败，未终止,航程备份失败，未终止
+Scene,Could not save the termination.,Could not save the termination.,终止记录保存失败,终止记录保存失败
+Scene,Could not save the legacy archive. Your journey is still active.,Could not save the legacy archive. Your journey is still active.,旧档案保存失败，未终止,旧档案保存失败，未终止
+Scene,Could not save the ticket. Try again.,Could not save the ticket. Try again.,收藏保存失败，请重试,收藏保存失败，请重试
+Scene,"Could not archive this journey. Check local storage, then retry.","Could not archive this journey. Check local storage, then retry.",保存未成功，请检查本机存储后重试；本次记录尚未归档,保存未成功，请检查本机存储后重试；本次记录尚未归档
+Scene,Close,Close,关闭,关闭
+Scene,Back,Back,返回,返回
+Scene,Passport,Passport,我的护照,我的护照
+Scene,Globe,Globe,全球航线,全球航线
+Scene,Tickets,Tickets,航班收藏,航班收藏
+Scene,Check-in,Check-in,模拟值机,模拟值机
+Scene,Check-in desk,Check-in desk,值机台,值机台
+Scene,Choose preferences,Choose preferences,选择值机偏好,选择值机偏好
+Scene,搜索航线,Search flights,搜索航线,搜索航线
+Scene,Flight map,Flight map,航线与目的地,航线与目的地
+Scene,Ticket collection,Ticket collection,旅行收藏,旅行收藏
+Scene,Open luggage,Open luggage,打开行李箱,打开行李箱
+Scene,Close luggage,Close luggage,合上行李箱,合上行李箱
+Scene,Open passport,Open passport,翻开护照,翻开护照
+Scene,Close passport,Close passport,合上护照,合上护照
+Scene,Focus flight,Focus flight,模拟自习航程,模拟自习航程
+Scene,Choose flight,Choose flight,选择航班,选择航班
+Scene,Waiting for a flight,Waiting for a flight,等待订阅,等待订阅
+Scene,Choose a seat,Choose a seat,座位待选,座位待选
+Scene,Ready to board,Ready to board,已订阅 · 模拟航班,已订阅 · 模拟航班
+Scene,Ready for check-in,Ready for check-in,航班已选 · 待值机,航班已选 · 待值机
+Scene,Window view,Window view,MR 舷窗,
+Scene,Save and leave,Save and leave,保存并离开,保存并离开
+Scene,Return to desk,Return to desk,返回桌面,返回桌面
+Scene,Waiting to board,Waiting to board,等待验票,等待验票
+Scene,View history,View history,查看飞行记录,查看飞行记录
+Scene,装饰票根,Collect ticket,装饰票根,装饰票根
+Scene,Select seat,Select seat,选择座位,选择座位
+Scene,No ID or payment details required,No ID or payment details required,不采集证件号码、真实姓名或支付信息,不采集证件号码、真实姓名或支付信息
+Scene,Seat,Seat,座位,座位
+Scene,Drinks,Drinks,服务,服务
+Scene,Review,Review,确认偏好,确认偏好
+Scene,Confirm,Confirm,确认,
+Scene,Passenger nickname,Passenger nickname,旅客称呼 · 可选预设,旅客称呼 · 可选预设
+Scene,Traveler,Traveler,旅客,旅客
+Scene,Cloud Learner,Cloud Learner,云端学习者,云端学习者
+Scene,Night Flyer,Night Flyer,夜航者,夜航者
+Scene,Seat region,Seat region,靠窗观察区域,靠窗观察区域
+Scene,Front,Front,机头,机头
+Scene,Middle,Middle,机中,机中
+Scene,Over wing,Over wing,机翼附近,机翼附近
+Scene,Rear,Rear,机尾,机尾
+Scene,Window side,Window side,舷窗侧别,舷窗侧别
+Scene,Left window,Left window,L  左侧,L  左侧
+Scene,Right window,Right window,R  右侧,R  右侧
+Scene,Confirm seat,Confirm seat,确认座位,确认座位
+Scene,左舷窗,Left window,左舷窗,左舷窗
+Scene,右舷窗,Right window,右舷窗,右舷窗
+Scene,Meal,Meal,餐食套餐,
+Scene,Drink,Drink,饮品,饮品
+Scene,Off,Off,不提醒,不提醒
+Scene,Save preferences,Save preferences,保存偏好,保存偏好
+Scene,Load preferences,Load preferences,载入偏好,载入偏好
+Scene,Your plan,Your plan,本次旅程偏好  /  YOUR PLAN,本次旅程偏好  /  YOUR PLAN
+Scene,Print boarding pass,Print boarding pass,打印登机牌,打印登机牌
+Scene,搜索目的地城市,Search departure city,搜索目的地城市,搜索目的地城市
+Scene,All,All,不限,
+Scene,Language,Language,LANGUAGE / 语言,LANGUAGE / 语言
+Scene,Simplified Chinese,Simplified Chinese,简体中文,简体中文
+Scene,English,English,English,English
+Scene,Choose destination,Choose destination,选择目的地,选择目的地
+Scene,Choose departure (optional),Choose departure (optional),指定出发地（可选）,指定出发地（可选）
+Scene,No direct flights,No direct flights,没有直达航班,没有直达航班
+Scene,No flights in this duration range,No flights in this duration range,此时长范围内没有航班,此时长范围内没有航班
+Scene,ARRIVE THIS SESSION,ARRIVE THIS SESSION,本次抵达,本次抵达
+Scene,Arrive this session,Arrive this session,本次抵达,
+Scene,Fly in sessions,Fly in sessions,分次完成,
+Scene,Open-ended,Open-ended,自由计时,自由计时
+Scene,Timed,Timed,定时,定时
+Scene,Edit time,Edit time,调整时长,
+Scene,REFERENCE FLIGHT,REFERENCE FLIGHT,参考航程,
+Scene,Progress,Progress,航程进度,航程进度
+Scene,CONTINUE,CONTINUE,继续,继续
+Scene,View flights for multiple sessions,View flights for multiple sessions,查看可分次航班,查看可分次航班
+Scene,ALL,ALL,全部,全部
+Scene,1–2h,1–2h,1–2 小时,1–2 小时
+Scene,> 2h,> 2h,超过 2 小时,超过 2 小时
+Scene,≤ 1h,≤ 1h,1 小时以内,1 小时以内
+Scene,DESTINATION MODE >,DESTINATION MODE >,地点模式  ›,地点模式  ›
+Scene,CONFIRM ORIGIN,CONFIRM ORIGIN,确认出发地,
+Scene,Choose a flight on the globe first.,Choose a flight on the globe first.,请先从地球仪选择航线与专注时长,请先从地球仪选择航线与专注时长
+Scene,Preferences confirmed,Preferences confirmed,偏好已确认,偏好已确认
+Scene,Ready to print,Ready to print,已确认，可打印登机牌,已确认，可打印登机牌
+Scene,Printing…,Printing…,正在出票,正在出票
+Scene,Pass printed,Pass printed,登机牌已出票,登机牌已出票
+Scene,Confirm your preferences first.,Confirm your preferences first.,请先确认偏好,请先确认偏好
+Scene,Preferences saved,Preferences saved,餐食偏好已保存,餐食偏好已保存
+Scene,Could not save preferences.,Could not save preferences.,保存偏好失败,保存偏好失败
+Scene,Preferences loaded,Preferences loaded,餐食偏好已载入,餐食偏好已载入
+Scene,No saved preferences,No saved preferences,尚无可载入的偏好,尚无可载入的偏好
+Scene,Tear the boarding stub to start.,Tear the boarding stub to start.,请先抓住并拖开登机牌小联,请先抓住并拖开登机牌小联
+Scene,Boarding pass printed. Pick it up.,Boarding pass printed. Pick it up.,登机牌已打印，请抓取登机牌,登机牌已打印，请抓取登机牌
+Scene,Could not open this ticket.,Could not open this ticket.,无法打开本次机票，请重试,无法打开本次机票，请重试
+Scene,Could not open journey history.,Could not open journey history.,无法打开航程记录，请重试,无法打开航程记录，请重试
+Scene,No completed journeys,No completed journeys,当前尚无已完成航程,当前尚无已完成航程
+Scene,Quiet,Quiet,安静,安静
+Scene,Warm,Warm,暖光,暖光
+Scene,Daylight,Daylight,日光,日光
+Scene,地球仪,Globe,地球仪,地球仪
+Scene,"Confirm flight, seat and drink first.","Confirm flight, seat and drink first.",请先确认模拟航线、座位和服务偏好,请先确认模拟航线、座位和服务偏好
+Scene,Wait for the kiosk.,Wait for the kiosk.,请等待自助机扫描出场,请等待自助机扫描出场
+Scene,Tear off the boarding stub.,Tear off the boarding stub.,本次模拟登机牌已出票，请撕开小票联,本次模拟登机牌已出票，请撕开小票联
+Scene,Starting the kiosk…,Starting the kiosk…,自助机正在完成扫描,自助机正在完成扫描
+Scene,Printing boarding pass…,Printing boarding pass…,正在打印模拟登机牌 · 请从出票口取票并拖开小票联,正在打印模拟登机牌 · 请从出票口取票并拖开小票联
+Scene,Pull the stub along the perforation.,Pull the stub along the perforation.,请抓住小票联并拖动，直到沿虚线完全撕开,请抓住小票联并拖动，直到沿虚线完全撕开
+Scene,Pass torn,Pass torn,本次登机牌已撕开,本次登机牌已撕开
+Scene,Starting focus…,Starting focus…,小票联已撕下 · 正在进入飞行专注,小票联已撕下 · 正在进入飞行专注
+Scene,Ticket sticker,Ticket sticker,大联贴纸,大联贴纸
+Scene,Ticket in case,Ticket in case,夹板大联,夹板大联
+Scene,Flight changed. Confirm and print again.,Flight changed. Confirm and print again.,航线或偏好已变更，请重新确认并出票,航线或偏好已变更，请重新确认并出票
+Scene,No flights match this duration,No flights match this duration,没有符合时长的航线,没有符合时长的航线
+Scene,Duration,Duration,时长,时长
+Scene,Distance,Distance,航程,航程
+Scene,Seat selection,Seat selection,选择座位,
+Scene,Could not save journey. Try again.,Could not save journey. Try again.,无法保存航程，请重试。,无法保存航程，请重试。
+Scene,Tear off the stub to start focus,Tear off the stub to start focus,撕下小联，开始自习,撕下小联，开始自习
+Scene,Pick up your boarding pass,Pick up your boarding pass,抓取登机牌,抓取登机牌
+Passport,PERSONAL PROFILE,PERSONAL PROFILE,个人资料,
+Passport,EDIT PROFILE,EDIT PROFILE,编辑资料,
+Passport,HOME AIRPORT,HOME AIRPORT,常用机场,
+Passport,AIRPORT SEARCH,AIRPORT SEARCH,机场搜索,
+Passport,FLIGHT LOG,FLIGHT LOG,飞行日志,
+Passport,FOCUS STATISTICS,FOCUS STATISTICS,专注统计,
+Passport,JOURNEY DETAIL,JOURNEY DETAIL,航程详情,
+Passport,ALL JOURNEYS,ALL JOURNEYS,全部航程,
+Passport,HISTORY GLOBE,HISTORY GLOBE,历史地球,
+Passport,TICKET ALBUM,TICKET ALBUM,机票册,
+Passport,ON LUGGAGE,ON LUGGAGE,已贴行李箱,
+Passport,TICKET SPAWN,TICKET SPAWN,取出机票,
+Passport,SNAP PREVIEW,SNAP PREVIEW,吸附预览,
+Passport,STICKER ADJUSTMENT,STICKER ADJUSTMENT,调整贴纸,
+Passport,Edit Profile,Edit Profile,编辑资料,
+Passport,PROFILE PREVIEW,PROFILE PREVIEW,资料预览,
+Passport,PERSONAL FOCUS PASSPORT,PERSONAL FOCUS PASSPORT,个人专注护照,
+Passport,Member since,Member since,加入时间,
+Passport,DISPLAY NAME,DISPLAY NAME,显示昵称,
+Passport,Display name,Display name,显示昵称,
+Passport,CHOOSE AVATAR,CHOOSE AVATAR,选择头像,
+Passport,24 characters maximum,24 characters maximum,最多 24 个字符,
+Passport,Display name is required,Display name is required,请输入昵称,
+Passport,Save changes,Save changes,保存修改,
+Passport,SELECT REGION,SELECT REGION,选择地区,
+Passport,DEFAULT DEPARTURE,DEFAULT DEPARTURE,默认出发地,
+Passport,Last arrival city,Last arrival city,上次抵达城市,
+Passport,Home airport,Home airport,常用机场,
+Passport,City or airport code,City or airport code,城市或机场代码,
+Passport,Search airports ›,Search airports ›,搜索机场 ›,
+Passport,Search results,Search results,搜索结果,
+Passport,SELECTED HOME AIRPORT,SELECTED HOME AIRPORT,所选常用机场,
+Passport,Confirm airport,Confirm airport,确认机场,
+Passport,No airports found,No airports found,未找到机场,
+Passport,Choose home airport,Choose home airport,选择常用机场,
+Passport,Choose an airport for your saved city,Choose an airport for your saved city,请为已保存的城市选择机场,
+Passport,No completed arrival,No completed arrival,暂无抵达记录,
+Passport,View last arrival,View last arrival,查看上次抵达,
+Passport,LAST ARRIVAL,LAST ARRIVAL,上次抵达,
+Passport,YOUR FOCUS JOURNEY,YOUR FOCUS JOURNEY,你的专注航程,
+Passport,PERSONAL RECORD,PERSONAL RECORD,个人纪录,
+Passport,Longest focus session,Longest focus session,最长单次专注,
+Passport,View focus statistics,View focus statistics,查看专注统计,
+Passport,Total focus time,Total focus time,累计专注时长,
+Passport,TOTAL FOCUS TIME,TOTAL FOCUS TIME,累计专注时长,
+Passport,Journeys,Journeys,航程,
+Passport,Cities,Cities,城市,
+Passport,Countries,Countries,国家和地区,
+Passport,Virtual km,Virtual km,虚拟里程（公里）,
+Passport,YOUR WORLD,YOUR WORLD,你的世界,
+Passport,Flight History,Flight History,飞行历史,
+Passport,All completed virtual journeys,All completed virtual journeys,所有已完成的虚拟航程,
+Passport,View in Globe,View in Globe,在地球上查看,
+Passport,Detailed statistics,Detailed statistics,详细统计,
+Passport,RECENT JOURNEYS,RECENT JOURNEYS,最近航程,
+Passport,View all journeys,View all journeys,查看全部航程,
+Passport,FOCUS ACTIVITY,FOCUS ACTIVITY,专注活动,
+Passport,Week,Week,周,
+Passport,Month,Month,月,
+Passport,Year,Year,年,
+Passport,Daily average,Daily average,日均,
+Passport,Focus sessions,Focus sessions,专注次数,
+Passport,LIFETIME RECORDS,LIFETIME RECORDS,历史纪录,
+Passport,Most focused day,Most focused day,专注最多的一天,
+Passport,Longest journey,Longest journey,最远航程,
+Passport,Longest journey duration,Longest journey duration,最长航程时长,
+Passport,COMPLETED JOURNEY,COMPLETED JOURNEY,已完成航程,
+Passport,YOUR FOCUS TIME,YOUR FOCUS TIME,实际专注时长,
+Passport,SESSION HISTORY,SESSION HISTORY,分次专注记录,
+Passport,View Journey Ticket,View Journey Ticket,查看机票,
+Passport,Journey Archive,Journey Archive,航程档案,
+Passport,SELECTED JOURNEY,SELECTED JOURNEY,所选航程,
+Passport,ACTUAL FOCUS TIME,ACTUAL FOCUS TIME,实际专注时长,
+Passport,Journey details,Journey details,航程详情,
+Passport,Journey details ›,Journey details ›,航程详情 ›,
+Passport,Return to map,Return to map,返回地图,
+Passport,Return to Flight Log,Return to Flight Log,返回飞行日志,
+Passport,Great-circle route reference,Great-circle route reference,大圆航线示意,
+Passport,Ticket Album,Ticket Album,机票册,
+Passport,All,All,全部,
+Passport,On luggage,On luggage,已贴行李箱,
+Passport,SELECTED TICKET,SELECTED TICKET,所选机票,
+Passport,Place on luggage,Place on luggage,贴到行李箱,
+Passport,Adjust on luggage,Adjust on luggage,调整行李箱贴纸,
+Passport,Done,Done,完成,
+Passport,Remove sticker,Remove sticker,移除贴纸,
+Passport,Grab the ticket beside your passport.,Grab the ticket beside your passport.,抓取护照旁的机票。,
+Passport,Release to attach the ticket.,Release to attach the ticket.,松手即可贴上机票。,
+Passport,No tickets on luggage,No tickets on luggage,行李箱上还没有机票,
+Passport,No journey tickets yet,No journey tickets yet,暂无机票,
+Passport,No ticket selected,No ticket selected,未选择机票,
+Passport,No journey selected,No journey selected,未选择航程,
+Passport,No completed journeys,No completed journeys,暂无已完成航程,
+Passport,No session details,No session details,暂无专注明细,
+Passport,Legacy record · no session details,Legacy record · no session details,旧记录 · 无分次明细,
+Passport,Not recorded,Not recorded,未记录,
+Passport,Date not recorded,Date not recorded,日期未记录,
+Passport,DATE NOT RECORDED,DATE NOT RECORDED,日期未记录,
+Passport,Completed,Completed,已完成,
+Passport,Asia,Asia,亚洲,
+Passport,Europe,Europe,欧洲,
+Passport,North America,North America,北美洲,
+Passport,South America,South America,南美洲,
+Passport,Oceania,Oceania,大洋洲,
+Passport,Africa,Africa,非洲,
+Passport,CLASSIC EDITION,CLASSIC EDITION,经典版,
+Passport,SAKURA EDITION,SAKURA EDITION,樱花版,
+Passport,HERITAGE EDITION,HERITAGE EDITION,经典传承版,
+Passport,RIVIERA EDITION,RIVIERA EDITION,蔚蓝海岸版,
+Passport,PACIFIC EDITION,PACIFIC EDITION,太平洋版,
+Passport,Ticket collection unavailable; local files preserved,Ticket collection unavailable; local files preserved,无法读取机票收藏，已保留本地文件,
+Passport,Ticket collection could not be saved,Ticket collection could not be saved,机票收藏保存失败,
+Passport,Luggage is not available,Luggage is not available,当前无法使用行李箱,
+Passport,Sticker was not saved; retry placement,Sticker was not saved; retry placement,贴纸保存失败，请重新放置,
+Passport,Adjustment was not saved,Adjustment was not saved,调整未保存,
+Passport,Sticker removal failed,Sticker removal failed,移除贴纸失败,
+Passport,Move closer to luggage,Move closer to luggage,请靠近行李箱,
+Passport,Ticket exceeds luggage surface,Ticket exceeds luggage surface,超出行李箱可贴区域,
+Passport,Tickets overlap,Tickets overlap,与其他机票重叠,
+Passport,History unavailable. Existing files were preserved.,History unavailable. Existing files were preserved.,无法读取历史，已保留现有文件。,
+Passport,Move closer to the luggage,Move closer to the luggage,请靠近行李箱,
+Passport,Outside the usable luggage area,Outside the usable luggage area,超出行李箱可贴区域,
+Passport,Overlap with another ticket,Overlap with another ticket,与其他机票重叠,
+Passport,Profile was not saved. Please retry.,Profile was not saved. Please retry.,资料保存失败，请重试。,
+Passport,Airport was not saved. Please retry.,Airport was not saved. Please retry.,机场设置保存失败，请重试。,
+Passport,Profile could not be loaded. Existing files were preserved.,Profile could not be loaded. Existing files were preserved.,资料读取失败，已保留现有文件。,
+Passport,No matching airport,No matching airport,没有匹配的机场,
+Passport,Ticket cache cleared.,Ticket cache cleared.,票面缓存已清除。,
+Passport,Ticket cache unavailable.,Ticket cache unavailable.,票面缓存不可用。,
+Passport,Room setup is unavailable.,Room setup is unavailable.,房间设置不可用。,
+Passport,End the current focus session first.,End the current focus session first.,请先结束当前专注。,
+Passport,Boarding mode was not saved.,Boarding mode was not saved.,值机模式保存失败。,
+Passport,Preferences were not saved.,Preferences were not saved.,偏好保存失败。,
+Settings,Language,Language,语言,
+Settings,Simplified Chinese,Simplified Chinese,简体中文,
+Settings,Settings,Settings,设置,
+Settings,APPLICATION PREFERENCES,APPLICATION PREFERENCES,应用偏好,
+Settings,Focus & Boarding,Focus & Boarding,专注与登机,
+Settings,Sound & Reminders,Sound & Reminders,声音与提醒,
+Settings,Interaction,Interaction,交互,
+Settings,Data & Room,Data & Room,数据与房间,
+Settings,Mixed Reality · Local-first,Mixed Reality · Local-first,混合现实 · 本地优先,
+Settings,BOARDING MODE,BOARDING MODE,登机模式,
+Settings,Quick Start,Quick Start,快速开始,
+Settings,Confirm flight → Focus,Confirm flight → Focus,确认航班后开始专注,
+Settings,Full Check-in,Full Check-in,完整值机,
+Settings,"Seat, meal and boarding pass","Seat, meal and boarding pass",选座、餐食与登机牌,
+Settings,DEFAULT CABIN PREFERENCES,DEFAULT CABIN PREFERENCES,默认客舱偏好,
+Settings,Window side,Window side,舷窗方向,
+Settings,Left,Left,左侧,
+Settings,Right,Right,右侧,
+Settings,Default meal,Default meal,默认餐食,
+Settings,FOCUS REMINDERS,FOCUS REMINDERS,专注提醒,
+Settings,Coffee and meal objects,Coffee and meal objects,饮品与餐食模型,
+Settings,INPUT PREFERENCES,INPUT PREFERENCES,输入偏好,
+Settings,Preferred input,Preferred input,首选输入,
+Settings,Automatic,Automatic,自动,
+Settings,ACCESSIBILITY,ACCESSIBILITY,辅助功能,
+Settings,ROOM SETUP,ROOM SETUP,房间设置,
+Settings,Rescan desk,Rescan desk,重新扫描桌面,
+Settings,Reset spatial layout,Reset spatial layout,重置空间布局,
+Settings,LOCAL STORAGE,LOCAL STORAGE,本地存储,
+Settings,Clear ticket cache,Clear ticket cache,清除票面缓存,
+Settings,Reset personal data,Reset personal data,重置个人数据,
+Settings,Reset personal data?,Reset personal data?,重置个人数据？,
+Settings,Reset spatial layout?,Reset spatial layout?,重置空间布局？,
+Settings,Your local records will be removed.,Personal records will reset. The original files stay in a local backup.,将重置个人记录，原文件保留为本地备份。,
+Settings,Restore default model positions.,Restore default model positions.,恢复模型的默认位置。,
+Settings,DATA TO BE REMOVED,DATA TO BE REMOVED,将清除的数据,
+Settings,LAYOUT TO BE RESTORED,LAYOUT TO BE RESTORED,将恢复的布局,
+Settings,Focus records,Focus records,专注记录,
+Settings,Journey history,Journey history,航程历史,
+Settings,Ticket collection,Ticket collection,机票收藏,
+Settings,Profile and preferences,Profile and preferences,个人资料与偏好,
+Settings,Passport position,Passport position,护照位置,
+Settings,Globe position,Globe position,地球仪位置,
+Settings,Luggage position,Luggage position,行李箱位置,
+Settings,Panel scale,Panel scale,面板大小,
+Settings,I understand the changes.,I understand the changes.,我了解这些变化。,
+Settings,Cancel,Cancel,取消,
+Settings,Confirm reset,Confirm reset,确认重置,
+Settings,Finish the current flight flow first.,Finish the current flight flow first.,请先结束当前的航班流程。,
+Settings,Personal data reset is unavailable in this scene.,Personal data reset is unavailable in this scene.,当前场景无法重置个人数据。,
+Settings,Reset failed. Check local storage and retry.,Reset failed. Check local storage and retry.,重置失败，请检查本地存储后重试。,
+Settings,Cabin ambience,Cabin ambience,客舱环境音,
+Settings,Reduce motion,Reduce motion,减少动效,
+Settings,ON,ON,开,
+Settings,OFF,OFF,关,
+Settings,End-of-focus sound,End-of-focus sound,专注结束提示音,
+Settings,Break drink,Break drink,休息饮品,
+Settings,Cabin volume,Cabin volume,客舱音量,
+Settings,End the current focus session first.,End the current focus session first.,请先结束当前专注。,
+Settings,Rescan the desk to restore the layout.,Rescan the desk to restore the layout.,请重新扫描桌面后恢复布局。,
+Settings,Spatial layout restored.,Spatial layout restored.,已恢复空间布局。,
+Settings,FOCUS & BOARDING,FOCUS & BOARDING,专注与登机,
+Settings,SOUND & REMINDERS,SOUND & REMINDERS,声音与提醒,
+Settings,INTERACTION,INTERACTION,交互,
+Settings,DATA & ROOM,DATA & ROOM,数据与房间,
+Settings,RESET PERSONAL DATA,RESET PERSONAL DATA,重置个人数据,
+Settings,RESET SPATIAL LAYOUT,RESET SPATIAL LAYOUT,重置空间布局,
+Template,FlightsTo,Flights to {0},飞往{0}的航班,
+Template,From,From: {0},出发地：{0},
+Template,To,To: {0},目的地：{0},
+Template,Departs,Departs {0}{1},起飞 {0}{1},
+Template,Arrives,Arrives {0}{1},到达 {0}{1},
+Template,LocalTimeSuffix, local, 当地,
+Template,ProgressRemaining,{0} left after this session,本次结束后剩余 {0},
+Template,Minutes,{0}m,{0} 分钟,
+Template,HoursMinutes,{0}h {1}m,{0} 小时 {1} 分钟,
+Template,Hours,{0}h,{0} 小时,
+Scene,Simulated flight,Simulated flight,模拟航班,模拟航班
+Scene,Select a flight,Select a flight,选择航班,选择航班
+Scene,Seat pending,Seat pending,座位待选,座位待选
+Scene,In flight,In flight,飞行中,飞行中
+Scene,Journey on hold,Journey on hold,航程已保存,航程已保存
+Scene,Printing boarding pass,Printing boarding pass,正在打印登机牌,正在打印登机牌
+Scene,Check-in pending,Check-in pending,待值机,待值机

@@ -1,0 +1,12 @@
+{
+  "airportId": "BKK",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/BKK/Ground",
+  "tileCount": 9,
+  "buildingObjects": 1988,
+  "chunks": 316,
+  "colouredVertices": 77409,
+  "sourceMeshSha256": "3cfa526c7953db3a2f4342757733004434dc97bd89aa254aba7e2043fcf5a86d",
+  "colourSha256": "846200e9c70d515e9dddac63b28b3de30d33888a2c34283be0320cae9c7b74cd",
+  "bytes": 310944
+}

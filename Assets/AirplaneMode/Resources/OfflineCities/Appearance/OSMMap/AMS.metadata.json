@@ -1,0 +1,12 @@
+{
+  "airportId": "AMS",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/AMS/Ground",
+  "tileCount": 9,
+  "buildingObjects": 39718,
+  "chunks": 521,
+  "colouredVertices": 2064426,
+  "sourceMeshSha256": "c70a2f7082e015810f91a888a26e94ea472559dab14f9ae443a1bbefa47004df",
+  "colourSha256": "9d5e75cbe0ecb031c66fa230e989f80038d8a4e5a79315705e944aa3dbcd4afb",
+  "bytes": 8259832
+}

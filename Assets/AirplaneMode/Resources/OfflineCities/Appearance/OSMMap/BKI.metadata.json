@@ -1,0 +1,12 @@
+{
+  "airportId": "BKI",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/BKI/Ground",
+  "tileCount": 9,
+  "buildingObjects": 7800,
+  "chunks": 307,
+  "colouredVertices": 429750,
+  "sourceMeshSha256": "e3dc45b33c343c91f8407760a5b0ca8bde721fc64c60ab2649b5c67e8c2ae621",
+  "colourSha256": "74864a7902ab5323c2623805e0e9a637a9e39af4abf318fe627ce521fdc9c2a9",
+  "bytes": 1720272
+}

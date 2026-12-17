@@ -1,0 +1,535 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50d3b945ead116142a3582ca656beaec, type: 3}
+  m_Name: ArrivalCityArtwork
+  m_EditorClassIdentifier: Assembly-CSharp::AirplaneMode.Archive.ArrivalCityArtworkCatalog
+  cities:
+  - city: Accra
+    airportCodes:
+    - ACC
+    normal: {fileID: 2800000, guid: 9b7416924ab2fac4db87ede5baf8327a, type: 3}
+    alpha: {fileID: 2800000, guid: a466a984a3d596441acc721d7b737cb1, type: 3}
+  - city: Addis Ababa
+    airportCodes:
+    - ADD
+    normal: {fileID: 2800000, guid: 0bd475a4b0727fb4eb015c7f5b0e0fcc, type: 3}
+    alpha: {fileID: 2800000, guid: 80664cfea53b08543bf6ec5e326b317b, type: 3}
+  - city: Auckland
+    airportCodes:
+    - AKL
+    normal: {fileID: 2800000, guid: 87b7acfdc0245f444a0cc18a95bf7f62, type: 3}
+    alpha: {fileID: 2800000, guid: 1c84f816d6ef2484c940099471826911, type: 3}
+  - city: Amsterdam
+    airportCodes:
+    - AMS
+    normal: {fileID: 2800000, guid: acd875f3ab0b3064ca2b505e916e0dd5, type: 3}
+    alpha: {fileID: 2800000, guid: 9a0722be4a168ab479c2894df86fb0b5, type: 3}
+  - city: Stockholm
+    airportCodes:
+    - ARN
+    normal: {fileID: 2800000, guid: 641f2671d2895e24ea8709de572abd84, type: 3}
+    alpha: {fileID: 2800000, guid: ccbfa094722fe0d498f9cbed251629f8, type: 3}
+  - city: Abu Dhabi
+    airportCodes:
+    - AUH
+    normal: {fileID: 2800000, guid: 23db477cce30cca4c9f1d6dce7d85bbf, type: 3}
+    alpha: {fileID: 2800000, guid: cba691be469d052418c91651c5e1de85, type: 3}
+  - city: Barcelona
+    airportCodes:
+    - BCN
+    normal: {fileID: 2800000, guid: 4857a21f7cb7a114f83cb2a9f7ec504d, type: 3}
+    alpha: {fileID: 2800000, guid: a8fc9270ae70ead4aaf74206d7738082, type: 3}
+  - city: Berlin
+    airportCodes:
+    - BER
+    normal: {fileID: 2800000, guid: 1dfd8dbecf9864e499c8722991e61c98, type: 3}
+    alpha: {fileID: 2800000, guid: c90f2db4b68368841aa5298ef036b2aa, type: 3}
+  - city: Kota Kinabalu
+    airportCodes:
+    - BKI
+    normal: {fileID: 2800000, guid: c2efe5cbfa3df0f49b0b6e77da64c71f, type: 3}
+    alpha: {fileID: 2800000, guid: 7d719f991b0b6e14f89b6fcabc8abd16, type: 3}
+  - city: Bangkok
+    airportCodes:
+    - BKK
+    normal: {fileID: 2800000, guid: 9e4ed09111ff3aa44b4cc3e7b0938833, type: 3}
+    alpha: {fileID: 2800000, guid: f5e298d64ea87b54e96d1837c80d9fac, type: 3}
+  - city: Brisbane
+    airportCodes:
+    - BNE
+    normal: {fileID: 2800000, guid: e774fcabbfb6ba44bbffe450edc89d0e, type: 3}
+    alpha: {fileID: 2800000, guid: 62a5e54e7a94b5f4892c32453fde93c2, type: 3}
+  - city: Bogota
+    airportCodes:
+    - BOG
+    normal: {fileID: 2800000, guid: 4138397ce8e9e1a47859af9100726927, type: 3}
+    alpha: {fileID: 2800000, guid: a78817b521ac62542a4ca587701b1be7, type: 3}
+  - city: Budapest
+    airportCodes:
+    - BUD
+    normal: {fileID: 2800000, guid: 33aba89ab72233a46a4cbcc2384c9a17, type: 3}
+    alpha: {fileID: 2800000, guid: 8b0d0740d648d1046aa3a5de8af7e118, type: 3}
+  - city: Beauvais
+    airportCodes:
+    - BVA
+    normal: {fileID: 2800000, guid: cf64c7be7a8811444b727c9615402ae1, type: 3}
+    alpha: {fileID: 2800000, guid: 00ff8138d4baf9143983effc57f33a50, type: 3}
+  - city: Bandar Seri Begawan
+    airportCodes:
+    - BWN
+    normal: {fileID: 2800000, guid: 08defeb63d2919d40abae041fa32df3b, type: 3}
+    alpha: {fileID: 2800000, guid: 94694b3bb14e61140bd353652568d398, type: 3}
+  - city: Cairo
+    airportCodes:
+    - CAI
+    normal: {fileID: 2800000, guid: 8257f94d3629a4d449fe95e0487a4995, type: 3}
+    alpha: {fileID: 2800000, guid: 07060b4b7dd1cc347a84c8098b7498f3, type: 3}
+  - city: Paris (Roissy-en-France, Val-d'Oise)
+    airportCodes:
+    - CDG
+    normal: {fileID: 2800000, guid: 511f7b1b2cb2c2d4eae502ec714eb16a, type: 3}
+    alpha: {fileID: 2800000, guid: 723d3c9bb17582942ad966adcbc0c41c, type: 3}
+  - city: Cebu City/Lapu-Lapu City
+    airportCodes:
+    - CEB
+    normal: {fileID: 2800000, guid: 5bbb25e778690cd4aa80e1b6709b376c, type: 3}
+    alpha: {fileID: 2800000, guid: b4ac39710895c174f8873ddc3f99dd6e, type: 3}
+  - city: Jakarta
+    airportCodes:
+    - CGK
+    normal: {fileID: 2800000, guid: 52edd0d676091f74c99dce795763f24c, type: 3}
+    alpha: {fileID: 2800000, guid: c35bc1d2931a239478045cb98b266560, type: 3}
+  - city: Jeju City
+    airportCodes:
+    - CJU
+    normal: {fileID: 2800000, guid: 7f47c9a45202e0143b793dbc3c54ec30, type: 3}
+    alpha: {fileID: 2800000, guid: f48a95de175d85140a8014d0a0589b71, type: 3}
+  - city: Colombo
+    airportCodes:
+    - CMB
+    normal: {fileID: 2800000, guid: 843b9a757990ece4ba02de5df6bcc948, type: 3}
+    alpha: {fileID: 2800000, guid: 0d9cda1ca1ff10240bac6547b67da1e1, type: 3}
+  - city: Chiang Mai
+    airportCodes:
+    - CNX
+    normal: {fileID: 2800000, guid: f356e00898c8de646ad80d20391bdc92, type: 3}
+    alpha: {fileID: 2800000, guid: 8cfe08ad21ea42a4897614e2b93737d7, type: 3}
+  - city: Kochi
+    airportCodes:
+    - COK
+    normal: {fileID: 2800000, guid: 3d3c5a74e382b5643a2a5c9dacc13b4d, type: 3}
+    alpha: {fileID: 2800000, guid: 80a420ea73a15284bb392de1fe344dac, type: 3}
+  - city: Copenhagen
+    airportCodes:
+    - CPH
+    normal: {fileID: 2800000, guid: d450ac8484df0cb419e753cc4e875186, type: 3}
+    alpha: {fileID: 2800000, guid: 9662588608e7583469393b89daee789c, type: 3}
+  - city: Cape Town
+    airportCodes:
+    - CPT
+    normal: {fileID: 2800000, guid: fa559683797c90049b3bb52f84443882, type: 3}
+    alpha: {fileID: 2800000, guid: 78bad65924ff5f04db89c070a3be112a, type: 3}
+  - city: Cartagena
+    airportCodes:
+    - CTG
+    normal: {fileID: 2800000, guid: cf63f4e4eae3bb343830caf5e24ed089, type: 3}
+    alpha: {fileID: 2800000, guid: 2cfe09bbe1612d743921b81264eb5926, type: 3}
+  - city: Cusco
+    airportCodes:
+    - CUZ
+    normal: {fileID: 2800000, guid: a1b9bdeb6e270644480971437742a263, type: 3}
+    alpha: {fileID: 2800000, guid: 98628076f86d418408d6d3001c38ce83, type: 3}
+  - city: Da Nang
+    airportCodes:
+    - DAD
+    normal: {fileID: 2800000, guid: 9866a048e83adbb48b9b0ca9d1ac4279, type: 3}
+    alpha: {fileID: 2800000, guid: ef8eb76f19e3c254eac47cb706e39cab, type: 3}
+  - city: Doha
+    airportCodes:
+    - DOH
+    normal: {fileID: 2800000, guid: 572f3eb5ce3e2084da00c0c3f1f5a16e, type: 3}
+    alpha: {fileID: 2800000, guid: 35160668a5f8f6d479604a61eb9fb6fa, type: 3}
+  - city: Kuta, Badung
+    airportCodes:
+    - DPS
+    normal: {fileID: 2800000, guid: 32ae005c9a40a2844a63ec9691e489d2, type: 3}
+    alpha: {fileID: 2800000, guid: 6d4457399b3466f40bc6575cd84e3f2c, type: 3}
+  - city: Dublin
+    airportCodes:
+    - DUB
+    normal: {fileID: 2800000, guid: 34133f81ceba757428a365fb227ce76d, type: 3}
+    alpha: {fileID: 2800000, guid: 36e883ec031460a49a59a225d881f2ff, type: 3}
+  - city: Dubai
+    airportCodes:
+    - DXB
+    normal: {fileID: 2800000, guid: 9c838982c70af5146a5726bd2d7690e1, type: 3}
+    alpha: {fileID: 2800000, guid: 15ebe962671831340969957906f2a2d7, type: 3}
+  - city: Eindhoven
+    airportCodes:
+    - EIN
+    normal: {fileID: 2800000, guid: b25af48c20c96584ea3f4dc035acee37, type: 3}
+    alpha: {fileID: 2800000, guid: 46d007f6e195f69439d7fa5f9b296072, type: 3}
+  - city: Yerevan
+    airportCodes:
+    - EVN
+    normal: {fileID: 2800000, guid: 81b5d25dff58bd34c91673dbea981244, type: 3}
+    alpha: {fileID: 2800000, guid: 2d6a29871548e774fab55d5d12c25a85, type: 3}
+  - city: Buenos Aires (Ezeiza)
+    airportCodes:
+    - EZE
+    normal: {fileID: 2800000, guid: 3ce68fd54ab592f49ae87587b4659ebc, type: 3}
+    alpha: {fileID: 2800000, guid: 7b1e57fc3ba87c24a90c9e91f023dfae, type: 3}
+  - city: Rome
+    airportCodes:
+    - FCO
+    normal: {fileID: 2800000, guid: 91cc1a010e234f34abedc02036386381, type: 3}
+    alpha: {fileID: 2800000, guid: b4fef95dc5b044b4f8a1165bf625e137, type: 3}
+  - city: Frankfurt am Main
+    airportCodes:
+    - FRA
+    normal: {fileID: 2800000, guid: 79b0a49d67906ff4dacf65aba2288758, type: 3}
+    alpha: {fileID: 2800000, guid: eb2b42a631e535b45b6e444565d805be, type: 3}
+  - city: Fukuoka
+    airportCodes:
+    - FUK
+    normal: {fileID: 2800000, guid: e7cfdfea41e0ee94785bdbeeea30dc9c, type: 3}
+    alpha: {fileID: 2800000, guid: f3fca6d255819be4d9c601542a9a806f, type: 3}
+  - city: "S\xE3o Paulo"
+    airportCodes:
+    - GRU
+    normal: {fileID: 2800000, guid: a9fb2319af07ccd4d9a2acef967687a9, type: 3}
+    alpha: {fileID: 2800000, guid: b74278e4cfa46574eac06d3474c87918, type: 3}
+  - city: Haikou (Meilan)
+    airportCodes:
+    - HAK
+    normal: {fileID: 2800000, guid: 5e2a80380e4e11a429075b378e37e937, type: 3}
+    alpha: {fileID: 2800000, guid: b37cee25b9c572345a2582c31cfdbcb4, type: 3}
+  - city: Hamburg
+    airportCodes:
+    - HAM
+    normal: {fileID: 2800000, guid: 7c39dc14e25e32343baa45e1f55fc412, type: 3}
+    alpha: {fileID: 2800000, guid: adfe1febb1feab145b2c399ffeb90df7, type: 3}
+  - city: Hanoi (Soc Son)
+    airportCodes:
+    - HAN
+    normal: {fileID: 2800000, guid: 76df12b988290474895dc0e6070ef9b7, type: 3}
+    alpha: {fileID: 2800000, guid: 94d20ab2725c17c47938a1499e5af467, type: 3}
+  - city: Hong Kong
+    airportCodes:
+    - HKG
+    normal: {fileID: 2800000, guid: 8e455cc43a3b4964ea370cc0741204e1, type: 3}
+    alpha: {fileID: 2800000, guid: 02ebe848fb4db254ba0f7a9c4c9511b2, type: 3}
+  - city: Phuket
+    airportCodes:
+    - HKT
+    normal: {fileID: 2800000, guid: a2ee5298f7ff2b541b84443fff6aa2b9, type: 3}
+    alpha: {fileID: 2800000, guid: f176730f5da38c341a7de218fdf4a0a1, type: 3}
+  - city: Tokyo
+    airportCodes:
+    - HND
+    normal: {fileID: 2800000, guid: 4d8deace6c5af5645be0b0dc13253a28, type: 3}
+    alpha: {fileID: 2800000, guid: 6fad7b6924c6fb5439647c2a6b1a0aa0, type: 3}
+  - city: Saga
+    airportCodes:
+    - HSG
+    normal: {fileID: 2800000, guid: c10ca517c8443d14fbfc6ba7964817a3, type: 3}
+    alpha: {fileID: 2800000, guid: da03fa8072ab1cb42b5d7cf7a572e54a, type: 3}
+  - city: Seoul
+    airportCodes:
+    - ICN
+    normal: {fileID: 2800000, guid: 76d69a660178ad74a8190e1e1399417c, type: 3}
+    alpha: {fileID: 2800000, guid: a13898a54664b0c44b617809f1882b58, type: 3}
+  - city: Istanbul
+    airportCodes:
+    - IST
+    normal: {fileID: 2800000, guid: 487b6ba5e1b5f5043b5c227f329ca1ca, type: 3}
+    alpha: {fileID: 2800000, guid: 5073aa526d4126c4eb9dd76df7776ee9, type: 3}
+  - city: Osaka
+    airportCodes:
+    - ITM
+    normal: {fileID: 2800000, guid: d6b99812693c41f47be6338fea4f5385, type: 3}
+    alpha: {fileID: 2800000, guid: 7466a31df24fc014d8fa88192069b3d4, type: 3}
+  - city: New York
+    airportCodes:
+    - JFK
+    normal: {fileID: 2800000, guid: 6aff0765f80d0564589c9d1c55edfb64, type: 3}
+    alpha: {fileID: 2800000, guid: 76e4c78e7682b8945972f04b4fe07c7e, type: 3}
+  - city: Johannesburg
+    airportCodes:
+    - JNB
+    normal: {fileID: 2800000, guid: 90ad40e260fae3a4c931b76fdf88d402, type: 3}
+    alpha: {fileID: 2800000, guid: f984c44f397590d409ac2d6cc0031037, type: 3}
+  - city: Kigali
+    airportCodes:
+    - KGL
+    normal: {fileID: 2800000, guid: 56760ee60d9435345950b22ede40f18e, type: 3}
+    alpha: {fileID: 2800000, guid: 56076f5cdd18acf4884d51f83f9c1c04, type: 3}
+  - city: Kaohsiung (Xiaogang)
+    airportCodes:
+    - KHH
+    normal: {fileID: 2800000, guid: 54b362b0b07887b488e6f85fec359932, type: 3}
+    alpha: {fileID: 2800000, guid: 373cefa55b93aeb4d9b13b6d832930f8, type: 3}
+  - city: Osaka
+    airportCodes:
+    - KIX
+    normal: {fileID: 2800000, guid: 90b5201a61909264296430ec60d46c0a, type: 3}
+    alpha: {fileID: 2800000, guid: 419bd852f1d38114e9ed5baf64dd71c3, type: 3}
+  - city: Kunming
+    airportCodes:
+    - KMG
+    normal: {fileID: 2800000, guid: a98511c659f243241983e44ef0c4fc60, type: 3}
+    alpha: {fileID: 2800000, guid: 7a37608c27d8530438eaef46f8e8a2ad, type: 3}
+  - city: Kathmandu
+    airportCodes:
+    - KTM
+    normal: {fileID: 2800000, guid: 49c60befc4689a24d9ea10377b106e18, type: 3}
+    alpha: {fileID: 2800000, guid: 0bfa40d4f2128bf4ebccc9fb929d6b0c, type: 3}
+  - city: Sepang
+    airportCodes:
+    - KUL
+    normal: {fileID: 2800000, guid: c2dc20c06800ac44bbc14daa2e180eec, type: 3}
+    alpha: {fileID: 2800000, guid: 705a8355a043776479117a977721fcf0, type: 3}
+  - city: Los Angeles
+    airportCodes:
+    - LAX
+    normal: {fileID: 2800000, guid: 367ed5e342e893c46b022cd06c9b702c, type: 3}
+    alpha: {fileID: 2800000, guid: 0b1b84f3a43337b428176b6d81b27268, type: 3}
+  - city: Langkawi
+    airportCodes:
+    - LGK
+    normal: {fileID: 2800000, guid: ec15c935c8163304994d4c147ebb20d1, type: 3}
+    alpha: {fileID: 2800000, guid: 97a6131505dc0fc479ee7ba26cc234de, type: 3}
+  - city: London
+    airportCodes:
+    - LHR
+    normal: {fileID: 2800000, guid: 208c3e7dae26fdc40993b2babc77fe15, type: 3}
+    alpha: {fileID: 2800000, guid: 33c62916d3ad2bb41a1bdaa59762e09b, type: 3}
+  - city: Lima
+    airportCodes:
+    - LIM
+    normal: {fileID: 2800000, guid: ab142ae50cfeab443ae9bd05db196b4c, type: 3}
+    alpha: {fileID: 2800000, guid: 4358b2c75c551f6408e771a52414d0d1, type: 3}
+  - city: Lisbon
+    airportCodes:
+    - LIS
+    normal: {fileID: 2800000, guid: 0f48726be558f8b46bfd28d6542f4aa9, type: 3}
+    alpha: {fileID: 2800000, guid: 0791b6534c760b546b9b294f725d5263, type: 3}
+  - city: Luang Phabang
+    airportCodes:
+    - LPQ
+    normal: {fileID: 2800000, guid: 726229e9a7d24834a91fea50d058839c, type: 3}
+    alpha: {fileID: 2800000, guid: 4ecad8b0f24996d43b271e76b25642f3, type: 3}
+  - city: Luton, Luton
+    airportCodes:
+    - LTN
+    normal: {fileID: 2800000, guid: 344f92a5e67d6f64db391e4122ad7e29, type: 3}
+    alpha: {fileID: 2800000, guid: 7c0b61dae820dd545885dc0fe39fba2e, type: 3}
+  - city: Madrid
+    airportCodes:
+    - MAD
+    normal: {fileID: 2800000, guid: 81f535f1e5f42514aa98460f0480274f, type: 3}
+    alpha: {fileID: 2800000, guid: d11d4bf9e91d72441bfbec85042ade32, type: 3}
+  - city: Manchester, Greater Manchester
+    airportCodes:
+    - MAN
+    normal: {fileID: 2800000, guid: 9fe2604bf4286bd41a77399d38fcbf60, type: 3}
+    alpha: {fileID: 2800000, guid: cd04d8e1664d530489828450bc35680d, type: 3}
+  - city: Melbourne
+    airportCodes:
+    - MEL
+    normal: {fileID: 2800000, guid: 10d85d9fc5c2170429e18202ff108ba3, type: 3}
+    alpha: {fileID: 2800000, guid: 1686875336cb0864f8ecc93ebd0d7901, type: 3}
+  - city: Mexico City
+    airportCodes:
+    - MEX
+    normal: {fileID: 2800000, guid: e78722baced3d044d8fcae281511a38b, type: 3}
+    alpha: {fileID: 2800000, guid: f66b3facdf6194d43b3b038570b7185e, type: 3}
+  - city: Miami
+    airportCodes:
+    - MIA
+    normal: {fileID: 2800000, guid: 99f9351ebdcb05248917c2225c4fd042, type: 3}
+    alpha: {fileID: 2800000, guid: 99e266aabd9cb2e46bcff0c4f2d64f2f, type: 3}
+  - city: "Mal\xE9"
+    airportCodes:
+    - MLE
+    normal: {fileID: 2800000, guid: b4c6bd004bd0d56439863c2b00791a23, type: 3}
+    alpha: {fileID: 2800000, guid: 0ed783e77763f644aaa0a355adb78c09, type: 3}
+  - city: Manila (Pasay)
+    airportCodes:
+    - MNL
+    normal: {fileID: 2800000, guid: 86d628577b40cce4da9e6680d301b582, type: 3}
+    alpha: {fileID: 2800000, guid: 92459d1c07ea5af4f8b4ba53b4239a38, type: 3}
+  - city: Ferno (VA)
+    airportCodes:
+    - MXP
+    normal: {fileID: 2800000, guid: 4d616fc8163b2e94281d3fb0a0f536eb, type: 3}
+    alpha: {fileID: 2800000, guid: c2e5c4517fa24f549afb3f5edf52af6a, type: 3}
+  - city: Nairobi
+    airportCodes:
+    - NBO
+    normal: {fileID: 2800000, guid: ba79769543ec22d4aabcb50bd5573936, type: 3}
+    alpha: {fileID: 2800000, guid: 062edddc2b0bc5a45bc46cba587ae151, type: 3}
+  - city: Tokoname
+    airportCodes:
+    - NGO
+    normal: {fileID: 2800000, guid: 00a3713d6c637eb4ca787c39e8415c96, type: 3}
+    alpha: {fileID: 2800000, guid: 2e5fedf12dfa1bc4da0b9148e9145348, type: 3}
+  - city: Narita
+    airportCodes:
+    - NRT
+    normal: {fileID: 2800000, guid: 425b5604e798d274ead02a1ed0cbcdbc, type: 3}
+    alpha: {fileID: 2800000, guid: 9269208c420e010499c1e12b765932b4, type: 3}
+  - city: Naha
+    airportCodes:
+    - OKA
+    normal: {fileID: 2800000, guid: 5c4c606bebd932a4887d8387ff5dbdd7, type: 3}
+    alpha: {fileID: 2800000, guid: 675476344961f6945bc9fe19c6cb2802, type: 3}
+  - city: Oslo (Gardermoen)
+    airportCodes:
+    - OSL
+    normal: {fileID: 2800000, guid: a25342e9d554a854e8a41e16ef09fd7d, type: 3}
+    alpha: {fileID: 2800000, guid: c5be62de875a1234db625024a7c64b01, type: 3}
+  - city: Beijing
+    airportCodes:
+    - PEK
+    normal: {fileID: 2800000, guid: 4a1723150d92bd9419eb07fbf55945b0, type: 3}
+    alpha: {fileID: 2800000, guid: 87176f6eacfa4304a8564fcc8ea54805, type: 3}
+  - city: Penang
+    airportCodes:
+    - PEN
+    normal: {fileID: 2800000, guid: 2e4b0a1b481aa5f47ab315b580eaaf7f, type: 3}
+    alpha: {fileID: 2800000, guid: d10b151fae8122a4f81591c65e62394c, type: 3}
+  - city: Perth
+    airportCodes:
+    - PER
+    normal: {fileID: 2800000, guid: 00ba271c854e9f746a1016a3f8b1aa5f, type: 3}
+    alpha: {fileID: 2800000, guid: b9526c4d57af3104ebf990b168344761, type: 3}
+  - city: Prague
+    airportCodes:
+    - PRG
+    normal: {fileID: 2800000, guid: 35ca8b2ea207ac34380134ca5b6cab00, type: 3}
+    alpha: {fileID: 2800000, guid: 2beb2b625644a6945a73e55b7c114fb8, type: 3}
+  - city: Busan
+    airportCodes:
+    - PUS
+    normal: {fileID: 2800000, guid: afdc06a607e996e4b9d83170a5d796ee, type: 3}
+    alpha: {fileID: 2800000, guid: 0ae9166931b2b4444ba64f3d10cf546b, type: 3}
+  - city: Shanghai (Pudong)
+    airportCodes:
+    - PVG
+    normal: {fileID: 2800000, guid: 030eea87c0cf1b94e93041c08daa5138, type: 3}
+    alpha: {fileID: 2800000, guid: 646d7fac79444b24f8617d810f00903c, type: 3}
+  - city: Yangon
+    airportCodes:
+    - RGN
+    normal: {fileID: 2800000, guid: d4f33b8d3c5117748b1ba5c6dfc7fb61, type: 3}
+    alpha: {fileID: 2800000, guid: f7d19c8b165f9de449bdb18af0ca9cc5, type: 3}
+  - city: Natori
+    airportCodes:
+    - SDJ
+    normal: {fileID: 2800000, guid: f1f3eb0513f5f324db145e44e190aa96, type: 3}
+    alpha: {fileID: 2800000, guid: 3693af860678b3a498ed9aa0a85e36e7, type: 3}
+  - city: Seattle
+    airportCodes:
+    - SEA
+    normal: {fileID: 2800000, guid: 3989e4f5edf39364a9b2e7cfb39851ed, type: 3}
+    alpha: {fileID: 2800000, guid: a53bad49e6418fd408a6ebb96e954509, type: 3}
+  - city: San Francisco
+    airportCodes:
+    - SFO
+    normal: {fileID: 2800000, guid: ee5c7f336a14fdf4fa635912d12b1fc1, type: 3}
+    alpha: {fileID: 2800000, guid: 060be0e1f37a5e745a546e0acd855386, type: 3}
+  - city: Ho Chi Minh City
+    airportCodes:
+    - SGN
+    normal: {fileID: 2800000, guid: a80e43ea8184d08468bb22bba1a00898, type: 3}
+    alpha: {fileID: 2800000, guid: b35bfa5757feb1247a5333a40b035b8f, type: 3}
+  - city: Singapore
+    airportCodes:
+    - SIN
+    normal: {fileID: 2800000, guid: b1a2d7e4e01e3dc40bcd89fad3be5797, type: 3}
+    alpha: {fileID: 2800000, guid: c861f40a78a3ef9488ee8e478534e768, type: 3}
+  - city: Sydney (Mascot)
+    airportCodes:
+    - SYD
+    normal: {fileID: 2800000, guid: a0efa47c24f4d6f47b63dd9140779aa7, type: 3}
+    alpha: {fileID: 2800000, guid: 4aa1191ab7f1a6c4a8de7058701ccf29, type: 3}
+  - city: Shenzhen
+    airportCodes:
+    - SZX
+    normal: {fileID: 2800000, guid: ec1bff1e451f3db4c98bb8473ef3f380, type: 3}
+    alpha: {fileID: 2800000, guid: f6671e797e0ec8b469d4a9dac650ec8e, type: 3}
+  - city: Qingdao (Jiaozhou)
+    airportCodes:
+    - TAO
+    normal: {fileID: 2800000, guid: cb3276fccc087b34abfc12fd4661ba3e, type: 3}
+    alpha: {fileID: 2800000, guid: 9dec2329f17c19144b5c1ae3543edb73, type: 3}
+  - city: Chengdu (Jianyang)
+    airportCodes:
+    - TFU
+    normal: {fileID: 2800000, guid: a9733603ea6d47e4fbc9aa300f63bc30, type: 3}
+    alpha: {fileID: 2800000, guid: abc79b2c4f1c0ef4a9809215abf935e4, type: 3}
+  - city: Rinas
+    airportCodes:
+    - TIA
+    normal: {fileID: 2800000, guid: dd5cb195ea6f6d84f983195c77ce0ab2, type: 3}
+    alpha: {fileID: 2800000, guid: 3d060bd2a584e2f46a7fb09be86de8b7, type: 3}
+  - city: Taoyuan
+    airportCodes:
+    - TPE
+    normal: {fileID: 2800000, guid: 171a504884a8b9649a28ff3c2a11dd99, type: 3}
+    alpha: {fileID: 2800000, guid: 2271a48fdb4621b4ca42b66cae254ff3, type: 3}
+  - city: Thiruvananthapuram
+    airportCodes:
+    - TRV
+    normal: {fileID: 2800000, guid: 922469c60acd70249a6af220c8320ac0, type: 3}
+    alpha: {fileID: 2800000, guid: 3a10bd0e200e83640a33c07a4791abc3, type: 3}
+  - city: Quito
+    airportCodes:
+    - UIO
+    normal: {fileID: 2800000, guid: 4cf9c433a5e604a40becde21316b4c46, type: 3}
+    alpha: {fileID: 2800000, guid: 33a206794c45f15439e65a9fd7dde2f5, type: 3}
+  - city: Na Thon (Ko Samui Island)
+    airportCodes:
+    - USM
+    normal: {fileID: 2800000, guid: a280503c79575e846a0a4f38df702df9, type: 3}
+    alpha: {fileID: 2800000, guid: ad9c585b5502e6e42af914ea08ac6eed, type: 3}
+  - city: Vienna
+    airportCodes:
+    - VIE
+    normal: {fileID: 2800000, guid: a1f0103f6f0c3bc488fbdbf580238079, type: 3}
+    alpha: {fileID: 2800000, guid: 4f822c9424609554799762791c3a7300, type: 3}
+  - city: Vientiane
+    airportCodes:
+    - VTE
+    normal: {fileID: 2800000, guid: 05f8fa36b11935541b9aa5cc8d11c522, type: 3}
+    alpha: {fileID: 2800000, guid: b04f540f1034f294b8ff9027af14d994, type: 3}
+  - city: Warsaw
+    airportCodes:
+    - WAW
+    normal: {fileID: 2800000, guid: adf3f95f838e3d5408d87cf5affda849, type: 3}
+    alpha: {fileID: 2800000, guid: b08a025abd07947498a55348e0bbbba8, type: 3}
+  - city: Xiamen
+    airportCodes:
+    - XMN
+    normal: {fileID: 2800000, guid: 54d519912f7476044b1e4f5aac479970, type: 3}
+    alpha: {fileID: 2800000, guid: 55f2f3e0c2d5a7a4581532a69e91c2a0, type: 3}
+  - city: Vancouver
+    airportCodes:
+    - YVR
+    normal: {fileID: 2800000, guid: 53eff2cda9f729a43b0de2ab5a4515b9, type: 3}
+    alpha: {fileID: 2800000, guid: 4557a20f7d7ed174fa54e8ed1b62bae2, type: 3}
+  - city: Zurich
+    airportCodes:
+    - ZRH
+    normal: {fileID: 2800000, guid: b0ae7c8a076fd3444a1b4769c0aa8bb9, type: 3}
+    alpha: {fileID: 2800000, guid: f016db3b82b739c44aca4fe264206ed5, type: 3}

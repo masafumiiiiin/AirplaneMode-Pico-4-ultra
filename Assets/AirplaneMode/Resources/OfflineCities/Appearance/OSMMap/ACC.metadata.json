@@ -1,0 +1,12 @@
+{
+  "airportId": "ACC",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/ACC/Ground",
+  "tileCount": 9,
+  "buildingObjects": 50247,
+  "chunks": 621,
+  "colouredVertices": 2495139,
+  "sourceMeshSha256": "4b13ef5d3b0841dc296716736e4eac3da4a5eed2069582f0ebe40a94f4328295",
+  "colourSha256": "d4ec79593394f187eab0521191e350125f6135aa40c462a1882ffcdae4c1b567",
+  "bytes": 9983084
+}

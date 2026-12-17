@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Facade
+  m_Shader: {fileID: 4800000, guid: 87138c4da372f1844a9a05d0b8b83efe, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 1191e74164a7d944db5001bb846d6b62, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 2800000, guid: 73699550ed584404c89418095c5c1e4f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RoughMap:
+        m_Texture: {fileID: 2800000, guid: 03ebc917b67345b4583fec6d7bab0360, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _WindowEmissionMask:
+        m_Texture: {fileID: 2800000, guid: d172ce65303b1fb4baa922b4f4976810, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _EdgeFadeMetres: 800
+    - _EdgeNoiseMetres: 160
+    - _NightEmissionStrength: 0
+    - _RegionVisibility: 1
+    - _WindowAmount: 0.65
+    m_Colors:
+    - _BaseColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
+    - _BoundaryGroundColor: {r: 0, g: 0, b: 0, a: 0}
+    - _CityBounds: {r: -4500, g: 4500, b: -4500, a: 4500}
+    - _NightEmissionColor: {r: 0, g: 0, b: 0, a: 0}
+    - _WindowColor: {r: 0.11999995, g: 0.20999995, b: 0.26999995, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

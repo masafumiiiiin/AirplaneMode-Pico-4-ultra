@@ -1,0 +1,182 @@
+{
+  "Meal_Standard": {
+    "source": "in-flight_tray_food_demo_2.glb",
+    "fbx": "Meal_Standard.fbx",
+    "triangles": 138391,
+    "bounds_blender": [
+      [
+        -0.09871060401201248,
+        -0.14249999821186066,
+        0.0
+      ],
+      [
+        0.09871060401201248,
+        0.14249999821186066,
+        0.059570856392383575
+      ]
+    ],
+    "materials": {
+      "SY_basic_black_rubber": {},
+      "SY_basic_plastic_white": {},
+      "coffee": {
+        "base": "Meal_Standard_coffee_base.png"
+      },
+      "material_0.001": {
+        "base": "Meal_Standard_material_0_001_base.png"
+      },
+      "material_1.001": {
+        "base": "Meal_Standard_material_1_001_base.png"
+      },
+      "material_2.001": {
+        "base": "Meal_Standard_material_2_001_base.png"
+      },
+      "material_3.001": {},
+      "model": {
+        "base": "Meal_Standard_model_base.png"
+      },
+      "material_0": {
+        "base": "Meal_Standard_material_0_base.png"
+      },
+      "material0": {
+        "base": "Meal_Standard_material0_base.png"
+      },
+      "material0.001": {
+        "base": "Meal_Standard_material0_001_base.png"
+      },
+      "Material.001": {
+        "base": "Meal_Standard_Material_001_base.png"
+      },
+      "defaultMat.002": {
+        "base": "Meal_Standard_defaultMat_002_base.png"
+      },
+      "defaultMat.006": {
+        "base": "Meal_Standard_defaultMat_006_base.png"
+      }
+    }
+  },
+  "Meal_Light": {
+    "source": "in-flight_tray_food_demo_2.glb",
+    "fbx": "Meal_Light.fbx",
+    "triangles": 50061,
+    "bounds_blender": [
+      [
+        -0.07749664038419724,
+        -0.07398173958063126,
+        0.0
+      ],
+      [
+        0.07749999314546585,
+        0.07396417111158371,
+        0.06645417213439941
+      ]
+    ],
+    "materials": {
+      "material_0.002": {
+        "base": "Meal_Light_material_0_002_base.png"
+      },
+      "material_1.002": {
+        "base": "Meal_Light_material_1_002_base.png"
+      },
+      "material_2.002": {
+        "base": "Meal_Light_material_2_002_base.png"
+      },
+      "material_3.002": {}
+    }
+  },
+  "Meal_Vegetarian": {
+    "source": "sweet_potato__red_rice_bowl_scaniverse_lidar.glb",
+    "fbx": "Meal_Vegetarian.fbx",
+    "triangles": 99998,
+    "bounds_blender": [
+      [
+        -0.10249999910593033,
+        -0.10213589668273926,
+        -1.2198688636999577e-05
+      ],
+      [
+        0.10249190032482147,
+        0.10212168842554092,
+        0.06762048602104187
+      ]
+    ],
+    "materials": {
+      "main": {
+        "base": "Meal_Vegetarian_main_base.png"
+      }
+    }
+  },
+  "Drink_Water": {
+    "source": "plastic_water_bottle.glb",
+    "fbx": "Drink_Water.fbx",
+    "triangles": 35041,
+    "bounds_blender": [
+      [
+        -0.02838069200515747,
+        -0.02838069200515747,
+        1.856014648637938e-07
+      ],
+      [
+        0.02838069014251232,
+        0.02839864417910576,
+        0.18509481847286224
+      ]
+    ],
+    "materials": {
+      "Plastic_transparent": {},
+      "plastic_blue": {},
+      "label": {},
+      "water": {}
+    }
+  },
+  "Drink_Cola": {
+    "source": "coke_02.glb",
+    "fbx": "Drink_Cola.fbx",
+    "triangles": 2000,
+    "bounds_blender": [
+      [
+        -0.025836069136857986,
+        -0.025836076587438583,
+        0.0
+      ],
+      [
+        0.025836069136857986,
+        0.025836076587438583,
+        0.13500000536441803
+      ]
+    ],
+    "materials": {
+      "coke_02": {
+        "base": "Drink_Cola_coke_02_base.png",
+        "normal": "Drink_Cola_coke_02_normal.png"
+      }
+    }
+  },
+  "Drink_Coffee": {
+    "source": "cup_of_coffee.glb",
+    "fbx": "Drink_Coffee.fbx",
+    "triangles": 39616,
+    "bounds_blender": [
+      [
+        -0.050381213426589966,
+        -0.0624999962747097,
+        0.0
+      ],
+      [
+        0.050381213426589966,
+        0.0624999962747097,
+        0.04884297028183937
+      ]
+    ],
+    "materials": {
+      "CUP_Baked": {
+        "base": "Drink_Coffee_CUP_Baked_base.png"
+      },
+      "Coffee_Baked": {
+        "base": "Drink_Coffee_Coffee_Baked_base.png"
+      },
+      "Plate_Baked": {
+        "base": "Drink_Coffee_Plate_Baked_base.png"
+      }
+    }
+  }
+}

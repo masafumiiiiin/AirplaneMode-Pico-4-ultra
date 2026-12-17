@@ -1,0 +1,12 @@
+{
+  "airportId": "BCN",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/BCN/Ground",
+  "tileCount": 9,
+  "buildingObjects": 21932,
+  "chunks": 419,
+  "colouredVertices": 1656588,
+  "sourceMeshSha256": "74906786dd921d09476fe012e4425f6780f5b06f4bd73c11cb65ba75c4015c3f",
+  "colourSha256": "74b69e05dc76ba0c68f27bc59265f4e81628768e3dc713aebd2113717773f93c",
+  "bytes": 6628072
+}

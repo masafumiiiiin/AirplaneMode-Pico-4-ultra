@@ -1,0 +1,12 @@
+{
+  "airportId": "AKL",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/AKL/Ground",
+  "tileCount": 9,
+  "buildingObjects": 7257,
+  "chunks": 240,
+  "colouredVertices": 386715,
+  "sourceMeshSha256": "31ebde43b566bf9178b82f7d5b065ba9092cfc3bdaab355ae3647bc87bbc63d9",
+  "colourSha256": "26aaa19e0c15cf12d3228e4b1a09607864bab77162bdc8576736eb011bcbecc3",
+  "bytes": 1547864
+}

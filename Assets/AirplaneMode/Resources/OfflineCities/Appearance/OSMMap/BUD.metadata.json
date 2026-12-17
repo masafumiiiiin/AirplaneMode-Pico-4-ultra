@@ -1,0 +1,12 @@
+{
+  "airportId": "BUD",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/BUD/Ground",
+  "tileCount": 9,
+  "buildingObjects": 31950,
+  "chunks": 522,
+  "colouredVertices": 1397283,
+  "sourceMeshSha256": "5db1f3215d5dcf20224c116d9b585251ea99c636fdf0edbd3ad3bc22f209e574",
+  "colourSha256": "26e72101495009715e38db5a9138f57dcce42e222d29d2083e55302dd744137c",
+  "bytes": 5591264
+}

@@ -1,0 +1,12 @@
+{
+  "airportId": "AUH",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/AUH/Ground",
+  "tileCount": 9,
+  "buildingObjects": 4603,
+  "chunks": 365,
+  "colouredVertices": 206532,
+  "sourceMeshSha256": "3c1a1d70e130cac79ad485e040f56cd48a28c80835546d840f66b85d38b79f96",
+  "colourSha256": "c7132bf67ba0c030d329ef6e52a7fbe875af1ac3f51860f60a6f93d63ced884a",
+  "bytes": 827632
+}
