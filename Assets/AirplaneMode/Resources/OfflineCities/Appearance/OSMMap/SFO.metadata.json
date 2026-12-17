@@ -1,0 +1,12 @@
+{
+  "airportId": "SFO",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/SFO/Ground",
+  "tileCount": 9,
+  "buildingObjects": 26699,
+  "chunks": 368,
+  "colouredVertices": 1785093,
+  "sourceMeshSha256": "dbd3fa891bf000f0f6a733a201048640d86a764c6ffd71426f4f47031059b4ea",
+  "colourSha256": "f481fe5b176de736e72ac42a4697c470ae254dd091efa166ee5615d1edcc1589",
+  "bytes": 7141888
+}

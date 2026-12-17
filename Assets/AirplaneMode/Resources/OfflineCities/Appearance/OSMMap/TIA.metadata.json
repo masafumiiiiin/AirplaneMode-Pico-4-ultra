@@ -1,0 +1,12 @@
+{
+  "airportId": "TIA",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/TIA/Ground",
+  "tileCount": 9,
+  "buildingObjects": 8958,
+  "chunks": 334,
+  "colouredVertices": 344121,
+  "sourceMeshSha256": "54091e19e41d9a3a77331f96b93fd80e9b7571c927286b5df0519d11eac5bad7",
+  "colourSha256": "7bb2a06fd989eac56d1882136d0b9a762af5ba25f88f1f704037988e83b941ff",
+  "bytes": 1377864
+}

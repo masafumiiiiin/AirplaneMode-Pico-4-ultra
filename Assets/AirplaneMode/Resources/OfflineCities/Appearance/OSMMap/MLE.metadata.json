@@ -1,0 +1,12 @@
+{
+  "airportId": "MLE",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/MLE/Ground",
+  "tileCount": 9,
+  "buildingObjects": 3717,
+  "chunks": 128,
+  "colouredVertices": 216894,
+  "sourceMeshSha256": "457e2fdee59c7834a01877b0728bbfe501bdcb5038ff5c41a48340bd9d0a67e8",
+  "colourSha256": "596d7be7cd8e536e18b89427def907e31ce7de51135f1bcf9c13c5f2168b7962",
+  "bytes": 868132
+}

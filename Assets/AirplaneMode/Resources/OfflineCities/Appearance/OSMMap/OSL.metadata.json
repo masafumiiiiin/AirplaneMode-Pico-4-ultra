@@ -1,0 +1,12 @@
+{
+  "airportId": "OSL",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/OSL/Ground",
+  "tileCount": 9,
+  "buildingObjects": 5434,
+  "chunks": 455,
+  "colouredVertices": 340365,
+  "sourceMeshSha256": "e90945810437d707bf14518746bf28c66dc3184474b62d3e754771338ea1f7c2",
+  "colourSha256": "ca5a267e64ebd367400f0da24b82e066ee155d69e2bdbbef90099f321ebbb33f",
+  "bytes": 1363324
+}

@@ -1,0 +1,12 @@
+{
+  "airportId": "VTE",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/VTE/Ground",
+  "tileCount": 9,
+  "buildingObjects": 11887,
+  "chunks": 317,
+  "colouredVertices": 576678,
+  "sourceMeshSha256": "1b414e9abbdccbd6068f31ad57385008b56310fe31702379210ca7c174f2af1a",
+  "colourSha256": "b30b684bbb1b0ff7f519380e491804b6117e808fd1c0b883f57339fffd976d97",
+  "bytes": 2308024
+}

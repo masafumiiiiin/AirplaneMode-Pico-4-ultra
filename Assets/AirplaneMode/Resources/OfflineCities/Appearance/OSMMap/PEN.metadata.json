@@ -1,0 +1,12 @@
+{
+  "airportId": "PEN",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/PEN/Ground",
+  "tileCount": 9,
+  "buildingObjects": 5958,
+  "chunks": 332,
+  "colouredVertices": 288507,
+  "sourceMeshSha256": "c5764058e5900ae80b9451ec8287afb016a4b1cbe0df0e684cbb22748335c023",
+  "colourSha256": "afeb349a8245bf9f1ab040d8070a16c1b2853f2db7ed58a389705a65b853ac53",
+  "bytes": 1155400
+}

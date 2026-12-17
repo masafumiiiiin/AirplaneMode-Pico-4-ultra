@@ -1,0 +1,12 @@
+{
+  "airportId": "MNL",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/MNL/Ground",
+  "tileCount": 9,
+  "buildingObjects": 124578,
+  "chunks": 640,
+  "colouredVertices": 4085556,
+  "sourceMeshSha256": "da172738b161ae85aa66db9145811e0aa113a29a15ffab5774144ea10bce943d",
+  "colourSha256": "816ab89dd7664c399c8f69516e4e44eacbcd67b048ee678bd7b8e275ee285804",
+  "bytes": 16344828
+}

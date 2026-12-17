@@ -1,0 +1,12 @@
+{
+  "airportId": "YVR",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/YVR/Ground",
+  "tileCount": 9,
+  "buildingObjects": 25085,
+  "chunks": 380,
+  "colouredVertices": 1347420,
+  "sourceMeshSha256": "adee3408bd441d259c6c221bbb4c05638054b9ea9df92be73c6df7c14d7fe3f1",
+  "colourSha256": "030f6554ea36d34a57b2c339a036e38dda7d7690a7cb9c1c4fef1b67191ebde4",
+  "bytes": 5391244
+}

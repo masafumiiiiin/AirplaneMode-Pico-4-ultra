@@ -1,0 +1,12 @@
+{
+  "airportId": "XMN",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/XMN/Ground",
+  "tileCount": 9,
+  "buildingObjects": 2136,
+  "chunks": 358,
+  "colouredVertices": 131214,
+  "sourceMeshSha256": "c1405e661034f962721de48f399f71bcae9df30ed81fdce958531e4fd733f340",
+  "colourSha256": "b8fadbf17ca14a8fce5fea61f18da9f4caaf5f42da405c3eee6ea4cd4053d2e7",
+  "bytes": 526332
+}

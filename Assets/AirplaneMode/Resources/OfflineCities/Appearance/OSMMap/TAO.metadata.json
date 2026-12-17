@@ -1,0 +1,12 @@
+{
+  "airportId": "TAO",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/TAO/Ground",
+  "tileCount": 9,
+  "buildingObjects": 134,
+  "chunks": 62,
+  "colouredVertices": 8328,
+  "sourceMeshSha256": "53a1414097fff2399d5a61aec37294811977b38ea59388f1152537ec8ddb14d8",
+  "colourSha256": "62aae10ff12a589210b2954bfec852a15af7ce45092cddf470d61ac0e288a820",
+  "bytes": 33604
+}

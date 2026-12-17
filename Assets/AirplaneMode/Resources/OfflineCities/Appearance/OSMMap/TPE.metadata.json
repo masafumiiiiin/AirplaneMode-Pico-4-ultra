@@ -1,0 +1,12 @@
+{
+  "airportId": "TPE",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/TPE/Ground",
+  "tileCount": 9,
+  "buildingObjects": 2711,
+  "chunks": 386,
+  "colouredVertices": 123960,
+  "sourceMeshSha256": "278b82cd8adc6b88480b5dea672e95098500e5b3546ceb7af044042fed1a7d73",
+  "colourSha256": "bfd05d05bb2fff7dc907e80229f039b6268ab0905115d0983c1b1ee11e60a46b",
+  "bytes": 497428
+}

@@ -1,0 +1,12 @@
+{
+  "airportId": "VIE",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/VIE/Ground",
+  "tileCount": 9,
+  "buildingObjects": 6596,
+  "chunks": 334,
+  "colouredVertices": 343338,
+  "sourceMeshSha256": "5a09238b55ef61f5c14c53aaf7582e64b0e76285fe127f0159c67bbd43ca8d31",
+  "colourSha256": "e3b9722d8deeeb9cbae6fbb475b9f162dfdb0853e6c9c2635a3bfb2e5d44b5a0",
+  "bytes": 1374732
+}

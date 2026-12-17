@@ -1,0 +1,12 @@
+{
+  "airportId": "UIO",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/UIO/Ground",
+  "tileCount": 9,
+  "buildingObjects": 918,
+  "chunks": 129,
+  "colouredVertices": 36747,
+  "sourceMeshSha256": "e65cd2d04aa3213994abd65746a2799f7d45d22e98688a15d138d8760449d73a",
+  "colourSha256": "67109c7679e6397ce32bbc3bb37456f4d13f3ca209bc47ed4af0ab1f12408458",
+  "bytes": 147548
+}

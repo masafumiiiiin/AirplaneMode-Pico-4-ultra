@@ -1,0 +1,12 @@
+{
+  "airportId": "PER",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/PER/Ground",
+  "tileCount": 9,
+  "buildingObjects": 20468,
+  "chunks": 546,
+  "colouredVertices": 989604,
+  "sourceMeshSha256": "726c22b5e16324367b82b5fa51d44aa2be69288420321e06545d8cf2d9f5a2b8",
+  "colourSha256": "f1f369bac649a581521d20968882a84e2ce06402c58012f93bb543cf0783b856",
+  "bytes": 3960644
+}

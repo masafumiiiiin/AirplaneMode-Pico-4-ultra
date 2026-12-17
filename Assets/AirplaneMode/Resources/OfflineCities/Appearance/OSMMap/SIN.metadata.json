@@ -1,0 +1,12 @@
+{
+  "airportId": "SIN",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/SIN/Ground",
+  "tileCount": 9,
+  "buildingObjects": 5118,
+  "chunks": 434,
+  "colouredVertices": 446925,
+  "sourceMeshSha256": "78fdb1f9eb0159b07eb67d1c9b65ec2df6c369165b07625faba589712dd13443",
+  "colourSha256": "aa8719f5e823e05b3d046dbc2870bbcf4e6e442d8dd3afdd9103c7a145ca0d25",
+  "bytes": 1789480
+}

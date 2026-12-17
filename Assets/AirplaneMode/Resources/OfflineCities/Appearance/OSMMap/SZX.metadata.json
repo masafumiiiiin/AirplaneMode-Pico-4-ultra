@@ -1,0 +1,12 @@
+{
+  "airportId": "SZX",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/SZX/Ground",
+  "tileCount": 9,
+  "buildingObjects": 1676,
+  "chunks": 303,
+  "colouredVertices": 110925,
+  "sourceMeshSha256": "a09330ca06da47e755b8be61d96d100976fede48f42f7c2f047814e481086803",
+  "colourSha256": "3c87b47ac52da182e74ab8cb6fed244f598d4907dfcc55eb1275a6bc212cfdcd",
+  "bytes": 444956
+}

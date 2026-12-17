@@ -1,0 +1,12 @@
+{
+  "airportId": "PRG",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/PRG/Ground",
+  "tileCount": 9,
+  "buildingObjects": 13963,
+  "chunks": 481,
+  "colouredVertices": 908019,
+  "sourceMeshSha256": "f2d9ddc1c89fec9856952967a682f13c5346a14c829e3e91f61aaca2ee9d0d00",
+  "colourSha256": "4a8adac7968a17b41526eea40449e05d7133b9e1780851133c27a8ec3aed8870",
+  "bytes": 3634044
+}

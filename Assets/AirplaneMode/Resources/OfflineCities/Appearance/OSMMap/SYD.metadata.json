@@ -1,0 +1,12 @@
+{
+  "airportId": "SYD",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/SYD/Ground",
+  "tileCount": 9,
+  "buildingObjects": 12726,
+  "chunks": 479,
+  "colouredVertices": 808410,
+  "sourceMeshSha256": "fdf0e0c865d41864afd2297a08c3b8e46415c98883b56e496a110deb526260ec",
+  "colourSha256": "a86173733a74f9fe1b8b56853e41fedb83935248b790371c08a6e639a5fdcf3c",
+  "bytes": 3235600
+}

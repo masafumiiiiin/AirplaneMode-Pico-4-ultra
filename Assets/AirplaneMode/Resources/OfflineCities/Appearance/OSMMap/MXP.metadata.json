@@ -1,0 +1,12 @@
+{
+  "airportId": "MXP",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/MXP/Ground",
+  "tileCount": 9,
+  "buildingObjects": 17479,
+  "chunks": 508,
+  "colouredVertices": 883707,
+  "sourceMeshSha256": "d36928ff76bfd53f001ea28390162b031360d40ec9cf8ae7fb07b4288860ee79",
+  "colourSha256": "f1efb5909fabf6fb70ebcab1c63e8377f35055ac749bca4f265dc4244184fe0f",
+  "bytes": 3536904
+}

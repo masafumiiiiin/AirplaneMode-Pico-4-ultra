@@ -1,0 +1,12 @@
+{
+  "airportId": "TRV",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/TRV/Ground",
+  "tileCount": 9,
+  "buildingObjects": 60461,
+  "chunks": 436,
+  "colouredVertices": 2179647,
+  "sourceMeshSha256": "1099b4d352bc5987ebf7f901a09a4f7c01d4253f7b321d991a3297454ab685ae",
+  "colourSha256": "325733e4f288cffc01fc470cabb560f7eb2c657c756971ac93e690b9204c0f51",
+  "bytes": 8720376
+}

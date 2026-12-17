@@ -1,0 +1,12 @@
+{
+  "airportId": "ZRH",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/ZRH/Ground",
+  "tileCount": 9,
+  "buildingObjects": 15073,
+  "chunks": 563,
+  "colouredVertices": 888534,
+  "sourceMeshSha256": "a997e3a573be7583da7fc44cef58d9662f962b65c3a8e84be2027ddacc474d85",
+  "colourSha256": "bb72dffa1bb8a8979582d0066a9784103e9387c867f40590c5debea13aca9678",
+  "bytes": 3556432
+}

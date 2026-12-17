@@ -1,0 +1,12 @@
+{
+  "airportId": "NBO",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/NBO/Ground",
+  "tileCount": 9,
+  "buildingObjects": 42856,
+  "chunks": 389,
+  "colouredVertices": 1871622,
+  "sourceMeshSha256": "1a7b494730241f33d28c3299d1abb99065e76a310b69c152f1d64b6d2403a6a0",
+  "colourSha256": "8ebbefe777101ec6491c68447a412e52965803b2b698f2a39230f9f066ee63a9",
+  "bytes": 7488088
+}

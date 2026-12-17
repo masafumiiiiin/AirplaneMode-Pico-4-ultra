@@ -1,0 +1,12 @@
+{
+  "airportId": "PUS",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/PUS/Ground",
+  "tileCount": 9,
+  "buildingObjects": 2191,
+  "chunks": 163,
+  "colouredVertices": 95922,
+  "sourceMeshSha256": "5842c8c26b1b41733aec4055c5590226c7638d449b25baf805516f3271048849",
+  "colourSha256": "066633e8dea363f6219ff555485356522733aeac75a49eaaae905323f33a265a",
+  "bytes": 384384
+}

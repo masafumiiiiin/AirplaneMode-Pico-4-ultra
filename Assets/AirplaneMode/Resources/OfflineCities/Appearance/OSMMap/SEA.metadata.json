@@ -1,0 +1,12 @@
+{
+  "airportId": "SEA",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/SEA/Ground",
+  "tileCount": 9,
+  "buildingObjects": 28986,
+  "chunks": 595,
+  "colouredVertices": 1390425,
+  "sourceMeshSha256": "9533af48b3bc44a96f9d6ac60107444ee556e22d433eb4f279c90add38caed77",
+  "colourSha256": "4b6fb0661554685f744f8d232d0c9495f3ed9ff8eeb0a219aa324adea2e138d4",
+  "bytes": 5564124
+}

@@ -1,0 +1,12 @@
+{
+  "airportId": "OKA",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/OKA/Ground",
+  "tileCount": 9,
+  "buildingObjects": 20910,
+  "chunks": 260,
+  "colouredVertices": 1050489,
+  "sourceMeshSha256": "2dd873d850433cd46819fd7056264b121a850bb50c899577f18270470cfee6b2",
+  "colourSha256": "117403cb6397799917f1cf5a8829b70b42306d0a8e0fc939a2ca4d9ed9d8afbe",
+  "bytes": 4203040
+}

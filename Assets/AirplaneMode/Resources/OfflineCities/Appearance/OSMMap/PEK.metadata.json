@@ -1,0 +1,12 @@
+{
+  "airportId": "PEK",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/PEK/Ground",
+  "tileCount": 9,
+  "buildingObjects": 2721,
+  "chunks": 408,
+  "colouredVertices": 117684,
+  "sourceMeshSha256": "f410ade7c98ad9c9146ddb147dd4a11898f1af8b0b2b1bc08fe938e2b90be8dd",
+  "colourSha256": "09bbf11c0ada2e29fb7b49be5f4c93d9b17e059382d1f4226be6e8880a928a4c",
+  "bytes": 472412
+}

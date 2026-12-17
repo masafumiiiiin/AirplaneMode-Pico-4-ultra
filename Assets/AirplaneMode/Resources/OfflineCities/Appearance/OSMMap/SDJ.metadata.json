@@ -1,0 +1,12 @@
+{
+  "airportId": "SDJ",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/SDJ/Ground",
+  "tileCount": 9,
+  "buildingObjects": 27174,
+  "chunks": 438,
+  "colouredVertices": 1098462,
+  "sourceMeshSha256": "caacc21fafd0febeb79bdaf0137f391b6d2b002404f84358c5a2d49707b7f24d",
+  "colourSha256": "99a874f1ca89212402d56060658864a32b91178db02235e872d49e7073d15456",
+  "bytes": 4395644
+}

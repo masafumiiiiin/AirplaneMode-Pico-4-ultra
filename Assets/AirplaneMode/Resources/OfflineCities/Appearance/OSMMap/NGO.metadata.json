@@ -1,0 +1,12 @@
+{
+  "airportId": "NGO",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/NGO/Ground",
+  "tileCount": 9,
+  "buildingObjects": 1072,
+  "chunks": 98,
+  "colouredVertices": 48843,
+  "sourceMeshSha256": "b4000498985443f7be2f03d0b9a1d2ac35d2e925bc0dabdb7be8af2cb45af0b1",
+  "colourSha256": "bd7ac88d38fe6995c62edf3377108f76a9a0dbaae25b195ef0645b83b29c007a",
+  "bytes": 195808
+}

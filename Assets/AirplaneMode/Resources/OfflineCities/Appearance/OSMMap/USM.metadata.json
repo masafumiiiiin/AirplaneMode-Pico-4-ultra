@@ -1,0 +1,12 @@
+{
+  "airportId": "USM",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/USM/Ground",
+  "tileCount": 9,
+  "buildingObjects": 3268,
+  "chunks": 201,
+  "colouredVertices": 117690,
+  "sourceMeshSha256": "6f58abf1a81ea3ce623970a13d46675c523f477183c2707455f447e746ea37b9",
+  "colourSha256": "8c1e05830fd89fd18486b775b1a8642b446febc7d50aaf6319306a4f3d6f4087",
+  "bytes": 471608
+}

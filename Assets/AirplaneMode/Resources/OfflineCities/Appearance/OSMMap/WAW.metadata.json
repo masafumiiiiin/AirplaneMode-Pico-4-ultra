@@ -1,0 +1,12 @@
+{
+  "airportId": "WAW",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/WAW/Ground",
+  "tileCount": 9,
+  "buildingObjects": 34678,
+  "chunks": 623,
+  "colouredVertices": 2778534,
+  "sourceMeshSha256": "b7a6f3dfc20c6b1313d5959dad113c4b7db49a0a7b4088aec04d4ce1fb03d2f2",
+  "colourSha256": "1e0515a348dd3acaeab673046a94c0ce1db29b00b446c6504b00a4bbd0172830",
+  "bytes": 11116672
+}

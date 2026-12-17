@@ -1,0 +1,12 @@
+{
+  "airportId": "TFU",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/TFU/Ground",
+  "tileCount": 9,
+  "buildingObjects": 210,
+  "chunks": 117,
+  "colouredVertices": 21438,
+  "sourceMeshSha256": "5dfb0314b1cae4c160b9ec4af90966caecee095d57e9e1dedafdb5938f8e4c3d",
+  "colourSha256": "d4dd6755f29482fc600457bfe6934e2c9b3630ee93250483224d258c367d1730",
+  "bytes": 86264
+}

@@ -1,0 +1,12 @@
+{
+  "airportId": "RGN",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/RGN/Ground",
+  "tileCount": 9,
+  "buildingObjects": 12516,
+  "chunks": 472,
+  "colouredVertices": 405981,
+  "sourceMeshSha256": "2021c4d66658cc83f8780dd58dcff486bc739190ca67bd7f03b3728bc8b2fe18",
+  "colourSha256": "25666093f791ebd1f51ac76032bde355c31e7b6e0dce4bd37613bc3c019d0b4d",
+  "bytes": 1625856
+}

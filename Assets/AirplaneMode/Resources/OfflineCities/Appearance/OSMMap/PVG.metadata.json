@@ -1,0 +1,12 @@
+{
+  "airportId": "PVG",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/PVG/Ground",
+  "tileCount": 9,
+  "buildingObjects": 1198,
+  "chunks": 318,
+  "colouredVertices": 56454,
+  "sourceMeshSha256": "8928434d164680b5868eb7fa6c8964c5bac303e96bf60deb018f794201a74f9f",
+  "colourSha256": "df99e31faf01a9afd2201857b0b44bae47a612da3a22ae6d35f3c0c0cd26eb7d",
+  "bytes": 227132
+}
