@@ -1,0 +1,24 @@
+{
+  "airportId": "AMS",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/AMS",
+  "longitude": 4.76389,
+  "latitude": 52.308601,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "07dff1212df2a3a3f913c07963868a5b636d3eac16f6b3aac04d5765b1241989",
+  "plateauMaskSha256": null,
+  "meshSha256": "c70a2f7082e015810f91a888a26e94ea472559dab14f9ae443a1bbefa47004df",
+  "bytes": 24777292,
+  "chunks": 521,
+  "triangles": 688142,
+  "stats": {
+    "building_polygons": 39718,
+    "height_tag": 6105,
+    "courtyards": 47,
+    "assumed_9m": 33340,
+    "levels_times_3m": 273
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

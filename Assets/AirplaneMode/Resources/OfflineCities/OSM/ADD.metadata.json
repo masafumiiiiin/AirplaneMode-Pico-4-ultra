@@ -1,0 +1,24 @@
+{
+  "airportId": "ADD",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/ADD",
+  "longitude": 38.799301,
+  "latitude": 8.97789,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "a56dd1ac25c9d15a74e8b5483869887b940087370d81ed14bc12b21717dcd6d1",
+  "plateauMaskSha256": null,
+  "meshSha256": "96e2d3490800129b43f630c844afd2ada2da163523df73d1edd366122ad87317",
+  "bytes": 4754832,
+  "chunks": 474,
+  "triangles": 131973,
+  "stats": {
+    "building_polygons": 8698,
+    "assumed_9m": 8631,
+    "courtyards": 13,
+    "levels_times_3m": 57,
+    "height_tag": 10
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

@@ -1,0 +1,24 @@
+{
+  "airportId": "ACC",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/ACC",
+  "longitude": -0.16678600013256073,
+  "latitude": 5.605189800262451,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "b2681e82a076ca8dde0ad85e1c4bfb6a0167dbe429f7e7b67a4d22933bde6029",
+  "plateauMaskSha256": null,
+  "meshSha256": "4b13ef5d3b0841dc296716736e4eac3da4a5eed2069582f0ebe40a94f4328295",
+  "bytes": 29946648,
+  "chunks": 621,
+  "triangles": 831713,
+  "stats": {
+    "building_polygons": 50247,
+    "assumed_9m": 41196,
+    "courtyards": 697,
+    "levels_times_3m": 9033,
+    "height_tag": 18
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

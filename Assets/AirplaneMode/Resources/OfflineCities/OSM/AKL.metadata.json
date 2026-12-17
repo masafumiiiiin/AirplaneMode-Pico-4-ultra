@@ -1,0 +1,23 @@
+{
+  "airportId": "AKL",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/AKL",
+  "longitude": 174.786331,
+  "latitude": -37.01199,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "5b01ff9f7356fa32bcdffd639d28a74f041864ecddb603d60e3f89afb92d68b0",
+  "plateauMaskSha256": null,
+  "meshSha256": "31ebde43b566bf9178b82f7d5b065ba9092cfc3bdaab355ae3647bc87bbc63d9",
+  "bytes": 4642512,
+  "chunks": 240,
+  "triangles": 128905,
+  "stats": {
+    "building_polygons": 7257,
+    "assumed_9m": 7225,
+    "courtyards": 11,
+    "levels_times_3m": 32
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

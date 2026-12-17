@@ -1,0 +1,1978 @@
+{
+  "updatedUtc": "2026-12-15T16:43:27.627104+00:00",
+  "airportCount": 104,
+  "countryCount": 55,
+  "counts": {
+    "aerial": 8,
+    "satellite10m": 96,
+    "mapFallback": 0
+  },
+  "airports": [
+    {
+      "airportId": "AKL",
+      "city": "Auckland",
+      "country": "NZ",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/AKL/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2025); 10m satellite fallback",
+      "dates": [
+        "2024-07-11",
+        "2025-06-16"
+      ],
+      "scenes": 2,
+      "sourceBytes": 434923,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "ARN",
+      "city": "Stockholm",
+      "country": "SE",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/ARN/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024); 10m satellite fallback",
+      "dates": [
+        "2024-05-22",
+        "2024-09-29"
+      ],
+      "scenes": 2,
+      "sourceBytes": 551276,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "BER",
+      "city": "Berlin",
+      "country": "DE",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/BER/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2026); 10m satellite fallback",
+      "dates": [
+        "2026-08-27"
+      ],
+      "scenes": 1,
+      "sourceBytes": 557485,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "BKK",
+      "city": "Bangkok",
+      "country": "TH",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/BKK/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2025, 2026); 10m satellite fallback",
+      "dates": [
+        "2025-12-03",
+        "2026-01-12"
+      ],
+      "scenes": 2,
+      "sourceBytes": 853305,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "BNE",
+      "city": "Brisbane",
+      "country": "AU",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/BNE/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2026); 10m satellite fallback",
+      "dates": [
+        "2026-07-13"
+      ],
+      "scenes": 1,
+      "sourceBytes": 617989,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "BUD",
+      "city": "Budapest",
+      "country": "HU",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/BUD/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2025); 10m satellite fallback",
+      "dates": [
+        "2025-08-13"
+      ],
+      "scenes": 1,
+      "sourceBytes": 720341,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "BWN",
+      "city": "Bandar Seri Begawan",
+      "country": "BN",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/BWN/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2026); 10m satellite fallback",
+      "dates": [
+        "2026-04-24"
+      ],
+      "scenes": 1,
+      "sourceBytes": 788380,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "CAI",
+      "city": "Cairo",
+      "country": "EG",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/CAI/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024); 10m satellite fallback",
+      "dates": [
+        "2024-08-15"
+      ],
+      "scenes": 1,
+      "sourceBytes": 759539,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "CDG",
+      "city": "Paris (Roissy-en-France, Val-d'Oise)",
+      "country": "FR",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/CDG/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "aerial",
+      "provider": "IGN / Géoplateforme BD ORTHO",
+      "license": "Licence Ouverte / Open License (IGNF_BD-ORTHO metadata)",
+      "licenseUrl": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-ORTHO",
+      "attribution": "© IGN / BD ORTHO, adapted; Open Licence",
+      "dates": [],
+      "scenes": 0,
+      "sourceBytes": 1465376,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "CEB",
+      "city": "Cebu City/Lapu-Lapu City",
+      "country": "PH",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/CEB/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2025); 10m satellite fallback",
+      "dates": [
+        "2024-01-24",
+        "2025-01-18"
+      ],
+      "scenes": 2,
+      "sourceBytes": 775834,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "CJU",
+      "city": "Jeju City",
+      "country": "KR",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/CJU/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2026); 10m satellite fallback",
+      "dates": [
+        "2024-04-01",
+        "2026-05-06"
+      ],
+      "scenes": 2,
+      "sourceBytes": 557828,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "CNX",
+      "city": "Chiang Mai",
+      "country": "TH",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/CNX/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2026); 10m satellite fallback",
+      "dates": [
+        "2026-12-11"
+      ],
+      "scenes": 1,
+      "sourceBytes": 822350,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "COK",
+      "city": "Kochi",
+      "country": "IN",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/COK/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2026); 10m satellite fallback",
+      "dates": [
+        "2024-01-21",
+        "2026-11-23"
+      ],
+      "scenes": 2,
+      "sourceBytes": 649003,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "CPH",
+      "city": "Copenhagen",
+      "country": "DK",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/CPH/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024); 10m satellite fallback",
+      "dates": [
+        "2024-05-18",
+        "2024-09-05"
+      ],
+      "scenes": 2,
+      "sourceBytes": 486742,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "CPT",
+      "city": "Cape Town",
+      "country": "ZA",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/CPT/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024); 10m satellite fallback",
+      "dates": [
+        "2024-03-30"
+      ],
+      "scenes": 1,
+      "sourceBytes": 889778,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "DAD",
+      "city": "Da Nang",
+      "country": "VN",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/DAD/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2026); 10m satellite fallback",
+      "dates": [
+        "2024-04-01",
+        "2026-04-06"
+      ],
+      "scenes": 3,
+      "sourceBytes": 835419,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "DOH",
+      "city": "Doha",
+      "country": "QA",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/DOH/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2026); 10m satellite fallback",
+      "dates": [
+        "2024-09-25",
+        "2026-08-16",
+        "2026-09-15"
+      ],
+      "scenes": 3,
+      "sourceBytes": 494189,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "DPS",
+      "city": "Kuta, Badung",
+      "country": "ID",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/DPS/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2026); 10m satellite fallback",
+      "dates": [
+        "2024-05-11",
+        "2026-05-31",
+        "2026-06-07"
+      ],
+      "scenes": 3,
+      "sourceBytes": 469207,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "DUB",
+      "city": "Dublin",
+      "country": "IE",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/DUB/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2025); 10m satellite fallback",
+      "dates": [
+        "2025-04-09",
+        "2025-05-21"
+      ],
+      "scenes": 2,
+      "sourceBytes": 602824,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "DXB",
+      "city": "Dubai",
+      "country": "AE",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/DXB/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2025); 10m satellite fallback",
+      "dates": [
+        "2024-05-17",
+        "2024-05-22",
+        "2025-06-11"
+      ],
+      "scenes": 3,
+      "sourceBytes": 1027713,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "EZE",
+      "city": "Buenos Aires (Ezeiza)",
+      "country": "AR",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/EZE/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2025); 10m satellite fallback",
+      "dates": [
+        "2025-12-03"
+      ],
+      "scenes": 1,
+      "sourceBytes": 705109,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "FCO",
+      "city": "Rome",
+      "country": "IT",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/FCO/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2025); 10m satellite fallback",
+      "dates": [
+        "2024-06-28",
+        "2025-11-05"
+      ],
+      "scenes": 2,
+      "sourceBytes": 628658,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "FRA",
+      "city": "Frankfurt am Main",
+      "country": "DE",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/FRA/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2025, 2026); 10m satellite fallback",
+      "dates": [
+        "2025-08-11",
+        "2026-08-13"
+      ],
+      "scenes": 2,
+      "sourceBytes": 548805,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "FUK",
+      "city": "Fukuoka",
+      "country": "JP",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/FUK/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2025, 2026); 10m satellite fallback",
+      "dates": [
+        "2024-05-10",
+        "2025-06-04",
+        "2026-05-10"
+      ],
+      "scenes": 3,
+      "sourceBytes": 911933,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "GRU",
+      "city": "São Paulo",
+      "country": "BR",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/GRU/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024); 10m satellite fallback",
+      "dates": [
+        "2024-05-05",
+        "2024-08-03"
+      ],
+      "scenes": 2,
+      "sourceBytes": 846497,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "HAK",
+      "city": "Haikou (Meilan)",
+      "country": "CN",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/HAK/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2025, 2026); 10m satellite fallback",
+      "dates": [
+        "2025-03-27",
+        "2026-01-11"
+      ],
+      "scenes": 2,
+      "sourceBytes": 703560,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "HAN",
+      "city": "Hanoi (Soc Son)",
+      "country": "VN",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/HAN/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024); 10m satellite fallback",
+      "dates": [
+        "2024-02-12"
+      ],
+      "scenes": 1,
+      "sourceBytes": 689625,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "HKG",
+      "city": "Hong Kong",
+      "country": "HK",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/HKG/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2025); 10m satellite fallback",
+      "dates": [
+        "2025-03-24",
+        "2025-04-03"
+      ],
+      "scenes": 3,
+      "sourceBytes": 468683,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "HKT",
+      "city": "Phuket",
+      "country": "TH",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/HKT/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2025, 2026); 10m satellite fallback",
+      "dates": [
+        "2024-03-19",
+        "2025-02-02",
+        "2025-11-29",
+        "2026-01-13"
+      ],
+      "scenes": 4,
+      "sourceBytes": 510277,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "HSG",
+      "city": "Saga",
+      "country": "JP",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/HSG/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2025); 10m satellite fallback",
+      "dates": [
+        "2024-05-10",
+        "2025-06-04"
+      ],
+      "scenes": 2,
+      "sourceBytes": 369240,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "ICN",
+      "city": "Seoul",
+      "country": "KR",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/ICN/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2025, 2026); 10m satellite fallback",
+      "dates": [
+        "2025-09-10",
+        "2026-10-01"
+      ],
+      "scenes": 3,
+      "sourceBytes": 645987,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "IST",
+      "city": "Istanbul",
+      "country": "TR",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/IST/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2026); 10m satellite fallback",
+      "dates": [
+        "2026-04-26"
+      ],
+      "scenes": 1,
+      "sourceBytes": 621179,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "ITM",
+      "city": "Osaka",
+      "country": "JP",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/ITM/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2026); 10m satellite fallback",
+      "dates": [
+        "2026-02-21"
+      ],
+      "scenes": 2,
+      "sourceBytes": 928923,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "JFK",
+      "city": "New York",
+      "country": "US",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/JFK/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2026); 10m satellite fallback",
+      "dates": [
+        "2024-10-18",
+        "2024-10-23",
+        "2026-11-17"
+      ],
+      "scenes": 3,
+      "sourceBytes": 675642,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "JNB",
+      "city": "Johannesburg",
+      "country": "ZA",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/JNB/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024); 10m satellite fallback",
+      "dates": [
+        "2024-09-02"
+      ],
+      "scenes": 1,
+      "sourceBytes": 780748,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "KHH",
+      "city": "Kaohsiung (Xiaogang)",
+      "country": "TW",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/KHH/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2025); 10m satellite fallback",
+      "dates": [
+        "2025-03-25"
+      ],
+      "scenes": 3,
+      "sourceBytes": 866481,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "KIX",
+      "city": "Osaka",
+      "country": "JP",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/KIX/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2025, 2026); 10m satellite fallback",
+      "dates": [
+        "2025-03-23",
+        "2026-02-21"
+      ],
+      "scenes": 3,
+      "sourceBytes": 233440,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "KTM",
+      "city": "Kathmandu",
+      "country": "NP",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/KTM/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024); 10m satellite fallback",
+      "dates": [
+        "2024-12-27"
+      ],
+      "scenes": 1,
+      "sourceBytes": 806797,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "KUL",
+      "city": "Sepang",
+      "country": "MY",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/KUL/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2025, 2026); 10m satellite fallback",
+      "dates": [
+        "2024-03-23",
+        "2025-10-31",
+        "2026-08-15"
+      ],
+      "scenes": 4,
+      "sourceBytes": 535768,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "LAX",
+      "city": "Los Angeles",
+      "country": "US",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/LAX/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2025, 2026); 10m satellite fallback",
+      "dates": [
+        "2024-01-08",
+        "2024-04-02",
+        "2025-10-29",
+        "2026-10-14"
+      ],
+      "scenes": 4,
+      "sourceBytes": 892116,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "LGK",
+      "city": "Langkawi",
+      "country": "MY",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/LGK/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2025, 2026); 10m satellite fallback",
+      "dates": [
+        "2024-02-10",
+        "2025-03-18",
+        "2026-01-12",
+        "2026-02-09"
+      ],
+      "scenes": 5,
+      "sourceBytes": 573911,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "LHR",
+      "city": "London",
+      "country": "GB",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/LHR/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2025, 2026); 10m satellite fallback",
+      "dates": [
+        "2025-08-17",
+        "2026-05-25"
+      ],
+      "scenes": 2,
+      "sourceBytes": 714613,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "LIS",
+      "city": "Lisbon",
+      "country": "PT",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/LIS/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2026); 10m satellite fallback",
+      "dates": [
+        "2026-09-13"
+      ],
+      "scenes": 1,
+      "sourceBytes": 933084,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "LPQ",
+      "city": "Luang Phabang",
+      "country": "LA",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/LPQ/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024); 10m satellite fallback",
+      "dates": [
+        "2024-02-05"
+      ],
+      "scenes": 2,
+      "sourceBytes": 600337,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "MAD",
+      "city": "Madrid",
+      "country": "ES",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/MAD/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "aerial",
+      "provider": "IGN España / PNOA",
+      "license": "CC BY 4.0 (WMS GetCapabilities AccessConstraints)",
+      "licenseUrl": "https://www.ign.es/wms-inspire/pnoa-ma?SERVICE=WMS&REQUEST=GetCapabilities",
+      "attribution": "© Sistema Cartográfico Nacional / PNOA, adapted; CC BY 4.0",
+      "dates": [],
+      "scenes": 0,
+      "sourceBytes": 2216783,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "MEL",
+      "city": "Melbourne",
+      "country": "AU",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/MEL/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024); 10m satellite fallback",
+      "dates": [
+        "2024-12-15",
+        "2024-12-20"
+      ],
+      "scenes": 2,
+      "sourceBytes": 669046,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "MEX",
+      "city": "Mexico City",
+      "country": "MX",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/MEX/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024); 10m satellite fallback",
+      "dates": [
+        "2024-12-01"
+      ],
+      "scenes": 1,
+      "sourceBytes": 986900,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "MIA",
+      "city": "Miami",
+      "country": "US",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/MIA/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2025); 10m satellite fallback",
+      "dates": [
+        "2025-01-04",
+        "2025-01-09"
+      ],
+      "scenes": 2,
+      "sourceBytes": 1058813,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "MLE",
+      "city": "Malé",
+      "country": "MV",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/MLE/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2025, 2026); 10m satellite fallback",
+      "dates": [
+        "2024-10-22",
+        "2024-10-27",
+        "2025-02-24",
+        "2025-03-06",
+        "2025-11-01",
+        "2026-01-10",
+        "2026-01-25",
+        "2026-02-24",
+        "2026-07-24",
+        "2026-10-07"
+      ],
+      "scenes": 11,
+      "sourceBytes": 337363,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "NGO",
+      "city": "Tokoname",
+      "country": "JP",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/NGO/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2025); 10m satellite fallback",
+      "dates": [
+        "2024-05-04",
+        "2025-11-30"
+      ],
+      "scenes": 2,
+      "sourceBytes": 306368,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "NRT",
+      "city": "Narita",
+      "country": "JP",
+      "groundResource": "OfflineCities/Appearance/NRT/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "aerial",
+      "provider": "GSI existing aerial",
+      "dates": [],
+      "verifiedNineTiles": false
+    },
+    {
+      "airportId": "OKA",
+      "city": "Naha",
+      "country": "JP",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/OKA/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2025, 2026); 10m satellite fallback",
+      "dates": [
+        "2025-10-05",
+        "2025-12-09",
+        "2026-01-05",
+        "2026-04-13",
+        "2026-08-23",
+        "2026-09-10",
+        "2026-10-10",
+        "2026-10-15",
+        "2026-10-20"
+      ],
+      "scenes": 10,
+      "sourceBytes": 610263,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "OSL",
+      "city": "Oslo (Gardermoen)",
+      "country": "NO",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/OSL/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2026); 10m satellite fallback",
+      "dates": [
+        "2026-07-23"
+      ],
+      "scenes": 1,
+      "sourceBytes": 517325,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "PEK",
+      "city": "Beijing",
+      "country": "CN",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/PEK/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024); 10m satellite fallback",
+      "dates": [
+        "2024-09-23",
+        "2024-10-28"
+      ],
+      "scenes": 2,
+      "sourceBytes": 796402,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "PEN",
+      "city": "Penang",
+      "country": "MY",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/PEN/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2025, 2026); 10m satellite fallback",
+      "dates": [
+        "2024-02-12",
+        "2025-12-01",
+        "2026-01-12",
+        "2026-08-23"
+      ],
+      "scenes": 4,
+      "sourceBytes": 592938,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "PER",
+      "city": "Perth",
+      "country": "AU",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/PER/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2025, 2026); 10m satellite fallback",
+      "dates": [
+        "2024-01-06",
+        "2025-04-30",
+        "2026-01-05"
+      ],
+      "scenes": 3,
+      "sourceBytes": 1028503,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "PRG",
+      "city": "Prague",
+      "country": "CZ",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/PRG/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2025, 2026); 10m satellite fallback",
+      "dates": [
+        "2025-07-01",
+        "2026-11-05"
+      ],
+      "scenes": 2,
+      "sourceBytes": 595541,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "PUS",
+      "city": "Busan",
+      "country": "KR",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/PUS/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2026); 10m satellite fallback",
+      "dates": [
+        "2024-05-03",
+        "2024-05-18",
+        "2026-12-01"
+      ],
+      "scenes": 4,
+      "sourceBytes": 822393,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "PVG",
+      "city": "Shanghai (Pudong)",
+      "country": "CN",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/PVG/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2026); 10m satellite fallback",
+      "dates": [
+        "2024-11-30",
+        "2026-02-13"
+      ],
+      "scenes": 2,
+      "sourceBytes": 705149,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "RGN",
+      "city": "Yangon",
+      "country": "MM",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/RGN/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2025); 10m satellite fallback",
+      "dates": [
+        "2025-12-17"
+      ],
+      "scenes": 1,
+      "sourceBytes": 846522,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "SDJ",
+      "city": "Natori",
+      "country": "JP",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/SDJ/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2025, 2026); 10m satellite fallback",
+      "dates": [
+        "2024-02-18",
+        "2024-04-01",
+        "2024-04-28",
+        "2024-10-25",
+        "2024-11-04",
+        "2025-05-08",
+        "2025-09-28",
+        "2025-09-30",
+        "2026-10-15"
+      ],
+      "scenes": 9,
+      "sourceBytes": 639377,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "SEA",
+      "city": "Seattle",
+      "country": "US",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/SEA/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2025); 10m satellite fallback",
+      "dates": [
+        "2025-06-08"
+      ],
+      "scenes": 1,
+      "sourceBytes": 743421,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "SFO",
+      "city": "San Francisco",
+      "country": "US",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/SFO/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2025); 10m satellite fallback",
+      "dates": [
+        "2025-03-24",
+        "2025-12-29"
+      ],
+      "scenes": 2,
+      "sourceBytes": 569247,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "SGN",
+      "city": "Ho Chi Minh City",
+      "country": "VN",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/SGN/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024); 10m satellite fallback",
+      "dates": [
+        "2024-03-20"
+      ],
+      "scenes": 1,
+      "sourceBytes": 843778,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "SIN",
+      "city": "Singapore",
+      "country": "SG",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/SIN/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2025, 2026); 10m satellite fallback",
+      "dates": [
+        "2025-12-05",
+        "2026-03-20",
+        "2026-03-25"
+      ],
+      "scenes": 3,
+      "sourceBytes": 770007,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "SYD",
+      "city": "Sydney (Mascot)",
+      "country": "AU",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/SYD/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2025, 2026); 10m satellite fallback",
+      "dates": [
+        "2024-04-23",
+        "2024-05-28",
+        "2025-06-22",
+        "2026-09-20"
+      ],
+      "scenes": 4,
+      "sourceBytes": 763945,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "SZX",
+      "city": "Shenzhen",
+      "country": "CN",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/SZX/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2025, 2026); 10m satellite fallback",
+      "dates": [
+        "2025-03-24",
+        "2026-10-07"
+      ],
+      "scenes": 2,
+      "sourceBytes": 650850,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "TPE",
+      "city": "Taoyuan",
+      "country": "TW",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/TPE/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024); 10m satellite fallback",
+      "dates": [
+        "2024-02-14"
+      ],
+      "scenes": 1,
+      "sourceBytes": 793517,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "TRV",
+      "city": "Thiruvananthapuram",
+      "country": "IN",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/TRV/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2025); 10m satellite fallback",
+      "dates": [
+        "2024-01-18",
+        "2025-02-11",
+        "2025-02-16"
+      ],
+      "scenes": 3,
+      "sourceBytes": 601171,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "USM",
+      "city": "Na Thon (Ko Samui Island)",
+      "country": "TH",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/USM/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2025, 2026); 10m satellite fallback",
+      "dates": [
+        "2025-12-03",
+        "2026-06-24"
+      ],
+      "scenes": 2,
+      "sourceBytes": 506765,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "VIE",
+      "city": "Vienna",
+      "country": "AT",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/VIE/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2026); 10m satellite fallback",
+      "dates": [
+        "2026-05-26",
+        "2026-06-30"
+      ],
+      "scenes": 2,
+      "sourceBytes": 593547,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "VTE",
+      "city": "Vientiane",
+      "country": "LA",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/VTE/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2026); 10m satellite fallback",
+      "dates": [
+        "2024-12-26",
+        "2026-01-20"
+      ],
+      "scenes": 2,
+      "sourceBytes": 748354,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "WAW",
+      "city": "Warsaw",
+      "country": "PL",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/WAW/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2026); 10m satellite fallback",
+      "dates": [
+        "2026-08-14"
+      ],
+      "scenes": 2,
+      "sourceBytes": 752315,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "YVR",
+      "city": "Vancouver",
+      "country": "CA",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/YVR/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2025, 2026); 10m satellite fallback",
+      "dates": [
+        "2025-08-10",
+        "2026-08-05",
+        "2026-08-07"
+      ],
+      "scenes": 3,
+      "sourceBytes": 486485,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "ZRH",
+      "city": "Zurich",
+      "country": "CH",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/ZRH/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "aerial",
+      "provider": "Federal Office of Topography swisstopo / SWISSIMAGE",
+      "license": "OGD: use, distribution, processing and commercial use permitted with source reference",
+      "licenseUrl": "https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices",
+      "attribution": "©swisstopo, adapted",
+      "dates": [],
+      "scenes": 0,
+      "sourceBytes": 3166521,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "ACC",
+      "city": "Accra",
+      "country": "GH",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/ACC/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2026); 10m satellite fallback",
+      "dates": [
+        "2024-01-28",
+        "2026-01-25",
+        "2026-12-08"
+      ],
+      "scenes": 4,
+      "sourceBytes": 658875,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "ADD",
+      "city": "Addis Ababa",
+      "country": "ET",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/ADD/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2025, 2026); 10m satellite fallback",
+      "dates": [
+        "2025-02-21",
+        "2026-12-13"
+      ],
+      "scenes": 2,
+      "sourceBytes": 859009,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "AMS",
+      "city": "Amsterdam",
+      "country": "NL",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/AMS/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "aerial",
+      "provider": "PDOK / Beeldmateriaal.nl Luchtfoto RGB",
+      "license": "CC BY 4.0; attribution Beeldmateriaal.nl",
+      "licenseUrl": "https://www.nationaalgeoregister.nl/geonetwork/srv/api/records/bc9b2d88-9d6b-46c9-ad0e-23f0b7da657c",
+      "attribution": "© Beeldmateriaal.nl, adapted; CC BY 4.0",
+      "dates": [],
+      "scenes": 0,
+      "sourceBytes": 3329541,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "CGK",
+      "city": "Jakarta",
+      "country": "ID",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/CGK/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2025, 2026); 10m satellite fallback",
+      "dates": [
+        "2025-08-26",
+        "2026-06-19"
+      ],
+      "scenes": 2,
+      "sourceBytes": 723908,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "KGL",
+      "city": "Kigali",
+      "country": "RW",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/KGL/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2025); 10m satellite fallback",
+      "dates": [
+        "2025-07-30"
+      ],
+      "scenes": 1,
+      "sourceBytes": 853058,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "TFU",
+      "city": "Chengdu (Jianyang)",
+      "country": "CN",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/TFU/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024); 10m satellite fallback",
+      "dates": [
+        "2024-12-31"
+      ],
+      "scenes": 1,
+      "sourceBytes": 603758,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "TIA",
+      "city": "Rinas",
+      "country": "AL",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/TIA/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024); 10m satellite fallback",
+      "dates": [
+        "2024-01-26",
+        "2024-08-01"
+      ],
+      "scenes": 2,
+      "sourceBytes": 744319,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "AUH",
+      "city": "Abu Dhabi",
+      "country": "AE",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/AUH/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2025); 10m satellite fallback",
+      "dates": [
+        "2024-09-22",
+        "2025-03-18",
+        "2025-03-31"
+      ],
+      "scenes": 5,
+      "sourceBytes": 712582,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "BCN",
+      "city": "Barcelona",
+      "country": "ES",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/BCN/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2026); 10m satellite fallback",
+      "dates": [
+        "2026-05-21"
+      ],
+      "scenes": 1,
+      "sourceBytes": 684517,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "BKI",
+      "city": "Kota Kinabalu",
+      "country": "MY",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/BKI/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2025); 10m satellite fallback",
+      "dates": [
+        "2024-03-25",
+        "2025-07-23"
+      ],
+      "scenes": 2,
+      "sourceBytes": 621429,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "NBO",
+      "city": "Nairobi",
+      "country": "KE",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/NBO/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2026); 10m satellite fallback",
+      "dates": [
+        "2026-08-12"
+      ],
+      "scenes": 1,
+      "sourceBytes": 636678,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "BVA",
+      "city": "Beauvais",
+      "country": "FR",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/BVA/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "aerial",
+      "provider": "IGN / Géoplateforme BD ORTHO",
+      "license": "Licence Ouverte / Open License (IGNF_BD-ORTHO metadata)",
+      "licenseUrl": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-ORTHO",
+      "attribution": "© IGN / BD ORTHO, adapted; Open Licence",
+      "dates": [],
+      "scenes": 0,
+      "sourceBytes": 1637620,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "CMB",
+      "city": "Colombo",
+      "country": "LK",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/CMB/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2026); 10m satellite fallback",
+      "dates": [
+        "2024-01-25",
+        "2026-01-29",
+        "2026-03-10"
+      ],
+      "scenes": 3,
+      "sourceBytes": 592349,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "EIN",
+      "city": "Eindhoven",
+      "country": "NL",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/EIN/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "aerial",
+      "provider": "PDOK / Beeldmateriaal.nl Luchtfoto RGB",
+      "license": "CC BY 4.0; attribution Beeldmateriaal.nl",
+      "licenseUrl": "https://www.nationaalgeoregister.nl/geonetwork/srv/api/records/bc9b2d88-9d6b-46c9-ad0e-23f0b7da657c",
+      "attribution": "© Beeldmateriaal.nl, adapted; CC BY 4.0",
+      "dates": [],
+      "scenes": 0,
+      "sourceBytes": 3420261,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "KMG",
+      "city": "Kunming",
+      "country": "CN",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/KMG/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2026); 10m satellite fallback",
+      "dates": [
+        "2026-01-20"
+      ],
+      "scenes": 1,
+      "sourceBytes": 838601,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "HAM",
+      "city": "Hamburg",
+      "country": "DE",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/HAM/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024); 10m satellite fallback",
+      "dates": [
+        "2024-09-05"
+      ],
+      "scenes": 1,
+      "sourceBytes": 672242,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "MNL",
+      "city": "Manila (Pasay)",
+      "country": "PH",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/MNL/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2025, 2026); 10m satellite fallback",
+      "dates": [
+        "2024-04-16",
+        "2025-01-06",
+        "2026-11-17"
+      ],
+      "scenes": 3,
+      "sourceBytes": 1092326,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "LTN",
+      "city": "Luton, Luton",
+      "country": "GB",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/LTN/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2026); 10m satellite fallback",
+      "dates": [
+        "2026-05-25"
+      ],
+      "scenes": 1,
+      "sourceBytes": 585092,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "TAO",
+      "city": "Qingdao (Jiaozhou)",
+      "country": "CN",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/TAO/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2025); 10m satellite fallback",
+      "dates": [
+        "2025-11-01"
+      ],
+      "scenes": 1,
+      "sourceBytes": 677633,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "MAN",
+      "city": "Manchester, Greater Manchester",
+      "country": "GB",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/MAN/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2025, 2026); 10m satellite fallback",
+      "dates": [
+        "2025-03-06",
+        "2025-06-19",
+        "2025-07-12",
+        "2026-04-30",
+        "2026-05-25"
+      ],
+      "scenes": 5,
+      "sourceBytes": 634417,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "XMN",
+      "city": "Xiamen",
+      "country": "CN",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/XMN/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2025); 10m satellite fallback",
+      "dates": [
+        "2024-01-18",
+        "2025-01-02",
+        "2025-03-23"
+      ],
+      "scenes": 4,
+      "sourceBytes": 677688,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "EVN",
+      "city": "Yerevan",
+      "country": "AM",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/EVN/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024); 10m satellite fallback",
+      "dates": [
+        "2024-09-02"
+      ],
+      "scenes": 1,
+      "sourceBytes": 809527,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "MXP",
+      "city": "Ferno (VA)",
+      "country": "IT",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/MXP/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2025); 10m satellite fallback",
+      "dates": [
+        "2025-04-05",
+        "2025-12-13",
+        "2025-12-14"
+      ],
+      "scenes": 3,
+      "sourceBytes": 661238,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "BOG",
+      "city": "Bogota",
+      "country": "CO",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/BOG/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2026); 10m satellite fallback",
+      "dates": [
+        "2024-08-15",
+        "2026-08-10"
+      ],
+      "scenes": 2,
+      "sourceBytes": 835516,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "CTG",
+      "city": "Cartagena",
+      "country": "CO",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/CTG/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2025, 2026); 10m satellite fallback",
+      "dates": [
+        "2024-01-21",
+        "2024-01-26",
+        "2024-02-15",
+        "2025-01-25",
+        "2025-12-26",
+        "2026-09-17"
+      ],
+      "scenes": 6,
+      "sourceBytes": 477839,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "CUZ",
+      "city": "Cusco",
+      "country": "PE",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/CUZ/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2025); 10m satellite fallback",
+      "dates": [
+        "2024-06-07",
+        "2025-07-04"
+      ],
+      "scenes": 2,
+      "sourceBytes": 817036,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "LIM",
+      "city": "Lima",
+      "country": "PE",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/LIM/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024, 2025); 10m satellite fallback",
+      "dates": [
+        "2024-02-07",
+        "2024-04-27",
+        "2025-04-14"
+      ],
+      "scenes": 3,
+      "sourceBytes": 645162,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "UIO",
+      "city": "Quito",
+      "country": "EC",
+      "groundResource": "OfflineCities/Appearance/OfficialOrtho/UIO/Ground",
+      "radiusMetres": 4500.0,
+      "kind": "satellite10m",
+      "provider": "Copernicus Sentinel-2 L2A; AWS Earth Search COG mirror",
+      "license": "Copernicus Sentinel Data Legal Notice: free use, reproduction, distribution, adaptation; acknowledge source",
+      "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "attribution": "Contains modified Copernicus Sentinel data (2024); 10m satellite fallback",
+      "dates": [
+        "2024-11-11"
+      ],
+      "scenes": 1,
+      "sourceBytes": 677973,
+      "verifiedNineTiles": true
+    },
+    {
+      "airportId": "HND",
+      "city": "Tokyo",
+      "country": "JP",
+      "groundResource": "OfflineCities/Appearance/HND/Ground",
+      "radiusMetres": 4500,
+      "kind": "aerial",
+      "provider": "GSI existing aerial",
+      "dates": [],
+      "verifiedNineTiles": false
+    }
+  ]
+}
