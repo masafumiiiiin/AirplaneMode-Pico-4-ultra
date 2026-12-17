@@ -1,0 +1,32 @@
+PASS 177 countries imported with provenance, flight fixture unchanged
+PASS two Earth layers use runtime lens meshes, original shared meshes retained
+PASS Editor frames advance
+PASS Global detail at zoom 1
+PASS Reset faces Singapore on first opening
+PASS Europe tab -> shared draft + Regional globe
+PASS directory Paris -> globe focus + UI05
+PASS globe Kuala Lumpur -> Asia tab + directory + confirmation
+PASS City detail at zoom 2.5
+PASS tangent city label Globe city · SIN_CITY
+PASS tangent city label Globe city · KUL_CITY
+PASS tangent city label Globe city · PEN_CITY
+PASS tangent city label Globe city · JKT_CITY
+PASS tangent city label Globe city · PAR_CITY
+PASS visible city labels do not overlap
+PASS route begins at exact airport surface (Singapore)
+PASS route ends at exact airport surface (Kuala Lumpur)
+PASS great-circle middle rises above Earth surface
+PASS grabbing suppresses city selection
+PASS two-hand zoom upper bound
+PASS two-hand zoom lower bound
+PASS manual drag cancels auto rotation
+PASS zoom preserves center and physical scale
+PASS Reset View restores Global without clearing selection
+PASS candidate routes follow debounced duration list
+PASS 25-minute fixture produces three distinct candidate routes
+PASS duration edits clear stale globe destination highlight
+PASS recommendation card -> globe shared selection
+PASS unfinished journey has saved-position aircraft
+PASS saved aircraft follows stored progress, not wall clock
+PASS saved aircraft click -> resume confirmation
+LIMIT: Editor-only integration using explicit demo routes. PICO hardware/emulator, stereo, real tracking and device performance untested. Legacy saved aircraft uses legacy locked focus duration; verified v2 progress integration is Stage4.

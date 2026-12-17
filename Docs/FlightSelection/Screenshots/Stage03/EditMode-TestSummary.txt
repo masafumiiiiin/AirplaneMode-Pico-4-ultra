@@ -1,0 +1,1 @@
+PASS: 24 EditMode tests in AirplaneMode.FlightSelection.Tests. 13 Stage01 tests; 5 tangent-label cases; route endpoints; date line/antipodes; 3 spherical-lens zoom cases; zoom hysteresis. Executed via unity command test run --mode editor --filter AirplaneMode.FlightSelection.Tests. All returned Passed. No device test.

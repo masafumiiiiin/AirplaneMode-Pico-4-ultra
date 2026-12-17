@@ -1,0 +1,1 @@
+PASS: XRI SelectEnter locks city input; controller pose rotates globe; two-controller spacing changes logical zoom without single-hand rotation; SelectExit unlocks. Synthetic Editor interactors, no hardware input validation.

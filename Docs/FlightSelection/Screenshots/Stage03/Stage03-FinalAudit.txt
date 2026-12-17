@@ -1,0 +1,1 @@
+PASS: scene=Assets/AirplaneMode/Scenes/Stage12_FlightSelectionUI.unity; missing scripts=0; geographic shader errors=0; left yaw=-10; right yaw=9.999999; geography shader serialized=True; Editor Play Mode stopped=True

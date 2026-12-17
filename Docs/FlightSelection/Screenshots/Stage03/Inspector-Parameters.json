@@ -1,0 +1,185 @@
+{"controller":{
+    "MonoBehaviour": {
+        "m_Enabled": true,
+        "m_EditorHideFlags": 0,
+        "m_Name": "",
+        "m_EditorClassIdentifier": "Assembly-CSharp::AirplaneMode.Flights.FlightSelectionPanelController",
+        "flightSelectionRoot": {
+            "instanceID": 0
+        },
+        "ui01Mode": {
+            "instanceID": 0
+        },
+        "ui02Duration": {
+            "instanceID": 0
+        },
+        "ui03Routes": {
+            "instanceID": 0
+        },
+        "ui04Destination": {
+            "instanceID": 0
+        },
+        "ui04AOrigin": {
+            "instanceID": 0
+        },
+        "ui05Confirm": {
+            "instanceID": 0
+        },
+        "globeRoot": {
+            "instanceID": 0
+        },
+        "dataSettings": {
+            "fileID": 11400000,
+            "guid": "df7f1af5617fc81488d868d5f0977942",
+            "type": 2
+        },
+        "legacySearch": {
+            "instanceID": 0
+        },
+        "archive": {
+            "instanceID": 0
+        },
+        "anchorDistance": 1.5,
+        "anchorBelowGaze": 0.10000000149011612,
+        "deskPanelClearance": 0.10000000149011612,
+        "globeLocalPosition": {
+            "x": 0.0,
+            "y": 0.05999999865889549,
+            "z": 0.07999999821186066
+        },
+        "ui01Position": {
+            "x": 0.0,
+            "y": -0.47999998927116394,
+            "z": -0.07999999821186066
+        },
+        "leftPanelPosition": {
+            "x": -0.6100000143051147,
+            "y": 0.0,
+            "z": -0.07999999821186066
+        },
+        "rightPanelPosition": {
+            "x": 0.6100000143051147,
+            "y": 0.0,
+            "z": -0.07999999821186066
+        },
+        "closePosition": {
+            "x": 0.0,
+            "y": 0.47999998927116394,
+            "z": -0.05999999865889549
+        },
+        "sidePanelInwardDegrees": 10.0,
+        "recommendationDebounceSeconds": 0.25,
+        "reducedMotion": false,
+        "closeSeconds": 0.15000000596046448,
+        "quickFocusMinutes": [
+            25,
+            45,
+            60,
+            90,
+            120,
+            180
+        ],
+        "draft": {
+            "view": 0,
+            "mode": 0,
+            "originCityId": "",
+            "destinationCityId": "",
+            "selectedRouteId": "",
+            "focusMinutes": 25,
+            "continentId": "Asia"
+        }
+    }
+},"globe":{
+    "MonoBehaviour": {
+        "m_Enabled": true,
+        "m_EditorHideFlags": 0,
+        "m_Name": "",
+        "m_EditorClassIdentifier": "Assembly-CSharp::AirplaneMode.Flights.FlightSelectionGlobeAdapter",
+        "selection": {
+            "instanceID": 0
+        },
+        "font": {
+            "fileID": 11400000,
+            "guid": "5bdbae0ff27d8374e831f6aab692bf9a",
+            "type": 2
+        },
+        "routeMaterial": {
+            "fileID": 2100000,
+            "guid": "19430b01cc045a94886fc2ec0ae91d3c",
+            "type": 2
+        },
+        "aircraftTemplate": {
+            "instanceID": 0
+        },
+        "aircraftLength": 0.02500000037252903,
+        "previewLapSeconds": 12.0,
+        "surfaceRadius": 0.3230000138282776,
+        "arcHeight": 0.04500000178813934,
+        "logicalZoom": 1.0,
+        "regionalEnter": 1.4500000476837158,
+        "regionalExit": 1.2999999523162842,
+        "cityEnter": 2.25,
+        "cityExit": 2.049999952316284,
+        "labelBudget": 20,
+        "rotateSeconds": 0.5,
+        "labelFadeSeconds": 0.15000000596046448,
+        "labelScreenSize": {
+            "x": 100.0,
+            "y": 30.0
+        },
+        "labelReferenceDistance": 1.5,
+        "labelScaleLimits": {
+            "x": 0.800000011920929,
+            "y": 1.600000023841858
+        },
+        "dragDegreesPerPixel": 0.3499999940395355,
+        "handDegreesPerMetre": 500.0,
+        "candidateColor": {
+            "r": 0.3499999940395355,
+            "g": 0.6499999761581421,
+            "b": 0.800000011920929,
+            "a": 0.30000001192092896
+        },
+        "routeDrawSeconds": 0.4000000059604645
+    }
+},"geography":{
+    "MonoBehaviour": {
+        "m_Enabled": true,
+        "m_EditorHideFlags": 0,
+        "m_Name": "",
+        "m_EditorClassIdentifier": "Assembly-CSharp::AirplaneMode.Flights.GlobeGeographicLayers",
+        "globe": {
+            "instanceID": 0
+        },
+        "geographyJson": {
+            "fileID": 4900000,
+            "guid": "0f3ddafdba3b47942932d039693d307a",
+            "type": 3
+        },
+        "boundaryShader": {
+            "fileID": 4800000,
+            "guid": "31737015865efd84ca7f7fc72bc4e805",
+            "type": 3
+        },
+        "surfaceVisuals": [
+            {
+                "instanceID": 0
+            },
+            {
+                "instanceID": 0
+            }
+        ],
+        "boundaryColor": {
+            "r": 0.20000000298023224,
+            "g": 0.7200000286102295,
+            "b": 0.8999999761581421,
+            "a": 0.550000011920929
+        },
+        "boundaryWidth": 0.000699999975040555,
+        "boundarySurfaceOffset": 0.006000000052154064,
+        "countryFontSize": 18.0,
+        "continentFontSize": 26.0,
+        "countryLabelBudget": 12,
+        "labelFadeSeconds": 0.15000000596046448
+    }
+}}
