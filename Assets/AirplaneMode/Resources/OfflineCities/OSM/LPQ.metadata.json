@@ -1,0 +1,23 @@
+{
+  "airportId": "LPQ",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/LPQ",
+  "longitude": 102.167191,
+  "latitude": 19.904273,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "ece7a8d98eaeb8d75094062b55a88a95d516041a71656b68a6ef8a506f5c2044",
+  "meshSha256": "2b5e6694fbf110a115c28034ca1b71039ee5b0b9b80dc8014d84fe926cf2f80f",
+  "bytes": 2371336,
+  "chunks": 284,
+  "triangles": 65807,
+  "stats": {
+    "building_polygons": 5767,
+    "assumed_9m": 5746,
+    "courtyards": 2,
+    "levels_times_3m": 16,
+    "height_tag": 5
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

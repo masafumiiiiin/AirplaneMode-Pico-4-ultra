@@ -1,0 +1,24 @@
+{
+  "airportId": "MAD",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/MAD",
+  "longitude": -3.572249,
+  "latitude": 40.493407,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "1f3e6ca399af226158797e79fb315daf9aa902f119b2f9c2252afcc0c63e19bb",
+  "plateauMaskSha256": null,
+  "meshSha256": "62714dbe40e2f63ec51c9580b0d1a578071502fe26bbd464c414683bda5e74ed",
+  "bytes": 4358404,
+  "chunks": 380,
+  "triangles": 120982,
+  "stats": {
+    "building_polygons": 5442,
+    "assumed_9m": 5086,
+    "courtyards": 77,
+    "levels_times_3m": 336,
+    "height_tag": 20
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

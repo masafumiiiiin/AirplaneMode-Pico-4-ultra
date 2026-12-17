@@ -1,0 +1,24 @@
+{
+  "airportId": "LIM",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/LIM",
+  "longitude": -77.114305,
+  "latitude": -12.0219,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "2e1457c5f3400527d36935e0387853c8feed998208044fb46d6e487491eb5a96",
+  "plateauMaskSha256": null,
+  "meshSha256": "0773b078e45fd1556b3ea423ef7f64296f5b465a5f13a551a6e46d4313983ddc",
+  "bytes": 5462384,
+  "chunks": 520,
+  "triangles": 151617,
+  "stats": {
+    "building_polygons": 10210,
+    "height_tag": 845,
+    "courtyards": 43,
+    "assumed_9m": 9034,
+    "levels_times_3m": 331
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

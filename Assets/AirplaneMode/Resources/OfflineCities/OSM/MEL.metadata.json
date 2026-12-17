@@ -1,0 +1,24 @@
+{
+  "airportId": "MEL",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/MEL",
+  "longitude": 144.837898,
+  "latitude": -37.670732,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "8e2804ed8d1ea454e38110b1ebd100b284b12ad8bf5a12a24f5fafab30702598",
+  "plateauMaskSha256": null,
+  "meshSha256": "7034a3072512e0bb78e899a8077a310243755bcb206ec50f50d7d35ca8c29df6",
+  "bytes": 3182184,
+  "chunks": 381,
+  "triangles": 88309,
+  "stats": {
+    "building_polygons": 3570,
+    "assumed_9m": 3429,
+    "courtyards": 14,
+    "height_tag": 15,
+    "levels_times_3m": 126
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

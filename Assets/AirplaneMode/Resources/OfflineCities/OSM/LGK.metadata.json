@@ -1,0 +1,22 @@
+{
+  "airportId": "LGK",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/LGK",
+  "longitude": 99.728699,
+  "latitude": 6.32973,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "7cbad8f989e040dcc86ce002a2a39866d1a3099e70737aebd856ac1802587135",
+  "meshSha256": "c024dcb1cc2418ebf0908258d8aa93bed49cdaa01f5bffcd6efa9e6f347de697",
+  "bytes": 1835604,
+  "chunks": 237,
+  "triangles": 50936,
+  "stats": {
+    "building_polygons": 3761,
+    "assumed_9m": 3757,
+    "courtyards": 0,
+    "levels_times_3m": 4
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

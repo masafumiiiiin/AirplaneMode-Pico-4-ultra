@@ -1,0 +1,24 @@
+{
+  "airportId": "MEX",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/MEX",
+  "longitude": -99.07033,
+  "latitude": 19.435822,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "7115ee1a1d56e666219bd7b278aee331c2545496879eceb0f5380d5fdeaa0548",
+  "plateauMaskSha256": null,
+  "meshSha256": "a445b1d722c637ebb18ec5be5ee9a031e8fe722fdd2ba256232df503baaf70a2",
+  "bytes": 13379924,
+  "chunks": 523,
+  "triangles": 371548,
+  "stats": {
+    "building_polygons": 27845,
+    "height_tag": 123,
+    "courtyards": 306,
+    "assumed_9m": 26206,
+    "levels_times_3m": 1516
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

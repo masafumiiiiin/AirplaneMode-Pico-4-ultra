@@ -1,0 +1,24 @@
+{
+  "airportId": "LAX",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/LAX",
+  "longitude": -118.407997,
+  "latitude": 33.942501,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "6c1e3a360164351c71227b369a9da408d2a944bff3dc1c493cfb282b75e58b6c",
+  "plateauMaskSha256": null,
+  "meshSha256": "8038d56378c1e552c11695f3dddc6a11f55654c3e0497633777f3e4b4c563499",
+  "bytes": 52948068,
+  "chunks": 546,
+  "triangles": 1470658,
+  "stats": {
+    "building_polygons": 47781,
+    "assumed_9m": 2775,
+    "courtyards": 692,
+    "height_tag": 44817,
+    "levels_times_3m": 189
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

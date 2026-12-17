@@ -1,0 +1,24 @@
+{
+  "airportId": "LTN",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/LTN",
+  "longitude": -0.368333,
+  "latitude": 51.874699,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "78d87d6aba96c63843477280e73a5a7ffbf6fd92775ada90c8a87a6e517271b1",
+  "plateauMaskSha256": null,
+  "meshSha256": "65b34c66001a8c590de37bc8959639fc9cf30efac89a1f470da320dd7acd1bff",
+  "bytes": 4044632,
+  "chunks": 403,
+  "triangles": 112261,
+  "stats": {
+    "building_polygons": 7067,
+    "assumed_9m": 6590,
+    "courtyards": 28,
+    "levels_times_3m": 475,
+    "height_tag": 2
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

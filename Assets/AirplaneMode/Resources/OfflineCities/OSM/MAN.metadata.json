@@ -1,0 +1,24 @@
+{
+  "airportId": "MAN",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/MAN",
+  "longitude": -2.279521,
+  "latitude": 53.349375,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "2b5226107125be29275343dfebce3e34089dfc801cacc087ab4767a5a7e99bad",
+  "plateauMaskSha256": null,
+  "meshSha256": "9a5d700a5f139034453cc2795fea33d431772b56600b1073f35cd6b32f060072",
+  "bytes": 8594848,
+  "chunks": 515,
+  "triangles": 238631,
+  "stats": {
+    "building_polygons": 14546,
+    "assumed_9m": 13818,
+    "courtyards": 45,
+    "levels_times_3m": 720,
+    "height_tag": 8
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

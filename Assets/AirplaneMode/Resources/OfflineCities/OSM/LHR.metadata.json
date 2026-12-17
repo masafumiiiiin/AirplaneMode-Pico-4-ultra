@@ -1,0 +1,24 @@
+{
+  "airportId": "LHR",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/LHR",
+  "longitude": -0.459909,
+  "latitude": 51.470748,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "47ca4d94fb4f8f8085cdd48441574e49880b4050254867dc721f0c9b08edf931",
+  "plateauMaskSha256": null,
+  "meshSha256": "d21f0d8392bb84408230b7e0b3d87b5c6b0b8499f4628cfd59408a059cb54752",
+  "bytes": 7294604,
+  "chunks": 556,
+  "triangles": 202504,
+  "stats": {
+    "building_polygons": 12466,
+    "assumed_9m": 11671,
+    "courtyards": 42,
+    "levels_times_3m": 755,
+    "height_tag": 40
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

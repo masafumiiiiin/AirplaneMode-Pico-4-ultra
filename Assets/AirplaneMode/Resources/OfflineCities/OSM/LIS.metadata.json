@@ -1,0 +1,25 @@
+{
+  "airportId": "LIS",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/LIS",
+  "longitude": -9.13592,
+  "latitude": 38.7813,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "568a297e99173c2cf9589509e075d9766f730bd3418982c33bdd8c6c54145373",
+  "plateauMaskSha256": null,
+  "meshSha256": "cba2dd52e4c623b828bb9c809001d430be79710c781c17a83f75e35fe5abcff2",
+  "bytes": 21242284,
+  "chunks": 617,
+  "triangles": 589926,
+  "stats": {
+    "building_polygons": 32919,
+    "assumed_9m": 23356,
+    "courtyards": 207,
+    "height_tag": 1660,
+    "levels_times_3m": 7903,
+    "invalid_min_height_reset": 28
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}
