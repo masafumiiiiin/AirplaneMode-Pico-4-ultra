@@ -1,0 +1,12 @@
+{
+  "airportId": "KHH",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/KHH/Ground",
+  "tileCount": 9,
+  "buildingObjects": 6481,
+  "chunks": 537,
+  "colouredVertices": 338961,
+  "sourceMeshSha256": "445957f8d600eff86cfc7db6e17ceb3e8699223127ed8cb70cc4747d9d7ca31e",
+  "colourSha256": "ac88346be46f7cc935b3590c4bdd35e4b4748523179ec0a222387b584e48b00d",
+  "bytes": 1358036
+}

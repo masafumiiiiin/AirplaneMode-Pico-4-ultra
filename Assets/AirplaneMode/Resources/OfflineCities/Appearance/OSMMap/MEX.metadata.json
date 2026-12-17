@@ -1,0 +1,12 @@
+{
+  "airportId": "MEX",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/MEX/Ground",
+  "tileCount": 9,
+  "buildingObjects": 27845,
+  "chunks": 523,
+  "colouredVertices": 1114644,
+  "sourceMeshSha256": "a445b1d722c637ebb18ec5be5ee9a031e8fe722fdd2ba256232df503baaf70a2",
+  "colourSha256": "0951dcb03cfe08b950341e35602123aa030db1bd31b7bdaa03f51635c69c2f53",
+  "bytes": 4460712
+}

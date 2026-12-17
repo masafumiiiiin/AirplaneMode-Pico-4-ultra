@@ -1,0 +1,12 @@
+{
+  "airportId": "KIX",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/KIX/Ground",
+  "tileCount": 9,
+  "buildingObjects": 288,
+  "chunks": 73,
+  "colouredVertices": 18540,
+  "sourceMeshSha256": "d122f1a1d99544f55fe27e5e1634331fdb7b780476047146c1b02026b46678e3",
+  "colourSha256": "20ce8e0e9430fa7ca4bbaeed0fd011b2ea52f9d7bfa52e9c1bbdde9de25075f3",
+  "bytes": 74496
+}

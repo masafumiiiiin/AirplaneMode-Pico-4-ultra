@@ -1,0 +1,12 @@
+{
+  "airportId": "JNB",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/JNB/Ground",
+  "tileCount": 9,
+  "buildingObjects": 2782,
+  "chunks": 436,
+  "colouredVertices": 185706,
+  "sourceMeshSha256": "cb362c52f7b5300c014881f997bd9edf7efe82eb5d822e767d43e163ff8af784",
+  "colourSha256": "80b521d1fc9bea1a5a6a01422cdf15295af15a0561e69f7df81258611ac02772",
+  "bytes": 744612
+}

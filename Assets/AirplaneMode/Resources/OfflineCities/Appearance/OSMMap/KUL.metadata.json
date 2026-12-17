@@ -1,0 +1,12 @@
+{
+  "airportId": "KUL",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/KUL/Ground",
+  "tileCount": 9,
+  "buildingObjects": 1350,
+  "chunks": 239,
+  "colouredVertices": 84615,
+  "sourceMeshSha256": "b4e02f5fde88de1379c044715038004ef60653c769bdff8a205b8118bf02324d",
+  "colourSha256": "2662681014084fc69b7318b4dbe04bd2524a7dd07eaa63cb84ea9fd523a69b5f",
+  "bytes": 339460
+}

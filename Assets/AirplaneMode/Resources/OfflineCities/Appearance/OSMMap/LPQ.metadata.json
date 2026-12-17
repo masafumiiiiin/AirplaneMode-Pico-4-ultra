@@ -1,0 +1,12 @@
+{
+  "airportId": "LPQ",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/LPQ/Ground",
+  "tileCount": 9,
+  "buildingObjects": 5767,
+  "chunks": 284,
+  "colouredVertices": 197421,
+  "sourceMeshSha256": "2b5e6694fbf110a115c28034ca1b71039ee5b0b9b80dc8014d84fe926cf2f80f",
+  "colourSha256": "50091f807681df5bc9f7494268bcccd9e5ad006296e01414c94c5c9a4a63e98a",
+  "bytes": 790864
+}

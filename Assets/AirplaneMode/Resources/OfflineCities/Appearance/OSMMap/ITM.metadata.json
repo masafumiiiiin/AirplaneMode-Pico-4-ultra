@@ -1,0 +1,12 @@
+{
+  "airportId": "ITM",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/ITM/Ground",
+  "tileCount": 9,
+  "buildingObjects": 166288,
+  "chunks": 650,
+  "colouredVertices": 7875408,
+  "sourceMeshSha256": "36a50d55444d19313dc7b9366cba8f015119c83566780013be4f8eb50462457a",
+  "colourSha256": "fcb89a897fb73d08fb2b53c96c4be71ad2bef3129c396d60b84a68931802ed9a",
+  "bytes": 31504276
+}

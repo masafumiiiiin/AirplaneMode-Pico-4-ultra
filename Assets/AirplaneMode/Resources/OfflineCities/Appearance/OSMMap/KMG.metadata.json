@@ -1,0 +1,12 @@
+{
+  "airportId": "KMG",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/KMG/Ground",
+  "tileCount": 9,
+  "buildingObjects": 612,
+  "chunks": 173,
+  "colouredVertices": 32055,
+  "sourceMeshSha256": "7ec73a709dd2a8c2eaffd780d65101aa5b94358812a1d32a1d6fb751f8cd832b",
+  "colourSha256": "a49f9d546429aef1660e50c66a391a7e7d6c0bc9a03229a23e2fb92ba71fb66b",
+  "bytes": 128956
+}

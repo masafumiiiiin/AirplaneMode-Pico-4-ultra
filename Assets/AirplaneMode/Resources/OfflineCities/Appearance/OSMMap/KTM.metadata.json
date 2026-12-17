@@ -1,0 +1,12 @@
+{
+  "airportId": "KTM",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/KTM/Ground",
+  "tileCount": 9,
+  "buildingObjects": 153350,
+  "chunks": 648,
+  "colouredVertices": 5885460,
+  "sourceMeshSha256": "2eabc3d46ed28eef137c5d6cc5edd09cd62acc4997956b22f6c29ecce70cc16b",
+  "colourSha256": "cf150e99681fe3719d589388352f2f233fcb5f06dd101a3dff4dad1b063821a1",
+  "bytes": 23544476
+}

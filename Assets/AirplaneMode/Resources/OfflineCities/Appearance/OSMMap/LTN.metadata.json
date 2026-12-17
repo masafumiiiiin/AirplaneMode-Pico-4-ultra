@@ -1,0 +1,12 @@
+{
+  "airportId": "LTN",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/LTN/Ground",
+  "tileCount": 9,
+  "buildingObjects": 7067,
+  "chunks": 403,
+  "colouredVertices": 336783,
+  "sourceMeshSha256": "65b34c66001a8c590de37bc8959639fc9cf30efac89a1f470da320dd7acd1bff",
+  "colourSha256": "1dd7a31ba1bd476a44778982f05ca6bdb6ba7a705c923c2288593c793c6b57ca",
+  "bytes": 1348788
+}

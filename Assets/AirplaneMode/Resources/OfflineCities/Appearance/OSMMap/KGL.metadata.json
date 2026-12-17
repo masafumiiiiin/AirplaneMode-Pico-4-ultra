@@ -1,0 +1,12 @@
+{
+  "airportId": "KGL",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/KGL/Ground",
+  "tileCount": 9,
+  "buildingObjects": 67682,
+  "chunks": 641,
+  "colouredVertices": 2738634,
+  "sourceMeshSha256": "7857f781e1898063d9cff03fc023cfc9dd48c06bb7adbebc0993e0a7d187278b",
+  "colourSha256": "d463ba5ebbb99322a51758f3aafab73617926264ddfa423bd34e039bbc6b3397",
+  "bytes": 10957144
+}

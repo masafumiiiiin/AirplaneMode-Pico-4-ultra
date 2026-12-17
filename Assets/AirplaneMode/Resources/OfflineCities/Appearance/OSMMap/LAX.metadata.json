@@ -1,0 +1,12 @@
+{
+  "airportId": "LAX",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/LAX/Ground",
+  "tileCount": 9,
+  "buildingObjects": 47781,
+  "chunks": 546,
+  "colouredVertices": 4411974,
+  "sourceMeshSha256": "8038d56378c1e552c11695f3dddc6a11f55654c3e0497633777f3e4b4c563499",
+  "colourSha256": "52fb41bf06873fc10add1bb1d35d6d5ea978b3399c6445d6579052e4600fac99",
+  "bytes": 17650124
+}

@@ -1,0 +1,12 @@
+{
+  "airportId": "LIS",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/LIS/Ground",
+  "tileCount": 9,
+  "buildingObjects": 32919,
+  "chunks": 617,
+  "colouredVertices": 1769778,
+  "sourceMeshSha256": "cba2dd52e4c623b828bb9c809001d430be79710c781c17a83f75e35fe5abcff2",
+  "colourSha256": "07df83a71ab3e5313869331757d5de3b2277b54c024a6d45137eb01447ab2d72",
+  "bytes": 7081624
+}

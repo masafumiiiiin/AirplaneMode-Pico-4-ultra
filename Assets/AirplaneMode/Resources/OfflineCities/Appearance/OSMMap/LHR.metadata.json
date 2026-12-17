@@ -1,0 +1,12 @@
+{
+  "airportId": "LHR",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/LHR/Ground",
+  "tileCount": 9,
+  "buildingObjects": 12466,
+  "chunks": 556,
+  "colouredVertices": 607512,
+  "sourceMeshSha256": "d21f0d8392bb84408230b7e0b3d87b5c6b0b8499f4628cfd59408a059cb54752",
+  "colourSha256": "1324af4d0a58fe2ed1bb4dfedf67ccfec40822c1767c7c8d09fe41af1b455a57",
+  "bytes": 2432316
+}

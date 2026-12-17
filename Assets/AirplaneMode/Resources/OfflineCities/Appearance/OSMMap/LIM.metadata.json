@@ -1,0 +1,12 @@
+{
+  "airportId": "LIM",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/LIM/Ground",
+  "tileCount": 9,
+  "buildingObjects": 10210,
+  "chunks": 520,
+  "colouredVertices": 454851,
+  "sourceMeshSha256": "0773b078e45fd1556b3ea423ef7f64296f5b465a5f13a551a6e46d4313983ddc",
+  "colourSha256": "3f8d8712464042121f36b23d794f1dd00d456eb3d7bd23a2c78d29612f4c0266",
+  "bytes": 1821528
+}

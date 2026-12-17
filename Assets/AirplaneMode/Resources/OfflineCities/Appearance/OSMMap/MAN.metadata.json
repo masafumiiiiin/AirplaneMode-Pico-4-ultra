@@ -1,0 +1,12 @@
+{
+  "airportId": "MAN",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/MAN/Ground",
+  "tileCount": 9,
+  "buildingObjects": 14546,
+  "chunks": 515,
+  "colouredVertices": 715893,
+  "sourceMeshSha256": "9a5d700a5f139034453cc2795fea33d431772b56600b1073f35cd6b32f060072",
+  "colourSha256": "517274088c79de29f8ae9313f53a3f43f637f05f1e4bee47e3e710a5efb509da",
+  "bytes": 2865676
+}

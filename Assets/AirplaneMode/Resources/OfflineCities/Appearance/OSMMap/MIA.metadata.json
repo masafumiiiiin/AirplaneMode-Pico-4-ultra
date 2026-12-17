@@ -1,0 +1,12 @@
+{
+  "airportId": "MIA",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/MIA/Ground",
+  "tileCount": 9,
+  "buildingObjects": 41245,
+  "chunks": 634,
+  "colouredVertices": 3028716,
+  "sourceMeshSha256": "3c948fa31ab299f3251797ea7c5929f44539c57dce32645091014c2044469f57",
+  "colourSha256": "4dda67f15a72d1463d92f3953a71a859858fc4b9e67982a07693737fb8886f5e",
+  "bytes": 12117444
+}

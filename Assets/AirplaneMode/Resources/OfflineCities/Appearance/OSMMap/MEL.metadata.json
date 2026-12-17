@@ -1,0 +1,12 @@
+{
+  "airportId": "MEL",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/MEL/Ground",
+  "tileCount": 9,
+  "buildingObjects": 3570,
+  "chunks": 381,
+  "colouredVertices": 264927,
+  "sourceMeshSha256": "7034a3072512e0bb78e899a8077a310243755bcb206ec50f50d7d35ca8c29df6",
+  "colourSha256": "183783b37116aacf0a64d22c16616180123f40d991f8ce5e31f02c4df6077ea0",
+  "bytes": 1061276
+}
