@@ -1,0 +1,24 @@
+{
+  "airportId": "CMB",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/CMB",
+  "longitude": 79.88410186767578,
+  "latitude": 7.180759906768799,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "a5f328939c33e7ed74dc68566c5e6b43807508f5583d5c5c0c249a996ad479fb",
+  "plateauMaskSha256": null,
+  "meshSha256": "29c57fe312b17cade5c04ec1c67d3959bab42c7ebe86b901c61a70f1e7f76d34",
+  "bytes": 17466248,
+  "chunks": 550,
+  "triangles": 485051,
+  "stats": {
+    "building_polygons": 36932,
+    "assumed_9m": 35673,
+    "courtyards": 36,
+    "levels_times_3m": 1253,
+    "height_tag": 6
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

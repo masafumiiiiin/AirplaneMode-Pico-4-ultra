@@ -1,0 +1,24 @@
+{
+  "airportId": "CPT",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/CPT",
+  "longitude": 18.604333,
+  "latitude": -33.97403,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "80423141dae5c0cd843c37def58117c84be6728b7cc9b98aa1b80d5831868303",
+  "plateauMaskSha256": null,
+  "meshSha256": "564ea72db8aa45130fb19e81cfca74af7c03f5eb58b5435e31a93495d95d639e",
+  "bytes": 10457084,
+  "chunks": 505,
+  "triangles": 290362,
+  "stats": {
+    "building_polygons": 20895,
+    "assumed_9m": 20751,
+    "courtyards": 232,
+    "levels_times_3m": 96,
+    "height_tag": 48
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

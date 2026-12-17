@@ -1,0 +1,23 @@
+{
+  "airportId": "COK",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/COK",
+  "longitude": 76.400838,
+  "latitude": 10.151047,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "c2cd1b9995b7194dd57369051e723a95092df426e4d3d8d41d5bb2035328752c",
+  "meshSha256": "22b740188945b093b939a86a0608a8c193c0fae0a76577b5e31ae3da9594be67",
+  "bytes": 2666488,
+  "chunks": 494,
+  "triangles": 73959,
+  "stats": {
+    "building_polygons": 6014,
+    "assumed_9m": 5752,
+    "courtyards": 2,
+    "levels_times_3m": 256,
+    "height_tag": 6
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

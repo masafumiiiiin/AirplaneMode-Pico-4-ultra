@@ -1,0 +1,23 @@
+{
+  "airportId": "CPH",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/CPH",
+  "longitude": 12.656000137329,
+  "latitude": 55.617900848389,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "83be2ec354c83e53d6c8478109234fd0b6cae1f8041743acbab1deeb3cc4612b",
+  "meshSha256": "ed2758cacb080d0e6b02345618a5ef96b86453b1765b83fb7dd14909161ffa55",
+  "bytes": 25215124,
+  "chunks": 368,
+  "triangles": 700338,
+  "stats": {
+    "building_polygons": 34154,
+    "assumed_9m": 17362,
+    "courtyards": 122,
+    "levels_times_3m": 16781,
+    "height_tag": 11
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

@@ -1,0 +1,23 @@
+{
+  "airportId": "CNX",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/CNX",
+  "longitude": 98.962600708,
+  "latitude": 18.766799926799997,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "e073a6bbe0d0da31443caf9d834297dd0dc6aa6ddabb6210f089593bb62e68a4",
+  "meshSha256": "9428864039c68683c44559f7410f8d6a49a848a8380cacb7cc1524157b2bf1a0",
+  "bytes": 12233896,
+  "chunks": 572,
+  "triangles": 339703,
+  "stats": {
+    "building_polygons": 26320,
+    "assumed_9m": 25374,
+    "courtyards": 72,
+    "levels_times_3m": 903,
+    "height_tag": 43
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

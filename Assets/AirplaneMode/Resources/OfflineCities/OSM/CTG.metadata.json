@@ -1,0 +1,24 @@
+{
+  "airportId": "CTG",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/CTG",
+  "longitude": -75.513,
+  "latitude": 10.4424,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "c60f71a4635fa3d8d1794c39d7f85c1be3194a6cb90cd9552d225300cc82318b",
+  "plateauMaskSha256": null,
+  "meshSha256": "79bbe6d0e08169d5869432f7063de69e307ddaf8b8ff8660061c801f2c1a512e",
+  "bytes": 5053228,
+  "chunks": 248,
+  "triangles": 140312,
+  "stats": {
+    "building_polygons": 11041,
+    "assumed_9m": 10720,
+    "courtyards": 128,
+    "levels_times_3m": 167,
+    "height_tag": 154
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

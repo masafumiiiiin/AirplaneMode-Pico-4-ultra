@@ -1,0 +1,23 @@
+{
+  "airportId": "DPS",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/DPS",
+  "longitude": 115.167123,
+  "latitude": -8.748409,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "8701da573e8ab47778357a7201ec7ae9a3dc3103643981696dd976ed80c26935",
+  "meshSha256": "e582b9726efcf9162b9611f4c79ca1d299d18bf68e1ec9a9928dda8521fa2e9c",
+  "bytes": 13911460,
+  "chunks": 275,
+  "triangles": 386368,
+  "stats": {
+    "building_polygons": 34192,
+    "assumed_9m": 34049,
+    "courtyards": 33,
+    "levels_times_3m": 140,
+    "height_tag": 3
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

@@ -1,0 +1,23 @@
+{
+  "airportId": "DOH",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/DOH",
+  "longitude": 51.608056,
+  "latitude": 25.273056,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "3354d2f76497ddde2f41cef4db610f71c48869947f69e04d8204801acea19415",
+  "meshSha256": "c213d242d484acdaa94518741f63d64bd2fc24f72dd49146f8b9a9b47f7b62f2",
+  "bytes": 1586244,
+  "chunks": 252,
+  "triangles": 44006,
+  "stats": {
+    "building_polygons": 2923,
+    "assumed_9m": 2906,
+    "courtyards": 8,
+    "levels_times_3m": 11,
+    "height_tag": 6
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

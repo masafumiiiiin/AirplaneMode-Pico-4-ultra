@@ -1,0 +1,23 @@
+{
+  "airportId": "DAD",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/DAD",
+  "longitude": 108.198997,
+  "latitude": 16.0439,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "3514ea4ea20bb30a4aac779d04ee9ab0f65cde827109b4d40a3aa6d740c5dabe",
+  "meshSha256": "46ae15b482d9b71bda05af00d0669a53d9248fb357e975074f79171c1cf048f7",
+  "bytes": 4425396,
+  "chunks": 474,
+  "triangles": 122822,
+  "stats": {
+    "building_polygons": 9360,
+    "assumed_9m": 9231,
+    "courtyards": 28,
+    "levels_times_3m": 110,
+    "height_tag": 19
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

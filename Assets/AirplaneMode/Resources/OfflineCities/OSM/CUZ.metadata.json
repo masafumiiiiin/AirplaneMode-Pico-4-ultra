@@ -1,0 +1,24 @@
+{
+  "airportId": "CUZ",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/CUZ",
+  "longitude": -71.9387969971,
+  "latitude": -13.535699844400002,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "7d913f0fdc28093e557fdc2f1fb9d34ade3ef59a1572e5aa72d6c7d623d2f11e",
+  "plateauMaskSha256": null,
+  "meshSha256": "c6a1f8255c9ebd025b675d6dfd31545c1686cad382fddde79d8e8c81f0351314",
+  "bytes": 26452112,
+  "chunks": 502,
+  "triangles": 734669,
+  "stats": {
+    "building_polygons": 62297,
+    "height_tag": 76,
+    "courtyards": 168,
+    "assumed_9m": 61887,
+    "levels_times_3m": 334
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}
