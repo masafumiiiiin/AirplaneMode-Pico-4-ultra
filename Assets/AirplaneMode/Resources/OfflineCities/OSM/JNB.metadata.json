@@ -1,0 +1,24 @@
+{
+  "airportId": "JNB",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/JNB",
+  "longitude": 28.246801,
+  "latitude": -26.140081,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "f0f809cf57e6e6d0eec00201ffc3a79bdf301e5e2d29393e72f251b01a8f1979",
+  "plateauMaskSha256": null,
+  "meshSha256": "cb362c52f7b5300c014881f997bd9edf7efe82eb5d822e767d43e163ff8af784",
+  "bytes": 2231972,
+  "chunks": 436,
+  "triangles": 61902,
+  "stats": {
+    "building_polygons": 2782,
+    "assumed_9m": 2661,
+    "courtyards": 1,
+    "height_tag": 45,
+    "levels_times_3m": 76
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

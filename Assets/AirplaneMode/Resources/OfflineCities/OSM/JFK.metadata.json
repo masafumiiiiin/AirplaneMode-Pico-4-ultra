@@ -1,0 +1,24 @@
+{
+  "airportId": "JFK",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/JFK",
+  "longitude": -73.779317,
+  "latitude": 40.639447,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "1b9baa18549c5c7f88967346e9f5d90de8aace8aca1a974def6db29be42a9ca1",
+  "plateauMaskSha256": null,
+  "meshSha256": "944ad3db1057ae2865888e018b5f2df32305a86f5744736a9c14b8bd6b5cddff",
+  "bytes": 33083704,
+  "chunks": 452,
+  "triangles": 918891,
+  "stats": {
+    "building_polygons": 57246,
+    "height_tag": 49207,
+    "courtyards": 33,
+    "assumed_9m": 8024,
+    "levels_times_3m": 15
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

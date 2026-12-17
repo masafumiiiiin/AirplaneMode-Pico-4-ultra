@@ -1,0 +1,23 @@
+{
+  "airportId": "ITM",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/ITM",
+  "longitude": 135.440829,
+  "latitude": 34.780853,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "d50d9145ae03deae91909ad07fda7210e98bb2aadc71dbcd5216076496c03eb5",
+  "meshSha256": "36a50d55444d19313dc7b9366cba8f015119c83566780013be4f8eb50462457a",
+  "bytes": 94510108,
+  "chunks": 650,
+  "triangles": 2625136,
+  "stats": {
+    "building_polygons": 166288,
+    "assumed_9m": 133596,
+    "courtyards": 168,
+    "levels_times_3m": 1657,
+    "height_tag": 31035
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}
