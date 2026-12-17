@@ -1,0 +1,12 @@
+{
+  "airportId": "IST",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/IST/Ground",
+  "tileCount": 9,
+  "buildingObjects": 1328,
+  "chunks": 241,
+  "colouredVertices": 147423,
+  "sourceMeshSha256": "c4bb70da86c9561dc2c86ed1f45ef4dbd5c6c06c4f5623861f33f414e0ca4150",
+  "colourSha256": "75d963a0652bc6446f6bff9648eff0e1e48345f9621453610695bec603b4eb4a",
+  "bytes": 590700
+}

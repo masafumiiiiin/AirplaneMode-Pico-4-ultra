@@ -1,0 +1,74 @@
+{
+  "airportId": "CAN",
+  "method": "Local OSM vector map raster, footprint centroid pixel sample; OSM tags/style colours, not aerial/photo colour",
+  "mapPixelSize": 2048,
+  "sourceOsmSha256": "90e1070d63ab4c3e0b4b66fadf24bc4b624c17c9bce948efff1f1b84b97a0d0f",
+  "sourceMeshSha256": "7053427be9f0aaa7fed44b0ce82e418b74f7f8aea04cec2abede4eaa8d2f24d2",
+  "colourSha256": "242e5b59447c50a3447b52d01039945e4d99663926883f7b0e93ce61c40cd455",
+  "colouredVertices": 50217,
+  "mappedFaces": 16739,
+  "totalFaces": 16739,
+  "mapImage": "SourceAssets/CityLibrary/AppearanceSample/OSMMap/CAN.png",
+  "style": {
+    "industrial": [
+      174,
+      176,
+      177
+    ],
+    "commercial": [
+      214,
+      184,
+      174
+    ],
+    "retail": [
+      216,
+      185,
+      175
+    ],
+    "residential": [
+      211,
+      195,
+      184
+    ],
+    "apartments": [
+      211,
+      195,
+      184
+    ],
+    "house": [
+      211,
+      195,
+      184
+    ],
+    "office": [
+      205,
+      190,
+      182
+    ],
+    "warehouse": [
+      181,
+      183,
+      182
+    ],
+    "hotel": [
+      212,
+      187,
+      177
+    ],
+    "school": [
+      202,
+      190,
+      174
+    ],
+    "hospital": [
+      204,
+      190,
+      180
+    ],
+    "default": [
+      207,
+      190,
+      179
+    ]
+  }
+}

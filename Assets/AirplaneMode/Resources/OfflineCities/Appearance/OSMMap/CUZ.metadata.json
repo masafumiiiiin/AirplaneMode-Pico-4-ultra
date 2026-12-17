@@ -1,0 +1,12 @@
+{
+  "airportId": "CUZ",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/CUZ/Ground",
+  "tileCount": 9,
+  "buildingObjects": 62297,
+  "chunks": 502,
+  "colouredVertices": 2204007,
+  "sourceMeshSha256": "c6a1f8255c9ebd025b675d6dfd31545c1686cad382fddde79d8e8c81f0351314",
+  "colourSha256": "22b5683529161e1dc3503683b67e79a1642ecdb1dc4ef863de49f75d6b778362",
+  "bytes": 8818080
+}

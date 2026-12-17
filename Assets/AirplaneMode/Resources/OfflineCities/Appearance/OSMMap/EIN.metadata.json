@@ -1,0 +1,12 @@
+{
+  "airportId": "EIN",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/EIN/Ground",
+  "tileCount": 9,
+  "buildingObjects": 49465,
+  "chunks": 512,
+  "colouredVertices": 3007419,
+  "sourceMeshSha256": "99065cea9157f5dcf94e134672004d34396459970e7a7cd57092355abdb6779a",
+  "colourSha256": "dde93a48c9fe852ece38f3984f07d3121c34d3616a1f9f45532a723f75195673",
+  "bytes": 12031768
+}

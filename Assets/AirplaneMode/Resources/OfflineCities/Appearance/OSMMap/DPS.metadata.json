@@ -1,0 +1,12 @@
+{
+  "airportId": "DPS",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/DPS/Ground",
+  "tileCount": 9,
+  "buildingObjects": 34192,
+  "chunks": 275,
+  "colouredVertices": 1159104,
+  "sourceMeshSha256": "e582b9726efcf9162b9611f4c79ca1d299d18bf68e1ec9a9928dda8521fa2e9c",
+  "colourSha256": "24ada2fc9a85d58de9ff45722a936e838e1b866a77a70edfd7c70025438bec7f",
+  "bytes": 4637560
+}

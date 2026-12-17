@@ -1,0 +1,12 @@
+{
+  "airportId": "CEB",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/CEB/Ground",
+  "tileCount": 9,
+  "buildingObjects": 9664,
+  "chunks": 427,
+  "colouredVertices": 354573,
+  "sourceMeshSha256": "14368dacf39e6dc6d5d9fe7b603f2c9a937048d2013c089825dc9c7ed63fcc6c",
+  "colourSha256": "b17896392e3cceee68cc22a1c83ece2666c190c73feb68ca7fd651d94cc8f6c7",
+  "bytes": 1420044
+}

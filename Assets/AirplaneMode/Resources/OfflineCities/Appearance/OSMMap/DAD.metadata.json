@@ -1,0 +1,12 @@
+{
+  "airportId": "DAD",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/DAD/Ground",
+  "tileCount": 9,
+  "buildingObjects": 9360,
+  "chunks": 474,
+  "colouredVertices": 368466,
+  "sourceMeshSha256": "46ae15b482d9b71bda05af00d0669a53d9248fb357e975074f79171c1cf048f7",
+  "colourSha256": "f28267007a55bc43246cbee4419c0269f2265d9eb389f605555a1a25d0b83068",
+  "bytes": 1475804
+}

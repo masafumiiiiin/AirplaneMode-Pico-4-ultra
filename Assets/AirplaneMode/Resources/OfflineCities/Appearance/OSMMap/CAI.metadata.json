@@ -1,0 +1,12 @@
+{
+  "airportId": "CAI",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/CAI/Ground",
+  "tileCount": 9,
+  "buildingObjects": 1506,
+  "chunks": 259,
+  "colouredVertices": 88623,
+  "sourceMeshSha256": "c88d2030cbb20b0d1595243b4ae311e7c9ab0aa73890c0371b5487ca2c4039f6",
+  "colourSha256": "93d84850e76fe342015ae96010645942a1e8a561ccfd8db81ccfd55f2d1c4340",
+  "bytes": 355572
+}

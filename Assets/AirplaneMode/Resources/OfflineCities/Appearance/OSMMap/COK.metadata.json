@@ -1,0 +1,12 @@
+{
+  "airportId": "COK",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/COK/Ground",
+  "tileCount": 9,
+  "buildingObjects": 6014,
+  "chunks": 494,
+  "colouredVertices": 221877,
+  "sourceMeshSha256": "22b740188945b093b939a86a0608a8c193c0fae0a76577b5e31ae3da9594be67",
+  "colourSha256": "447a5928f9688c6158d38bc6724a210fc3dd85c21b08d9e5b827c16cd155f2e4",
+  "bytes": 889528
+}

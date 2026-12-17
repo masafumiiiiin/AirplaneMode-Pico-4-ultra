@@ -1,0 +1,12 @@
+{
+  "airportId": "FRA",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/FRA/Ground",
+  "tileCount": 9,
+  "buildingObjects": 11483,
+  "chunks": 350,
+  "colouredVertices": 528963,
+  "sourceMeshSha256": "d9d8e381752b1e33b07c72396b11b877036cba79fda0a1aa4ea81a9d8059696c",
+  "colourSha256": "15c6e91c1940e8bcabaaa06b69f2dc3749e4801bcf892f8dd08dc064257f3f8d",
+  "bytes": 2117296
+}

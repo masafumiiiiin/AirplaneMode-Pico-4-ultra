@@ -1,0 +1,12 @@
+{
+  "airportId": "CGK",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/CGK/Ground",
+  "tileCount": 9,
+  "buildingObjects": 44934,
+  "chunks": 528,
+  "colouredVertices": 1448973,
+  "sourceMeshSha256": "8a5a7407159443a0203e61feb184e7f2804d3c5df6659306ee0bba7f58e91bc4",
+  "colourSha256": "bc477f31be7e3fc09e4e6bff64e39fe4739e4e9ea9420165a280a1f94caaa382",
+  "bytes": 5798048
+}

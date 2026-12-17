@@ -1,0 +1,12 @@
+{
+  "airportId": "HAK",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/HAK/Ground",
+  "tileCount": 9,
+  "buildingObjects": 264,
+  "chunks": 105,
+  "colouredVertices": 12519,
+  "sourceMeshSha256": "409b8a4560a14ae4337522312492884e16da0504fee249df17d2d6c392ba4293",
+  "colourSha256": "6335299263085ff1efa585662aaba63c48e3fe46fbc37938245dc71127ea619a",
+  "bytes": 50540
+}

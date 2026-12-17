@@ -1,0 +1,12 @@
+{
+  "airportId": "HKT",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/HKT/Ground",
+  "tileCount": 9,
+  "buildingObjects": 3612,
+  "chunks": 206,
+  "colouredVertices": 139737,
+  "sourceMeshSha256": "93bb64a9fbfcabb0ec88f0e7399a15fb0b2ee1edc7761d0196fb20a9582f5f11",
+  "colourSha256": "018cdd80bec60e6239b46d3a9dc122aedd7b0f2b7fe5b9da0cd93d93f6945c5a",
+  "bytes": 559816
+}

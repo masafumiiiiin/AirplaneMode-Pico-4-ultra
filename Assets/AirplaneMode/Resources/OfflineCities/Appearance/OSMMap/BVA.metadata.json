@@ -1,0 +1,12 @@
+{
+  "airportId": "BVA",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/BVA/Ground",
+  "tileCount": 9,
+  "buildingObjects": 31221,
+  "chunks": 369,
+  "colouredVertices": 1560804,
+  "sourceMeshSha256": "9d1ac479c0488c1cb7e44964d0f8aee34103c7ff92a1bf85f1c497a87adb65b9",
+  "colourSha256": "8932b453eab2ca7c379e9001cbcfa59c9d1b6b33367bded73d4d2dfe621205bc",
+  "bytes": 6244736
+}

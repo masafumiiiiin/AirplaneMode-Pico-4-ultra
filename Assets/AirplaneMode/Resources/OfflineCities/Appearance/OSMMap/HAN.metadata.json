@@ -1,0 +1,12 @@
+{
+  "airportId": "HAN",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/HAN/Ground",
+  "tileCount": 9,
+  "buildingObjects": 1526,
+  "chunks": 146,
+  "colouredVertices": 59040,
+  "sourceMeshSha256": "1aaf5de832a4beeb33f3d4be9027afe31e75dcd5ee8e4001ca0dcb9fd9b0481f",
+  "colourSha256": "f18f1aa3cff6758322e846c69161de3e01be96248687a1d11bcc5f79dab639c9",
+  "bytes": 236788
+}

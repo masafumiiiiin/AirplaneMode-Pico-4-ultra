@@ -1,0 +1,12 @@
+{
+  "airportId": "GRU",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/GRU/Ground",
+  "tileCount": 9,
+  "buildingObjects": 2747,
+  "chunks": 459,
+  "colouredVertices": 145878,
+  "sourceMeshSha256": "860ec453b3772b10d1aeffe0418b0210c8e823c995b62397c7463d6685369411",
+  "colourSha256": "d9dfdeab56035e6c3e7b7371110fb8fed38310feeba20a4d328d31a720eb6f6e",
+  "bytes": 585392
+}

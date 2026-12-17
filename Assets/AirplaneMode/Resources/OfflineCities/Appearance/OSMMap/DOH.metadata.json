@@ -1,0 +1,12 @@
+{
+  "airportId": "DOH",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/DOH/Ground",
+  "tileCount": 9,
+  "buildingObjects": 2923,
+  "chunks": 252,
+  "colouredVertices": 132018,
+  "sourceMeshSha256": "c213d242d484acdaa94518741f63d64bd2fc24f72dd49146f8b9a9b47f7b62f2",
+  "colourSha256": "d6bcc4cb1961e54d3dfa1a1b8299cf2529bcb224e215a37a411b368597a17ba9",
+  "bytes": 529124
+}

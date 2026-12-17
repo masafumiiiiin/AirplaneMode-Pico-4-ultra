@@ -1,0 +1,12 @@
+{
+  "airportId": "HKG",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/HKG/Ground",
+  "tileCount": 9,
+  "buildingObjects": 1285,
+  "chunks": 192,
+  "colouredVertices": 167853,
+  "sourceMeshSha256": "a41826a0795946ea406d36c9ef2b1e288f6d5cc85b4b929f20999cc10e0dbf57",
+  "colourSha256": "b6e6e6a9ffcede292694c873b8006706c6b0d69d74d1d17048c41ec9996ec549",
+  "bytes": 672224
+}

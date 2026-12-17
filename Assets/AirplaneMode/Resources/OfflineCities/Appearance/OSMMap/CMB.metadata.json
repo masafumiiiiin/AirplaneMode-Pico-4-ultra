@@ -1,0 +1,12 @@
+{
+  "airportId": "CMB",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/CMB/Ground",
+  "tileCount": 9,
+  "buildingObjects": 36932,
+  "chunks": 550,
+  "colouredVertices": 1455153,
+  "sourceMeshSha256": "29c57fe312b17cade5c04ec1c67d3959bab42c7ebe86b901c61a70f1e7f76d34",
+  "colourSha256": "ee92f1c4183bb39b0bc5c779d1b47962cc4e67c78fba5f7bb657c06bac4d83a9",
+  "bytes": 5822856
+}

@@ -1,0 +1,12 @@
+{
+  "airportId": "CTG",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/CTG/Ground",
+  "tileCount": 9,
+  "buildingObjects": 11041,
+  "chunks": 248,
+  "colouredVertices": 420936,
+  "sourceMeshSha256": "79bbe6d0e08169d5869432f7063de69e307ddaf8b8ff8660061c801f2c1a512e",
+  "colourSha256": "597e9b75f3cec47e9b06d5a3051fa953d04ae811faa03392d3649b9ca92092f6",
+  "bytes": 1684780
+}

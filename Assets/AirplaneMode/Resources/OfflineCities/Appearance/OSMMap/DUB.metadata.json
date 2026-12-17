@@ -1,0 +1,12 @@
+{
+  "airportId": "DUB",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/DUB/Ground",
+  "tileCount": 9,
+  "buildingObjects": 56550,
+  "chunks": 592,
+  "colouredVertices": 2194539,
+  "sourceMeshSha256": "55725b656eccc2153e5e0a2261a4a2e1c93d71e840011d26d577400d1c5a5729",
+  "colourSha256": "f251ec3954e5354fc34eb9eb40f6bc598c1e87f117d0854ab0d0bda0b938d7b2",
+  "bytes": 8780568
+}

@@ -1,0 +1,596 @@
+[
+  {
+    "airportId": "AKL",
+    "colouredVertices": 386715,
+    "mappedFaces": 128905,
+    "totalFaces": 128905
+  },
+  {
+    "airportId": "ARN",
+    "colouredVertices": 111717,
+    "mappedFaces": 37239,
+    "totalFaces": 37239
+  },
+  {
+    "airportId": "BER",
+    "colouredVertices": 420840,
+    "mappedFaces": 140280,
+    "totalFaces": 140280
+  },
+  {
+    "airportId": "BKK",
+    "colouredVertices": 77409,
+    "mappedFaces": 25803,
+    "totalFaces": 25803
+  },
+  {
+    "airportId": "BNE",
+    "colouredVertices": 204237,
+    "mappedFaces": 68079,
+    "totalFaces": 68079
+  },
+  {
+    "airportId": "BUD",
+    "colouredVertices": 1397283,
+    "mappedFaces": 465761,
+    "totalFaces": 465761
+  },
+  {
+    "airportId": "BWN",
+    "colouredVertices": 628401,
+    "mappedFaces": 209467,
+    "totalFaces": 209467
+  },
+  {
+    "airportId": "CAI",
+    "colouredVertices": 88623,
+    "mappedFaces": 29541,
+    "totalFaces": 29541
+  },
+  {
+    "airportId": "CDG",
+    "colouredVertices": 595116,
+    "mappedFaces": 198372,
+    "totalFaces": 198372
+  },
+  {
+    "airportId": "CEB",
+    "colouredVertices": 354573,
+    "mappedFaces": 118191,
+    "totalFaces": 118191
+  },
+  {
+    "airportId": "CJU",
+    "colouredVertices": 636003,
+    "mappedFaces": 212001,
+    "totalFaces": 212001
+  },
+  {
+    "airportId": "CNX",
+    "colouredVertices": 1019109,
+    "mappedFaces": 339703,
+    "totalFaces": 339703
+  },
+  {
+    "airportId": "COK",
+    "colouredVertices": 221877,
+    "mappedFaces": 73959,
+    "totalFaces": 73959
+  },
+  {
+    "airportId": "CPH",
+    "colouredVertices": 2101014,
+    "mappedFaces": 700338,
+    "totalFaces": 700338
+  },
+  {
+    "airportId": "CPT",
+    "colouredVertices": 871086,
+    "mappedFaces": 290362,
+    "totalFaces": 290362
+  },
+  {
+    "airportId": "DAD",
+    "colouredVertices": 368466,
+    "mappedFaces": 122822,
+    "totalFaces": 122822
+  },
+  {
+    "airportId": "DOH",
+    "colouredVertices": 132018,
+    "mappedFaces": 44006,
+    "totalFaces": 44006
+  },
+  {
+    "airportId": "DPS",
+    "colouredVertices": 1159104,
+    "mappedFaces": 386368,
+    "totalFaces": 386368
+  },
+  {
+    "airportId": "DUB",
+    "colouredVertices": 2194539,
+    "mappedFaces": 731513,
+    "totalFaces": 731513
+  },
+  {
+    "airportId": "DXB",
+    "colouredVertices": 1952559,
+    "mappedFaces": 650853,
+    "totalFaces": 650853
+  },
+  {
+    "airportId": "EZE",
+    "colouredVertices": 66750,
+    "mappedFaces": 22250,
+    "totalFaces": 22250
+  },
+  {
+    "airportId": "FCO",
+    "colouredVertices": 372657,
+    "mappedFaces": 124219,
+    "totalFaces": 124219
+  },
+  {
+    "airportId": "FRA",
+    "colouredVertices": 528963,
+    "mappedFaces": 176321,
+    "totalFaces": 176321
+  },
+  {
+    "airportId": "FUK",
+    "colouredVertices": 3834258,
+    "mappedFaces": 1278086,
+    "totalFaces": 1278086
+  },
+  {
+    "airportId": "GRU",
+    "colouredVertices": 145878,
+    "mappedFaces": 48626,
+    "totalFaces": 48626
+  },
+  {
+    "airportId": "HAK",
+    "colouredVertices": 12519,
+    "mappedFaces": 4173,
+    "totalFaces": 4173
+  },
+  {
+    "airportId": "HAN",
+    "colouredVertices": 59040,
+    "mappedFaces": 19680,
+    "totalFaces": 19680
+  },
+  {
+    "airportId": "HKG",
+    "colouredVertices": 167853,
+    "mappedFaces": 55951,
+    "totalFaces": 55951
+  },
+  {
+    "airportId": "HKT",
+    "colouredVertices": 139737,
+    "mappedFaces": 46579,
+    "totalFaces": 46579
+  },
+  {
+    "airportId": "HSG",
+    "colouredVertices": 211725,
+    "mappedFaces": 70575,
+    "totalFaces": 70575
+  },
+  {
+    "airportId": "ICN",
+    "colouredVertices": 103053,
+    "mappedFaces": 34351,
+    "totalFaces": 34351
+  },
+  {
+    "airportId": "IST",
+    "colouredVertices": 147423,
+    "mappedFaces": 49141,
+    "totalFaces": 49141
+  },
+  {
+    "airportId": "ITM",
+    "colouredVertices": 7875408,
+    "mappedFaces": 2625136,
+    "totalFaces": 2625136
+  },
+  {
+    "airportId": "JFK",
+    "colouredVertices": 2756673,
+    "mappedFaces": 918891,
+    "totalFaces": 918891
+  },
+  {
+    "airportId": "JNB",
+    "colouredVertices": 185706,
+    "mappedFaces": 61902,
+    "totalFaces": 61902
+  },
+  {
+    "airportId": "KHH",
+    "colouredVertices": 338961,
+    "mappedFaces": 112987,
+    "totalFaces": 112987
+  },
+  {
+    "airportId": "KIX",
+    "colouredVertices": 18540,
+    "mappedFaces": 6180,
+    "totalFaces": 6180
+  },
+  {
+    "airportId": "KTM",
+    "colouredVertices": 5885460,
+    "mappedFaces": 1961820,
+    "totalFaces": 1961820
+  },
+  {
+    "airportId": "KUL",
+    "colouredVertices": 84615,
+    "mappedFaces": 28205,
+    "totalFaces": 28205
+  },
+  {
+    "airportId": "LAX",
+    "colouredVertices": 4411974,
+    "mappedFaces": 1470658,
+    "totalFaces": 1470658
+  },
+  {
+    "airportId": "LGK",
+    "colouredVertices": 152808,
+    "mappedFaces": 50936,
+    "totalFaces": 50936
+  },
+  {
+    "airportId": "LHR",
+    "colouredVertices": 607512,
+    "mappedFaces": 202504,
+    "totalFaces": 202504
+  },
+  {
+    "airportId": "LIS",
+    "colouredVertices": 1769778,
+    "mappedFaces": 589926,
+    "totalFaces": 589926
+  },
+  {
+    "airportId": "LPQ",
+    "colouredVertices": 197421,
+    "mappedFaces": 65807,
+    "totalFaces": 65807
+  },
+  {
+    "airportId": "MAD",
+    "colouredVertices": 362946,
+    "mappedFaces": 120982,
+    "totalFaces": 120982
+  },
+  {
+    "airportId": "MEL",
+    "colouredVertices": 264927,
+    "mappedFaces": 88309,
+    "totalFaces": 88309
+  },
+  {
+    "airportId": "MEX",
+    "colouredVertices": 1114644,
+    "mappedFaces": 371548,
+    "totalFaces": 371548
+  },
+  {
+    "airportId": "MIA",
+    "colouredVertices": 3028716,
+    "mappedFaces": 1009572,
+    "totalFaces": 1009572
+  },
+  {
+    "airportId": "MLE",
+    "colouredVertices": 216894,
+    "mappedFaces": 72298,
+    "totalFaces": 72298
+  },
+  {
+    "airportId": "NGO",
+    "colouredVertices": 48843,
+    "mappedFaces": 16281,
+    "totalFaces": 16281
+  },
+  {
+    "airportId": "OKA",
+    "colouredVertices": 1050489,
+    "mappedFaces": 350163,
+    "totalFaces": 350163
+  },
+  {
+    "airportId": "OSL",
+    "colouredVertices": 340365,
+    "mappedFaces": 113455,
+    "totalFaces": 113455
+  },
+  {
+    "airportId": "PEK",
+    "colouredVertices": 117684,
+    "mappedFaces": 39228,
+    "totalFaces": 39228
+  },
+  {
+    "airportId": "PEN",
+    "colouredVertices": 288507,
+    "mappedFaces": 96169,
+    "totalFaces": 96169
+  },
+  {
+    "airportId": "PER",
+    "colouredVertices": 989604,
+    "mappedFaces": 329868,
+    "totalFaces": 329868
+  },
+  {
+    "airportId": "PRG",
+    "colouredVertices": 908019,
+    "mappedFaces": 302673,
+    "totalFaces": 302673
+  },
+  {
+    "airportId": "PUS",
+    "colouredVertices": 95922,
+    "mappedFaces": 31974,
+    "totalFaces": 31974
+  },
+  {
+    "airportId": "PVG",
+    "colouredVertices": 56454,
+    "mappedFaces": 18818,
+    "totalFaces": 18818
+  },
+  {
+    "airportId": "RGN",
+    "colouredVertices": 405981,
+    "mappedFaces": 135327,
+    "totalFaces": 135327
+  },
+  {
+    "airportId": "SDJ",
+    "colouredVertices": 1098462,
+    "mappedFaces": 366154,
+    "totalFaces": 366154
+  },
+  {
+    "airportId": "SEA",
+    "colouredVertices": 1390425,
+    "mappedFaces": 463475,
+    "totalFaces": 463475
+  },
+  {
+    "airportId": "SFO",
+    "colouredVertices": 1785093,
+    "mappedFaces": 595031,
+    "totalFaces": 595031
+  },
+  {
+    "airportId": "SGN",
+    "colouredVertices": 479328,
+    "mappedFaces": 159776,
+    "totalFaces": 159776
+  },
+  {
+    "airportId": "SIN",
+    "colouredVertices": 446925,
+    "mappedFaces": 148975,
+    "totalFaces": 148975
+  },
+  {
+    "airportId": "SYD",
+    "colouredVertices": 808410,
+    "mappedFaces": 269470,
+    "totalFaces": 269470
+  },
+  {
+    "airportId": "SZX",
+    "colouredVertices": 110925,
+    "mappedFaces": 36975,
+    "totalFaces": 36975
+  },
+  {
+    "airportId": "TPE",
+    "colouredVertices": 123960,
+    "mappedFaces": 41320,
+    "totalFaces": 41320
+  },
+  {
+    "airportId": "TRV",
+    "colouredVertices": 2179647,
+    "mappedFaces": 726549,
+    "totalFaces": 726549
+  },
+  {
+    "airportId": "USM",
+    "colouredVertices": 117690,
+    "mappedFaces": 39230,
+    "totalFaces": 39230
+  },
+  {
+    "airportId": "VIE",
+    "colouredVertices": 343338,
+    "mappedFaces": 114446,
+    "totalFaces": 114446
+  },
+  {
+    "airportId": "VTE",
+    "colouredVertices": 576678,
+    "mappedFaces": 192226,
+    "totalFaces": 192226
+  },
+  {
+    "airportId": "WAW",
+    "colouredVertices": 2778534,
+    "mappedFaces": 926178,
+    "totalFaces": 926178
+  },
+  {
+    "airportId": "YVR",
+    "colouredVertices": 1347420,
+    "mappedFaces": 449140,
+    "totalFaces": 449140
+  },
+  {
+    "airportId": "ZRH",
+    "colouredVertices": 888534,
+    "mappedFaces": 296178,
+    "totalFaces": 296178
+  },
+  {
+    "airportId": "ACC",
+    "colouredVertices": 2495139,
+    "mappedFaces": 831713,
+    "totalFaces": 831713
+  },
+  {
+    "airportId": "ADD",
+    "colouredVertices": 395919,
+    "mappedFaces": 131973,
+    "totalFaces": 131973
+  },
+  {
+    "airportId": "AMS",
+    "colouredVertices": 2064426,
+    "mappedFaces": 688142,
+    "totalFaces": 688142
+  },
+  {
+    "airportId": "CAN",
+    "colouredVertices": 50217,
+    "mappedFaces": 16739,
+    "totalFaces": 16739
+  },
+  {
+    "airportId": "CGK",
+    "colouredVertices": 1448973,
+    "mappedFaces": 482991,
+    "totalFaces": 482991
+  },
+  {
+    "airportId": "KGL",
+    "colouredVertices": 2738634,
+    "mappedFaces": 912878,
+    "totalFaces": 912878
+  },
+  {
+    "airportId": "TFU",
+    "colouredVertices": 21438,
+    "mappedFaces": 7146,
+    "totalFaces": 7146
+  },
+  {
+    "airportId": "TIA",
+    "colouredVertices": 344121,
+    "mappedFaces": 114707,
+    "totalFaces": 114707
+  },
+  {
+    "airportId": "AUH",
+    "colouredVertices": 206532,
+    "mappedFaces": 68844,
+    "totalFaces": 68844
+  },
+  {
+    "airportId": "BCN",
+    "colouredVertices": 1656588,
+    "mappedFaces": 552196,
+    "totalFaces": 552196
+  },
+  {
+    "airportId": "BKI",
+    "colouredVertices": 429750,
+    "mappedFaces": 143250,
+    "totalFaces": 143250
+  },
+  {
+    "airportId": "NBO",
+    "colouredVertices": 1871622,
+    "mappedFaces": 623874,
+    "totalFaces": 623874
+  },
+  {
+    "airportId": "BVA",
+    "colouredVertices": 1560804,
+    "mappedFaces": 520268,
+    "totalFaces": 520268
+  },
+  {
+    "airportId": "CMB",
+    "colouredVertices": 1455153,
+    "mappedFaces": 485051,
+    "totalFaces": 485051
+  },
+  {
+    "airportId": "EIN",
+    "colouredVertices": 3007419,
+    "mappedFaces": 1002473,
+    "totalFaces": 1002473
+  },
+  {
+    "airportId": "KMG",
+    "colouredVertices": 32055,
+    "mappedFaces": 10685,
+    "totalFaces": 10685
+  },
+  {
+    "airportId": "HAM",
+    "colouredVertices": 2957907,
+    "mappedFaces": 985969,
+    "totalFaces": 985969
+  },
+  {
+    "airportId": "MNL",
+    "colouredVertices": 4085556,
+    "mappedFaces": 1361852,
+    "totalFaces": 1361852
+  },
+  {
+    "airportId": "LTN",
+    "colouredVertices": 336783,
+    "mappedFaces": 112261,
+    "totalFaces": 112261
+  },
+  {
+    "airportId": "TAO",
+    "colouredVertices": 8328,
+    "mappedFaces": 2776,
+    "totalFaces": 2776
+  },
+  {
+    "airportId": "MAN",
+    "colouredVertices": 715893,
+    "mappedFaces": 238631,
+    "totalFaces": 238631
+  },
+  {
+    "airportId": "XMN",
+    "colouredVertices": 131214,
+    "mappedFaces": 43738,
+    "totalFaces": 43738
+  },
+  {
+    "airportId": "EVN",
+    "colouredVertices": 627726,
+    "mappedFaces": 209242,
+    "totalFaces": 209242
+  },
+  {
+    "airportId": "MXP",
+    "colouredVertices": 883707,
+    "mappedFaces": 294569,
+    "totalFaces": 294569
+  },
+  {
+    "airportId": "HND",
+    "colouredVertices": 1176009,
+    "mappedFaces": 392003,
+    "totalFaces": 392003
+  }
+]

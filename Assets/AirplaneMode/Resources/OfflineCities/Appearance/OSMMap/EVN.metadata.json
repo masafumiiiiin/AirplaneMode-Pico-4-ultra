@@ -1,0 +1,12 @@
+{
+  "airportId": "EVN",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/EVN/Ground",
+  "tileCount": 9,
+  "buildingObjects": 17572,
+  "chunks": 540,
+  "colouredVertices": 627726,
+  "sourceMeshSha256": "c3ea3a4453672b7b30db9c2c643caac54dba14061b387f322872fb65d90d5f51",
+  "colourSha256": "19b1d724ce5dbf15e0085511b1a23c767dd3c93226188e873c59da8fd6c5fb3f",
+  "bytes": 2513108
+}

@@ -1,0 +1,12 @@
+{
+  "airportId": "ICN",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/ICN/Ground",
+  "tileCount": 9,
+  "buildingObjects": 1592,
+  "chunks": 200,
+  "colouredVertices": 103053,
+  "sourceMeshSha256": "aeea9824b7ee2c0d554894fc67a2bbe4695e20e5f7a253271ce7966d0274c383",
+  "colourSha256": "6138fe6fb06954e6042aeb90f787f500ddbf077db094a54d0ae0dc185751ae0d",
+  "bytes": 413056
+}

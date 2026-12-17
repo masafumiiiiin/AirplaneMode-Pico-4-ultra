@@ -1,0 +1,12 @@
+{
+  "airportId": "CDG",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/CDG/Ground",
+  "tileCount": 9,
+  "buildingObjects": 9468,
+  "chunks": 411,
+  "colouredVertices": 595116,
+  "sourceMeshSha256": "0e77853ad72c08d51c865c686a5729e16c5548669f5f487599b2182e9b0b81f4",
+  "colourSha256": "7b9b7f4660e805d2c55322574df6ac82d627840b59161ece35ea273f27a22ed1",
+  "bytes": 2382152
+}

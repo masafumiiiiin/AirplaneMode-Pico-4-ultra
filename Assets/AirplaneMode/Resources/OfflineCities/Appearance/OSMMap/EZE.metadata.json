@@ -1,0 +1,12 @@
+{
+  "airportId": "EZE",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/EZE/Ground",
+  "tileCount": 9,
+  "buildingObjects": 1507,
+  "chunks": 251,
+  "colouredVertices": 66750,
+  "sourceMeshSha256": "d69a3d3171607cf64745cbfe47194d968a932e278f3ded72eaead4c915a5d145",
+  "colourSha256": "0463a27c4867e342832655dc135db12d63e05842d4f2358bb3f93181553fcc15",
+  "bytes": 268048
+}

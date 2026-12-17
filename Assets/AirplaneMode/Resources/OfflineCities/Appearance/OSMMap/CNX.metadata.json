@@ -1,0 +1,12 @@
+{
+  "airportId": "CNX",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/CNX/Ground",
+  "tileCount": 9,
+  "buildingObjects": 26320,
+  "chunks": 572,
+  "colouredVertices": 1019109,
+  "sourceMeshSha256": "9428864039c68683c44559f7410f8d6a49a848a8380cacb7cc1524157b2bf1a0",
+  "colourSha256": "2cda2a77778270db2a585150672371afe46fceef6f40817b9f4eda4e85a22f58",
+  "bytes": 4078768
+}

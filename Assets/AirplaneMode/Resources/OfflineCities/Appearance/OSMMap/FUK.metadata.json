@@ -1,0 +1,12 @@
+{
+  "airportId": "FUK",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/FUK/Ground",
+  "tileCount": 9,
+  "buildingObjects": 77061,
+  "chunks": 561,
+  "colouredVertices": 3834258,
+  "sourceMeshSha256": "742355a2b528da5ae302bd379b4bce40dbe58ccdb2f17fde63fda5de49b4a5d7",
+  "colourSha256": "f52728252cbc0c40bf7b80ad26793807e6bceaa81748efaf86b843b2452e9f83",
+  "bytes": 15339320
+}

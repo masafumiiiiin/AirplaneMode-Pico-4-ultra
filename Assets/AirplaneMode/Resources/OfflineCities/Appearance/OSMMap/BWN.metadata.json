@@ -1,0 +1,12 @@
+{
+  "airportId": "BWN",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/BWN/Ground",
+  "tileCount": 9,
+  "buildingObjects": 13164,
+  "chunks": 543,
+  "colouredVertices": 628401,
+  "sourceMeshSha256": "803c642ed64f05d75adaf38b0edf902385bdb50b57b2337f209c617018de6173",
+  "colourSha256": "30b8177c7e1f72416373491b3513dc6786c171dd1ecb0c1661b220c5e44e8a88",
+  "bytes": 2515820
+}

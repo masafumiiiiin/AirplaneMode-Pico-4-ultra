@@ -1,0 +1,12 @@
+{
+  "airportId": "HSG",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/HSG/Ground",
+  "tileCount": 9,
+  "buildingObjects": 5487,
+  "chunks": 204,
+  "colouredVertices": 211725,
+  "sourceMeshSha256": "386a52dee72022fc3c5bb4a868f82c381671d98090606a9651f5c2123d4ba1a8",
+  "colourSha256": "29ac3edfd637b4f6ab09bd1f4203340eb9a2b4b4c71593a1155208103ccb8944",
+  "bytes": 847760
+}

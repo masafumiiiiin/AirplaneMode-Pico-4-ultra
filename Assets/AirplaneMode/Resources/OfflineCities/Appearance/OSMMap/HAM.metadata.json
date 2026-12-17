@@ -1,0 +1,12 @@
+{
+  "airportId": "HAM",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/HAM/Ground",
+  "tileCount": 9,
+  "buildingObjects": 57314,
+  "chunks": 614,
+  "colouredVertices": 2957907,
+  "sourceMeshSha256": "889a6ec1ac2cf11ebea5a00c448babddab985e6723c462da49569588b4513cca",
+  "colourSha256": "8cd3ace2775f6c338957a88560033766c5b018d1042164b56941378fab87e339",
+  "bytes": 11834128
+}

@@ -1,0 +1,12 @@
+{
+  "airportId": "HND",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/HND/Ground",
+  "tileCount": 100,
+  "buildingObjects": 22484,
+  "chunks": 344,
+  "colouredVertices": 1176009,
+  "sourceMeshSha256": "342164378036f57074f3d7f8b09954047c374ad2cdee38af2b250b57860c49a3",
+  "colourSha256": "1c4e1f438cb16bc0bc07a35c4299ac521a21bc89abf8a8af25ba6862a9427d9e",
+  "bytes": 4705456
+}

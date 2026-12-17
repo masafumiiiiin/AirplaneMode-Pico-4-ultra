@@ -1,0 +1,12 @@
+{
+  "airportId": "CJU",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/CJU/Ground",
+  "tileCount": 9,
+  "buildingObjects": 9685,
+  "chunks": 254,
+  "colouredVertices": 636003,
+  "sourceMeshSha256": "5239cf4ed7d7d6859df9a97c1efc34f153610e285e30d57167f1f343cb038c36",
+  "colourSha256": "c464673beab33b8aaff99cd04d7167169dd1106b991d9f5eb4d298bd43b7d120",
+  "bytes": 2545072
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "airportId": "BOG",
+    "colouredVertices": 258210,
+    "mappedFaces": 86070,
+    "totalFaces": 86070
+  },
+  {
+    "airportId": "CTG",
+    "colouredVertices": 420936,
+    "mappedFaces": 140312,
+    "totalFaces": 140312
+  },
+  {
+    "airportId": "CUZ",
+    "colouredVertices": 2204007,
+    "mappedFaces": 734669,
+    "totalFaces": 734669
+  },
+  {
+    "airportId": "LIM",
+    "colouredVertices": 454851,
+    "mappedFaces": 151617,
+    "totalFaces": 151617
+  }
+]

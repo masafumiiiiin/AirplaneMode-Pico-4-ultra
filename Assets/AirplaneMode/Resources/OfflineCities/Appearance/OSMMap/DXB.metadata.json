@@ -1,0 +1,12 @@
+{
+  "airportId": "DXB",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/DXB/Ground",
+  "tileCount": 9,
+  "buildingObjects": 43365,
+  "chunks": 613,
+  "colouredVertices": 1952559,
+  "sourceMeshSha256": "3ab7903a27dea1c21b6caf69353c280a5dc419a1a62501584db5f3c5f24c0601",
+  "colourSha256": "96ae4bfc96094d210c1302e1d3e165156fe93f9893e5d1dc2d79c80dce0274e0",
+  "bytes": 7812732
+}

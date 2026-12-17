@@ -1,0 +1,12 @@
+{
+  "airportId": "CPH",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/CPH/Ground",
+  "tileCount": 9,
+  "buildingObjects": 34154,
+  "chunks": 368,
+  "colouredVertices": 2101014,
+  "sourceMeshSha256": "ed2758cacb080d0e6b02345618a5ef96b86453b1765b83fb7dd14909161ffa55",
+  "colourSha256": "70c1409ea53ad1aeea9703b0db5ecf6053823d2ce6f2be4dcefe3cfb74c32c8d",
+  "bytes": 8405572
+}

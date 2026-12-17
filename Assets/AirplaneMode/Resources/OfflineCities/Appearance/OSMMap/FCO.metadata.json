@@ -1,0 +1,12 @@
+{
+  "airportId": "FCO",
+  "method": "Georeferenced photographic RGB; median luminance sample of up to five largest roof triangles per building, shared with its walls",
+  "groundResource": "OfflineCities/Appearance/OfficialOrtho/FCO/Ground",
+  "tileCount": 9,
+  "buildingObjects": 7183,
+  "chunks": 421,
+  "colouredVertices": 372657,
+  "sourceMeshSha256": "d140b75536bba64235f653657ce1d3bab0475521b6cfaee0822b2ac0512c0bc9",
+  "colourSha256": "ed25202fe94ad3bd20fef415c5b7e978e9e209920474234800d1706bb721fdd3",
+  "bytes": 1492356
+}
