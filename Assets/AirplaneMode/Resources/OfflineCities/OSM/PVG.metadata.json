@@ -1,0 +1,22 @@
+{
+  "airportId": "PVG",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/PVG",
+  "longitude": 121.805,
+  "latitude": 31.1434,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "4238c8fec2c903cb0eb77cdfcf628d8cf774f002311f95737bfe9ac19c625382",
+  "meshSha256": "8928434d164680b5868eb7fa6c8964c5bac303e96bf60deb018f794201a74f9f",
+  "bytes": 680004,
+  "chunks": 318,
+  "triangles": 18818,
+  "stats": {
+    "building_polygons": 1198,
+    "assumed_9m": 1197,
+    "courtyards": 5,
+    "levels_times_3m": 1
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

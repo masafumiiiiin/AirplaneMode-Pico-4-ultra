@@ -1,0 +1,24 @@
+{
+  "airportId": "TIA",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/TIA",
+  "longitude": 19.7206,
+  "latitude": 41.4147,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "4cc960dcb53ca3f4fc432079dc1fdebc71e47157bf2747f6f710476fc1848384",
+  "plateauMaskSha256": null,
+  "meshSha256": "54091e19e41d9a3a77331f96b93fd80e9b7571c927286b5df0519d11eac5bad7",
+  "bytes": 4132136,
+  "chunks": 334,
+  "triangles": 114707,
+  "stats": {
+    "building_polygons": 8958,
+    "assumed_9m": 8895,
+    "courtyards": 4,
+    "height_tag": 49,
+    "levels_times_3m": 14
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

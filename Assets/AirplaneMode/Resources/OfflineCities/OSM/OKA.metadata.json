@@ -1,0 +1,24 @@
+{
+  "airportId": "OKA",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/OKA",
+  "longitude": 127.639804,
+  "latitude": 26.192437,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "ceddd1d7780e9ca78eecfa440b3380dd95da5cb2c08cb6f928cb66a345bbd8cc",
+  "meshSha256": "2dd873d850433cd46819fd7056264b121a850bb50c899577f18270470cfee6b2",
+  "bytes": 12607960,
+  "chunks": 260,
+  "triangles": 350163,
+  "stats": {
+    "building_polygons": 20910,
+    "assumed_9m": 17957,
+    "courtyards": 39,
+    "height_tag": 402,
+    "levels_times_3m": 2551,
+    "invalid_min_height_reset": 1
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

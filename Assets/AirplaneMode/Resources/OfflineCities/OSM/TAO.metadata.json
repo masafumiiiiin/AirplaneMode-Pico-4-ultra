@@ -1,0 +1,23 @@
+{
+  "airportId": "TAO",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/TAO",
+  "longitude": 120.088171,
+  "latitude": 36.361953,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "70bc67159f2cda6eb111985be51c45422ca5e863434b4d53c03de2c38b87f94a",
+  "plateauMaskSha256": null,
+  "meshSha256": "53a1414097fff2399d5a61aec37294811977b38ea59388f1152537ec8ddb14d8",
+  "bytes": 100444,
+  "chunks": 62,
+  "triangles": 2776,
+  "stats": {
+    "building_polygons": 134,
+    "assumed_9m": 127,
+    "courtyards": 1,
+    "levels_times_3m": 7
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

@@ -1,0 +1,24 @@
+{
+  "airportId": "SEA",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/SEA",
+  "longitude": -122.310276,
+  "latitude": 47.447943,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "06893b5afc343492b7773c4db303f35056a78e0cde94667f80ab38a28840a785",
+  "plateauMaskSha256": null,
+  "meshSha256": "9533af48b3bc44a96f9d6ac60107444ee556e22d433eb4f279c90add38caed77",
+  "bytes": 16689872,
+  "chunks": 595,
+  "triangles": 463475,
+  "stats": {
+    "building_polygons": 28986,
+    "assumed_9m": 28723,
+    "courtyards": 55,
+    "levels_times_3m": 254,
+    "height_tag": 9
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

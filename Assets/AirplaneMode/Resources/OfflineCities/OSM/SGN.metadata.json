@@ -1,0 +1,24 @@
+{
+  "airportId": "SGN",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/SGN",
+  "longitude": 106.652,
+  "latitude": 10.8188,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "9ade6e7df547e912521349f6b0ea65fa2a592dc05213c6d478b091df8d5aa584",
+  "meshSha256": "89803a306c5d030877475e5d08b7ef1df9b30c9a2e8a4c5c63ff85061a9c6468",
+  "bytes": 5756540,
+  "chunks": 574,
+  "triangles": 159776,
+  "stats": {
+    "building_polygons": 12265,
+    "assumed_9m": 11366,
+    "courtyards": 50,
+    "levels_times_3m": 869,
+    "height_tag": 30,
+    "invalid_min_height_reset": 1
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

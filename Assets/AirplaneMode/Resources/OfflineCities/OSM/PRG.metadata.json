@@ -1,0 +1,23 @@
+{
+  "airportId": "PRG",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/PRG",
+  "longitude": 14.259911,
+  "latitude": 50.100874,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "ccd5c00ddb3de1667a78336226d3fa1ac9499aa5132e51646b0d854ff4838ab6",
+  "meshSha256": "f2d9ddc1c89fec9856952967a682f13c5346a14c829e3e91f61aaca2ee9d0d00",
+  "bytes": 10900088,
+  "chunks": 481,
+  "triangles": 302673,
+  "stats": {
+    "building_polygons": 13963,
+    "levels_times_3m": 8971,
+    "courtyards": 55,
+    "height_tag": 132,
+    "assumed_9m": 4860
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

@@ -1,0 +1,24 @@
+{
+  "airportId": "TPE",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/TPE",
+  "longitude": 121.233002,
+  "latitude": 25.0777,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "d02489afed898df0e18e6c1b196b9b9343ea347b52bf4188c9afddbd88008d4a",
+  "meshSha256": "278b82cd8adc6b88480b5dea672e95098500e5b3546ceb7af044042fed1a7d73",
+  "bytes": 1490620,
+  "chunks": 386,
+  "triangles": 41320,
+  "stats": {
+    "building_polygons": 2711,
+    "levels_times_3m": 87,
+    "courtyards": 1,
+    "assumed_9m": 2611,
+    "invalid_min_height_reset": 1,
+    "height_tag": 13
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

@@ -1,0 +1,23 @@
+{
+  "airportId": "SIN",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/SIN",
+  "longitude": 103.994003,
+  "latitude": 1.35019,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "cbe4a8deaed98517e04c8f8fd31056a18ffc303d224935a691d53b49b7731a9d",
+  "meshSha256": "78fdb1f9eb0159b07eb67d1c9b65ec2df6c369165b07625faba589712dd13443",
+  "bytes": 5366584,
+  "chunks": 434,
+  "triangles": 148975,
+  "stats": {
+    "building_polygons": 5118,
+    "assumed_9m": 3666,
+    "courtyards": 98,
+    "height_tag": 162,
+    "levels_times_3m": 1290
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

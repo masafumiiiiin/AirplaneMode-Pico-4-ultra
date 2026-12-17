@@ -1,0 +1,23 @@
+{
+  "airportId": "SDJ",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/SDJ",
+  "longitude": 140.917007,
+  "latitude": 38.139702,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "e8b41bf600db4704c4ff4393d7803c74df2baac868b1c9dded984ea22163a5b1",
+  "meshSha256": "caacc21fafd0febeb79bdaf0137f391b6d2b002404f84358c5a2d49707b7f24d",
+  "bytes": 13185060,
+  "chunks": 438,
+  "triangles": 366154,
+  "stats": {
+    "building_polygons": 27174,
+    "assumed_9m": 25685,
+    "courtyards": 29,
+    "levels_times_3m": 1486,
+    "height_tag": 3
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

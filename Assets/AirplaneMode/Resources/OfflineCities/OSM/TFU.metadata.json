@@ -1,0 +1,24 @@
+{
+  "airportId": "TFU",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/TFU",
+  "longitude": 104.441284,
+  "latitude": 30.31252,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "594524d9673ade3d09323cf30700f6641883c26132808f9bb22a395540c72ae5",
+  "plateauMaskSha256": null,
+  "meshSha256": "5dfb0314b1cae4c160b9ec4af90966caecee095d57e9e1dedafdb5938f8e4c3d",
+  "bytes": 258204,
+  "chunks": 117,
+  "triangles": 7146,
+  "stats": {
+    "building_polygons": 210,
+    "assumed_9m": 199,
+    "courtyards": 24,
+    "height_tag": 10,
+    "levels_times_3m": 1
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

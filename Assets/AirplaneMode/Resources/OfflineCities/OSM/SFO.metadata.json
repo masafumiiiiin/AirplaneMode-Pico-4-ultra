@@ -1,0 +1,24 @@
+{
+  "airportId": "SFO",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/SFO",
+  "longitude": -122.374821,
+  "latitude": 37.619806,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "bbe02f41bcf8d121b2c1011b391bdbfa8d62edb6912f38f5edca669143eeb1db",
+  "plateauMaskSha256": null,
+  "meshSha256": "dbd3fa891bf000f0f6a733a201048640d86a764c6ffd71426f4f47031059b4ea",
+  "bytes": 21424072,
+  "chunks": 368,
+  "triangles": 595031,
+  "stats": {
+    "building_polygons": 26699,
+    "assumed_9m": 26214,
+    "courtyards": 129,
+    "levels_times_3m": 338,
+    "height_tag": 147
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

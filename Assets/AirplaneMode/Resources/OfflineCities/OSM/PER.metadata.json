@@ -1,0 +1,24 @@
+{
+  "airportId": "PER",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/PER",
+  "longitude": 115.96700286865234,
+  "latitude": -31.94029998779297,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "45adcb4353d2d6fcb011865beb016d1cc5a3c254374999df7091b50d0f9e312a",
+  "plateauMaskSha256": null,
+  "meshSha256": "726c22b5e16324367b82b5fa51d44aa2be69288420321e06545d8cf2d9f5a2b8",
+  "bytes": 11879628,
+  "chunks": 546,
+  "triangles": 329868,
+  "stats": {
+    "building_polygons": 20468,
+    "assumed_9m": 20331,
+    "courtyards": 11,
+    "levels_times_3m": 103,
+    "height_tag": 34
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

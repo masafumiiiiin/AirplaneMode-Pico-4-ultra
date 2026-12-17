@@ -1,0 +1,22 @@
+{
+  "airportId": "PUS",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/PUS",
+  "longitude": 128.938004,
+  "latitude": 35.179501,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "2885b54ac67c5e6327526f5d6b324da7454975891efeddd67c2fea6110bbda5c",
+  "meshSha256": "5842c8c26b1b41733aec4055c5590226c7638d449b25baf805516f3271048849",
+  "bytes": 1152380,
+  "chunks": 163,
+  "triangles": 31974,
+  "stats": {
+    "building_polygons": 2191,
+    "assumed_9m": 1960,
+    "courtyards": 4,
+    "levels_times_3m": 231
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

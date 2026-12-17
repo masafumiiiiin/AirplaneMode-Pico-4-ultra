@@ -1,0 +1,23 @@
+{
+  "airportId": "SZX",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/SZX",
+  "longitude": 113.803262,
+  "latitude": 22.639474,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "dacf5224d18e147596cc319b26edf345134f3a53b2610ed9374cc9455468699d",
+  "meshSha256": "a09330ca06da47e755b8be61d96d100976fede48f42f7c2f047814e481086803",
+  "bytes": 1333536,
+  "chunks": 303,
+  "triangles": 36975,
+  "stats": {
+    "building_polygons": 1676,
+    "assumed_9m": 1480,
+    "courtyards": 33,
+    "levels_times_3m": 182,
+    "height_tag": 14
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

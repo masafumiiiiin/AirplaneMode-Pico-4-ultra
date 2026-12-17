@@ -1,0 +1,23 @@
+{
+  "airportId": "OSL",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/OSL",
+  "longitude": 11.1004,
+  "latitude": 60.193901,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "2d5a2272c7a52929c9538384a13388babd1fa4e80a923ec1f8b53240c3f67ac4",
+  "meshSha256": "e90945810437d707bf14518746bf28c66dc3184474b62d3e754771338ea1f7c2",
+  "bytes": 4088032,
+  "chunks": 455,
+  "triangles": 113455,
+  "stats": {
+    "building_polygons": 5434,
+    "assumed_9m": 5333,
+    "courtyards": 18,
+    "levels_times_3m": 100,
+    "height_tag": 1
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

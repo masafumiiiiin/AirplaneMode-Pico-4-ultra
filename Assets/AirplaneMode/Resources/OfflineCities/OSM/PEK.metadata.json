@@ -1,0 +1,23 @@
+{
+  "airportId": "PEK",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/PEK",
+  "longitude": 116.596702,
+  "latitude": 40.077349,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "ca954232ec014d6d151f7751001a49a6e796d23078afa362d8b8be2abe6f2e39",
+  "meshSha256": "f410ade7c98ad9c9146ddb147dd4a11898f1af8b0b2b1bc08fe938e2b90be8dd",
+  "bytes": 1415484,
+  "chunks": 408,
+  "triangles": 39228,
+  "stats": {
+    "building_polygons": 2721,
+    "assumed_9m": 2706,
+    "courtyards": 15,
+    "height_tag": 6,
+    "levels_times_3m": 9
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

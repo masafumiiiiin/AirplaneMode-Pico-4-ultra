@@ -1,0 +1,25 @@
+{
+  "airportId": "SYD",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/SYD",
+  "longitude": 151.177002,
+  "latitude": -33.946098,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "fb8486fb56b0d741e00236d7af533859b86f57e6c69acca49184f07111548806",
+  "plateauMaskSha256": null,
+  "meshSha256": "fdf0e0c865d41864afd2297a08c3b8e46415c98883b56e496a110deb526260ec",
+  "bytes": 9704764,
+  "chunks": 479,
+  "triangles": 269470,
+  "stats": {
+    "building_polygons": 12726,
+    "assumed_9m": 8794,
+    "courtyards": 17,
+    "levels_times_3m": 3500,
+    "height_tag": 432,
+    "invalid_min_height_reset": 1
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

@@ -1,0 +1,24 @@
+{
+  "airportId": "PEN",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/PEN",
+  "longitude": 100.276185,
+  "latitude": 5.296303,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "c614ba2639f113612a6e7f984a8601d2d35dc6ec23a1de27973a8ee7630cfd92",
+  "meshSha256": "c5764058e5900ae80b9451ec8287afb016a4b1cbe0df0e684cbb22748335c023",
+  "bytes": 3464752,
+  "chunks": 332,
+  "triangles": 96169,
+  "stats": {
+    "building_polygons": 5958,
+    "assumed_9m": 4991,
+    "courtyards": 65,
+    "levels_times_3m": 928,
+    "height_tag": 39,
+    "invalid_min_height_reset": 1
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}
