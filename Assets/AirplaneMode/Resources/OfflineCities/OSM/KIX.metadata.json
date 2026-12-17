@@ -1,0 +1,23 @@
+{
+  "airportId": "KIX",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/KIX",
+  "longitude": 135.244003,
+  "latitude": 34.427299,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "7a05d684c81b778db8faee280027eb2f11c597943dd60f0ce022eac351e0d69b",
+  "meshSha256": "d122f1a1d99544f55fe27e5e1634331fdb7b780476047146c1b02026b46678e3",
+  "bytes": 223076,
+  "chunks": 73,
+  "triangles": 6180,
+  "stats": {
+    "building_polygons": 288,
+    "assumed_9m": 272,
+    "courtyards": 0,
+    "levels_times_3m": 15,
+    "height_tag": 1
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

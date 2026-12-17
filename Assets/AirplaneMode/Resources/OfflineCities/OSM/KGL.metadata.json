@@ -1,0 +1,24 @@
+{
+  "airportId": "KGL",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/KGL",
+  "longitude": 30.1395,
+  "latitude": -1.96863,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "99179dbb2e63e994eb3c813cd6dbb511fce81f958db05e14f5bd84d98b687758",
+  "plateauMaskSha256": null,
+  "meshSha256": "7857f781e1898063d9cff03fc023cfc9dd48c06bb7adbebc0993e0a7d187278b",
+  "bytes": 32868748,
+  "chunks": 641,
+  "triangles": 912878,
+  "stats": {
+    "building_polygons": 67682,
+    "assumed_9m": 60573,
+    "courtyards": 21,
+    "levels_times_3m": 7107,
+    "height_tag": 2
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

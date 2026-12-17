@@ -1,0 +1,24 @@
+{
+  "airportId": "KMG",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/KMG",
+  "longitude": 102.936743,
+  "latitude": 25.110313,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "5d45fe371894fadadfd42ebd3f0b547a85bb807d6f79ab9281e57d3dec677f08",
+  "plateauMaskSha256": null,
+  "meshSha256": "7ec73a709dd2a8c2eaffd780d65101aa5b94358812a1d32a1d6fb751f8cd832b",
+  "bytes": 386056,
+  "chunks": 173,
+  "triangles": 10685,
+  "stats": {
+    "building_polygons": 612,
+    "assumed_9m": 508,
+    "courtyards": 4,
+    "height_tag": 103,
+    "levels_times_3m": 1
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

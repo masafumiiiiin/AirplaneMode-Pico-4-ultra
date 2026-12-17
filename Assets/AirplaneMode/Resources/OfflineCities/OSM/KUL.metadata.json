@@ -1,0 +1,23 @@
+{
+  "airportId": "KUL",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/KUL",
+  "longitude": 101.709999,
+  "latitude": 2.74558,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "e8a7b1f0fd94f9b028fc39498eb0a49fd2bd3c4594122b90eec2a31f607d6f5a",
+  "meshSha256": "b4e02f5fde88de1379c044715038004ef60653c769bdff8a205b8118bf02324d",
+  "bytes": 1017304,
+  "chunks": 239,
+  "triangles": 28205,
+  "stats": {
+    "building_polygons": 1350,
+    "assumed_9m": 1288,
+    "courtyards": 7,
+    "levels_times_3m": 20,
+    "height_tag": 42
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

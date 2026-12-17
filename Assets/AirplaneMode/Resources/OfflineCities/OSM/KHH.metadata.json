@@ -1,0 +1,23 @@
+{
+  "airportId": "KHH",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/KHH",
+  "longitude": 120.349998,
+  "latitude": 22.577101,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "985d244e42338829be2588b3f09eaf2e673158c622da934ef190f38026e0e99a",
+  "meshSha256": "445957f8d600eff86cfc7db6e17ceb3e8699223127ed8cb70cc4747d9d7ca31e",
+  "bytes": 4071840,
+  "chunks": 537,
+  "triangles": 112987,
+  "stats": {
+    "building_polygons": 6481,
+    "assumed_9m": 6331,
+    "courtyards": 45,
+    "levels_times_3m": 144,
+    "height_tag": 6
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

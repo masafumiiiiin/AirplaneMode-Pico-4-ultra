@@ -1,0 +1,25 @@
+{
+  "airportId": "KTM",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/KTM",
+  "longitude": 85.3591,
+  "latitude": 27.6966,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "50662af4ce259c07621b52ffde1eadbec775aca077e5cb1266d72448bb9607bd",
+  "meshSha256": "2eabc3d46ed28eef137c5d6cc5edd09cd62acc4997956b22f6c29ecce70cc16b",
+  "bytes": 70630716,
+  "chunks": 648,
+  "triangles": 1961820,
+  "stats": {
+    "skipped_open_building_ways": 1,
+    "building_polygons": 153350,
+    "assumed_9m": 142269,
+    "courtyards": 95,
+    "height_tag": 394,
+    "levels_times_3m": 10687,
+    "invalid_min_height_reset": 2
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}
