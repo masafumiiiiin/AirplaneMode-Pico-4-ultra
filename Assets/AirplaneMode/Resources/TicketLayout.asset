@@ -1,0 +1,560 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 711c86a29ef69804d9c58dd736339507, type: 3}
+  m_Name: TicketLayout
+  m_EditorClassIdentifier: Assembly-CSharp::AirplaneMode.PassportV4.TicketLayout
+  paperColor: {r: 1, g: 1, b: 1, a: 1}
+  paperGrain: {fileID: 2800000, guid: 7a8c919271a002043837ed59527d96f5, type: 3}
+  paperGrainOpacity: 0.1
+  earthArt:
+    mask: {fileID: 2800000, guid: c89e6d94a1410ed48beb93789dac58be, type: 3}
+    channel: 0
+    normal: {fileID: 2800000, guid: 46e495e0aabd7e3468b20dfbe14044f9, type: 3}
+    normalStrength: 1
+    color: {r: 0.2, g: 0.33, b: 0.42, a: 1}
+    opacity: 0.15
+  flightArt:
+    mask: {fileID: 2800000, guid: 9efdfaa4932cb584caba42115087f878, type: 3}
+    channel: 0
+    normal: {fileID: 2800000, guid: b8951816bd978c747968105c225e81b3, type: 3}
+    normalStrength: 0.823
+    color: {r: 0.2, g: 0.33, b: 0.42, a: 1}
+    opacity: 0.15
+  passportArt:
+    mask: {fileID: 2800000, guid: fda512dce583b784db636f6385270a1a, type: 3}
+    channel: 0
+    normal: {fileID: 2800000, guid: f5a78b0ac18ab2e45b4f8db1a328b4bb, type: 3}
+    normalStrength: 1
+    color: {r: 0.2, g: 0.33, b: 0.42, a: 1}
+    opacity: 0.15
+  windowArt:
+    mask: {fileID: 2800000, guid: 7fef246e7b7eb7040ad9f3360b95dd63, type: 3}
+    channel: 0
+    normal: {fileID: 2800000, guid: 06d30ed9488fd5343a7bfcc0fdb085fd, type: 3}
+    normalStrength: 1
+    color: {r: 0.2, g: 0.33, b: 0.42, a: 1}
+    opacity: 0.15
+  regionColorMask: {fileID: 2800000, guid: 05d5d4e4e19dfce4aa90fe63d730da16, type: 3}
+  regionMaskChannel: 0
+  continentColors:
+    asia: {r: 0.79, g: 0.2, b: 0.24, a: 1}
+    europe: {r: 0.14, g: 0.41, b: 0.77, a: 1}
+    africa: {r: 0.96, g: 0.72, b: 0.2, a: 1}
+    northAmerica: {r: 0.22, g: 0.62, b: 0.45, a: 1}
+    southAmerica: {r: 0.89, g: 0.47, b: 0.22, a: 1}
+    oceania: {r: 0.47, g: 0.35, b: 0.72, a: 1}
+    other: {r: 0.44, g: 0.55, b: 0.63, a: 1}
+  maskLayers:
+  - name: Overlay 1
+    visible: 1
+    mask: {fileID: 2800000, guid: c8662445cd44af244ae2dd73a53caaff, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    channel: 0
+    sides: 1
+  - name: Overlay 2
+    visible: 1
+    mask: {fileID: 2800000, guid: 0a6ab5d882388ec4db1d5eb531f67ee7, type: 3}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    channel: 0
+    sides: 1
+  ticketAlphaMask: {fileID: 2800000, guid: 69d8f6ce52c11a8429906d4c97b25afd, type: 3}
+  ticketAlphaChannel: 0
+  backReliefHeight: 300
+  backReliefStrength: 1.227
+  backOverlayNormal: {fileID: 2800000, guid: 245214ca6d426eb4f8031415582dec14, type: 3}
+  backOverlayAlpha: {fileID: 2800000, guid: 7ddbc5efdda6a564fa019e372a7a76b3, type: 3}
+  backOverlayAlphaChannel: 0
+  backOverlayStrength: 0.8
+  frontMain:
+  - name: Passenger label
+    visible: 1
+    text: 'Passenger:'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 100
+      y: 294
+      width: 124
+      height: 36
+    fontSize: 22
+    bold: 0
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  - name: Passenger name
+    visible: 1
+    text: '{passenger}'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 230
+      y: 294
+      width: 520
+      height: 36
+    fontSize: 37
+    bold: 1
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  - name: From label
+    visible: 1
+    text: 'From:'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 100
+      y: 250
+      width: 124
+      height: 36
+    fontSize: 22
+    bold: 0
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  - name: Origin
+    visible: 1
+    text: '{origin}'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 230
+      y: 250
+      width: 520
+      height: 36
+    fontSize: 37
+    bold: 1
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  - name: To label
+    visible: 1
+    text: 'To:'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 100
+      y: 206
+      width: 124
+      height: 36
+    fontSize: 22
+    bold: 0
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  - name: Destination
+    visible: 1
+    text: '{destination}'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 230
+      y: 206
+      width: 520
+      height: 36
+    fontSize: 37
+    bold: 1
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  - name: Edition
+    visible: 1
+    text: '{theme}'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 100
+      y: 130
+      width: 650
+      height: 52
+    fontSize: 30
+    bold: 0
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  - name: Date
+    visible: 1
+    text: '{date}'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 100
+      y: 50
+      width: 226
+      height: 48
+    fontSize: 26
+    bold: 0
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  - name: Focus
+    visible: 1
+    text: '{focus}'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 334
+      y: 50
+      width: 180
+      height: 48
+    fontSize: 26
+    bold: 1
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  frontStub:
+  - name: Passenger label
+    visible: 1
+    text: 'Passenger:'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 20
+      y: 270
+      width: 82
+      height: 39
+    fontSize: 15
+    bold: 0
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  - name: Passenger name
+    visible: 1
+    text: '{passenger}'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 108
+      y: 270
+      width: 172
+      height: 39
+    fontSize: 27
+    bold: 1
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  - name: From label
+    visible: 1
+    text: 'From:'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 20
+      y: 222
+      width: 82
+      height: 39
+    fontSize: 15
+    bold: 0
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  - name: Origin
+    visible: 1
+    text: '{origin}'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 108
+      y: 222
+      width: 172
+      height: 39
+    fontSize: 27
+    bold: 1
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  - name: To label
+    visible: 1
+    text: 'To:'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 20
+      y: 174
+      width: 82
+      height: 39
+    fontSize: 15
+    bold: 0
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  - name: Destination
+    visible: 1
+    text: '{destination}'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 108
+      y: 174
+      width: 172
+      height: 39
+    fontSize: 27
+    bold: 1
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  - name: Focus
+    visible: 1
+    text: '{focus}'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 20
+      y: 120
+      width: 260
+      height: 56
+    fontSize: 31
+    bold: 1
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  backMain:
+  - name: Passenger label
+    visible: 1
+    text: 'Passenger:'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 25
+      y: 319
+      width: 170
+      height: 25
+    fontSize: 19
+    bold: 0
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  - name: Passenger name
+    visible: 1
+    text: '{passenger}'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 25
+      y: 271
+      width: 215
+      height: 47
+    fontSize: 30
+    bold: 1
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  - name: From label
+    visible: 1
+    text: 'From:'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 248
+      y: 319
+      width: 160
+      height: 25
+    fontSize: 19
+    bold: 0
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  - name: Origin
+    visible: 1
+    text: '{origin}'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 248
+      y: 271
+      width: 180
+      height: 47
+    fontSize: 29
+    bold: 1
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  - name: To label
+    visible: 1
+    text: 'To:'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 456
+      y: 319
+      width: 190
+      height: 25
+    fontSize: 19
+    bold: 0
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  - name: Destination
+    visible: 1
+    text: '{destination}'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 456
+      y: 271
+      width: 220
+      height: 47
+    fontSize: 29
+    bold: 1
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  - name: Edition
+    visible: 1
+    text: '{theme}'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 25
+      y: 35
+      width: 265
+      height: 42
+    fontSize: 26
+    bold: 0
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  - name: Date
+    visible: 1
+    text: '{date}'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 315
+      y: 35
+      width: 165
+      height: 42
+    fontSize: 22
+    bold: 0
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  - name: Focus
+    visible: 1
+    text: '{focus}'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 514
+      y: 35
+      width: 160
+      height: 42
+    fontSize: 27
+    bold: 1
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  backStub:
+  - name: Passenger label
+    visible: 1
+    text: 'Passenger:'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 14
+      y: 324
+      width: 138
+      height: 24
+    fontSize: 17
+    bold: 0
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  - name: Passenger name
+    visible: 1
+    text: '{passenger}'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 14
+      y: 287
+      width: 270
+      height: 34
+    fontSize: 24
+    bold: 1
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  - name: From label
+    visible: 1
+    text: 'From:'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 14
+      y: 224
+      width: 130
+      height: 23
+    fontSize: 16
+    bold: 0
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  - name: Origin
+    visible: 1
+    text: '{origin}'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 14
+      y: 185
+      width: 130
+      height: 34
+    fontSize: 23
+    bold: 1
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  - name: To label
+    visible: 1
+    text: 'To:'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 155
+      y: 224
+      width: 128
+      height: 23
+    fontSize: 16
+    bold: 0
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  - name: Destination
+    visible: 1
+    text: '{destination}'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 155
+      y: 185
+      width: 128
+      height: 34
+    fontSize: 23
+    bold: 1
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097
+  - name: Focus
+    visible: 1
+    text: '{focus}'
+    chinese: 
+    bounds:
+      serializedVersion: 2
+      x: 14
+      y: 43
+      width: 270
+      height: 42
+    fontSize: 26
+    bold: 1
+    useThemeInk: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+    alignment: 4097

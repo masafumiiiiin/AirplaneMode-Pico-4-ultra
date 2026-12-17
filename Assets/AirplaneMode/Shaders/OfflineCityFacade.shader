@@ -1,0 +1,22 @@
+Shader "AirplaneMode/Offline City Facade" {
+ Properties { [HideInInspector]_NightEmissionColor("Night emission",Color)=(0,0,0,0) [HideInInspector]_NightEmissionStrength("Night emission strength",Float)=0 [HideInInspector]_BoundaryGroundColor("Boundary ground",Color)=(0,0,0,0)  _BaseMap("CC0 masonry / 墙面纹理",2D)="white"{} _BumpMap("Normal / 法线",2D)="bump"{} _RoughMap("Roughness / 粗糙度",2D)="white"{} _BaseColor("Tint / 基色",Color)=(.8,.8,.8,1) _WindowEmissionMask("Window emission mask / 窗户发光黑白遮罩",2D)="white"{} _WindowColor("Window glass / 玻璃色",Color)=(.12,.21,.27,1) _WindowAmount("Windows / 窗户比例",Range(0,1))=.65 [HideInInspector]_CityBounds("Bounds",Vector)=(-4500,4500,-4500,4500) [HideInInspector]_EdgeFadeMetres("Edge fade",Float)=800 [HideInInspector]_EdgeNoiseMetres("Dissolve",Float)=160 [HideInInspector]_RegionVisibility("Visibility",Float)=1 }
+ SubShader {Tags {"RenderPipeline"="UniversalPipeline" "RenderType"="Opaque"} Pass { Tags{"LightMode"="UniversalForward"}
+ HLSLPROGRAM
+ #pragma vertex vert
+ #pragma fragment frag
+ #pragma multi_compile _ _MAIN_LIGHT_SHADOWS _MAIN_LIGHT_SHADOWS_CASCADE _MAIN_LIGHT_SHADOWS_SCREEN
+ #pragma multi_compile_fragment _ _SHADOWS_SOFT _SHADOWS_SOFT_LOW _SHADOWS_SOFT_MEDIUM _SHADOWS_SOFT_HIGH
+ #pragma multi_compile_instancing
+ #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl"
+ #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Lighting.hlsl"
+ TEXTURE2D(_BaseMap);SAMPLER(sampler_BaseMap);TEXTURE2D(_BumpMap);SAMPLER(sampler_BumpMap);TEXTURE2D(_RoughMap);SAMPLER(sampler_RoughMap);TEXTURE2D(_WindowEmissionMask);SAMPLER(sampler_WindowEmissionMask);
+ CBUFFER_START(UnityPerMaterial) half4 _NightEmissionColor;float _NightEmissionStrength;half4 _BoundaryGroundColor;half4 _BaseColor,_WindowColor;float _WindowAmount;float4 _CityBounds;float _EdgeFadeMetres,_EdgeNoiseMetres,_RegionVisibility;CBUFFER_END
+ struct A {float4 positionOS:POSITION;float3 normalOS:NORMAL;float4 tangentOS:TANGENT;float2 uv:TEXCOORD0;UNITY_VERTEX_INPUT_INSTANCE_ID};
+ struct V {float4 positionCS:SV_POSITION;float3 normalWS:TEXCOORD0;float4 tangentWS:TEXCOORD1;float2 uv:TEXCOORD2;float3 positionWS:TEXCOORD3;UNITY_VERTEX_OUTPUT_STEREO};
+ V vert(A a){V o;UNITY_SETUP_INSTANCE_ID(a);UNITY_INITIALIZE_VERTEX_OUTPUT_STEREO(o);o.positionWS=TransformObjectToWorld(a.positionOS.xyz);o.positionCS=TransformWorldToHClip(o.positionWS);o.normalWS=TransformObjectToWorldNormal(a.normalOS);o.tangentWS=float4(TransformObjectToWorldDir(a.tangentOS.xyz),a.tangentOS.w*GetOddNegativeScale());o.uv=a.uv;return o;}
+ half4 frag(V i):SV_Target {UNITY_SETUP_STEREO_EYE_INDEX_POST_VERTEX(i);float2 edgeD=min(i.positionWS.xz-_CityBounds.xz,_CityBounds.yw-i.positionWS.xz);float coverage=smoothstep(0,max(1,_EdgeFadeMetres),min(edgeD.x,edgeD.y))*_RegionVisibility;clip(coverage-max(.0001,frac(sin(dot(floor(i.positionWS.xz*3.5),float2(127.1,311.7)))*43758.5453)));float3 n=normalize(i.normalWS);float3 tangent=normalize(i.tangentWS.xyz);float3 b=cross(n,tangent)*i.tangentWS.w;float3 normalTS=UnpackNormal(SAMPLE_TEXTURE2D(_BumpMap,sampler_BumpMap,i.uv));n=normalize(tangent*normalTS.x+b*normalTS.y+n*normalTS.z);
+ float2 cell=frac(i.uv);float window=step(.18,cell.x)*step(cell.x,.82)*step(.22,cell.y)*step(cell.y,.82)*_WindowAmount;float mullion=step(abs(cell.x-.5),.025);window*=1-mullion;
+ half3 masonry=SAMPLE_TEXTURE2D(_BaseMap,sampler_BaseMap,i.uv).rgb*_BaseColor.rgb;half3 glass=_WindowColor.rgb*_BaseColor.rgb;half3 albedo=lerp(masonry,glass,window);float rough=SAMPLE_TEXTURE2D(_RoughMap,sampler_RoughMap,i.uv).r;Light light=GetMainLight(TransformWorldToShadowCoord(i.positionWS));half3 illumination=max(SampleSH(n),half3(.18,.18,.18))+light.color*saturate(dot(n,light.direction))*light.shadowAttenuation;float3 view=normalize(GetWorldSpaceViewDir(i.positionWS));float spec=pow(saturate(dot(n,normalize(light.direction+view))),lerp(64,8,rough))*.22;half3 finalColour=albedo*illumination+light.color*spec*window;finalColour=lerp(_BoundaryGroundColor.rgb*lerp(.65,1,light.shadowAttenuation),finalColour,lerp(1,saturate(coverage/max(_RegionVisibility,.0001)),_BoundaryGroundColor.a));half mask=SAMPLE_TEXTURE2D(_WindowEmissionMask,sampler_WindowEmissionMask,i.uv).r;finalColour+=_NightEmissionColor.rgb*_NightEmissionStrength*window*mask*2.5;return half4(finalColour,1);}
+ ENDHLSL
+ } UsePass "AirplaneMode/Offline City Surface/DepthOnly" UsePass "AirplaneMode/Offline City Surface/ShadowCaster" }
+}

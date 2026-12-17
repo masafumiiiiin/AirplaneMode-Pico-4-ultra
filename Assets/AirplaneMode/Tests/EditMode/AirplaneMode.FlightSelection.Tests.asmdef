@@ -1,0 +1,8 @@
+{
+  "name": "AirplaneMode.FlightSelection.Tests",
+  "rootNamespace": "AirplaneMode.FlightSelection.Tests",
+  "references": ["AirplaneMode.FlightSelection"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}
