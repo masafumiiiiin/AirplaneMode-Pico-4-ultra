@@ -1,0 +1,24 @@
+{
+  "airportId": "HND",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/HND",
+  "longitude": 139.786958,
+  "latitude": 35.549678,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "45f9ff19d66576ec15b6d64cd64bfdf3f919a4d76def32619b1a42feec2deb82",
+  "plateauMaskSha256": "2064d193aa680d58002ab950cb8ef8d0d034b3fefc518af5174f57f20a2df569",
+  "meshSha256": "342164378036f57074f3d7f8b09954047c374ad2cdee38af2b250b57860c49a3",
+  "bytes": 14114872,
+  "chunks": 344,
+  "triangles": 392003,
+  "stats": {
+    "building_polygons": 22484,
+    "assumed_9m": 19199,
+    "courtyards": 30,
+    "levels_times_3m": 913,
+    "height_tag": 2372
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

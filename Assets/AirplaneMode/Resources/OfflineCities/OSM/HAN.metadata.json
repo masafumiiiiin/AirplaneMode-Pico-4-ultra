@@ -1,0 +1,23 @@
+{
+  "airportId": "HAN",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/HAN",
+  "longitude": 105.806999,
+  "latitude": 21.221201,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "048eccb55e07e7e02343d8b5d962cbabb40d1a7cca4b8563f20894a08d22f9cb",
+  "meshSha256": "1aaf5de832a4beeb33f3d4be9027afe31e75dcd5ee8e4001ca0dcb9fd9b0481f",
+  "bytes": 709660,
+  "chunks": 146,
+  "triangles": 19680,
+  "stats": {
+    "building_polygons": 1526,
+    "assumed_9m": 1517,
+    "courtyards": 2,
+    "levels_times_3m": 8,
+    "height_tag": 1
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

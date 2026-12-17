@@ -1,0 +1,23 @@
+{
+  "airportId": "ICN",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/ICN",
+  "longitude": 126.450996,
+  "latitude": 37.469101,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "69d3afe0c01f4891759f9847187c1ba9398c2f277ad282478dc64a61b3972a4b",
+  "meshSha256": "aeea9824b7ee2c0d554894fc67a2bbe4695e20e5f7a253271ce7966d0274c383",
+  "bytes": 1238248,
+  "chunks": 200,
+  "triangles": 34351,
+  "stats": {
+    "building_polygons": 1592,
+    "levels_times_3m": 423,
+    "courtyards": 13,
+    "assumed_9m": 1013,
+    "height_tag": 156
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

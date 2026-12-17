@@ -1,0 +1,24 @@
+{
+  "airportId": "GRU",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/GRU",
+  "longitude": -46.469954,
+  "latitude": -23.431274,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "bf968b976f2af6c7658572aba32ea57908deaecd4e13f434f5a2cb34859fc836",
+  "plateauMaskSha256": null,
+  "meshSha256": "860ec453b3772b10d1aeffe0418b0210c8e823c995b62397c7463d6685369411",
+  "bytes": 1754220,
+  "chunks": 459,
+  "triangles": 48626,
+  "stats": {
+    "building_polygons": 2747,
+    "height_tag": 195,
+    "courtyards": 36,
+    "assumed_9m": 2103,
+    "levels_times_3m": 449
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

@@ -1,0 +1,23 @@
+{
+  "airportId": "HKT",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/HKT",
+  "longitude": 98.3174,
+  "latitude": 8.113257,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "d3dd30d6c124aa6179e1fd295b0818a6efd800ab6bba98c4a0d982cc47d84e96",
+  "meshSha256": "93bb64a9fbfcabb0ec88f0e7399a15fb0b2ee1edc7761d0196fb20a9582f5f11",
+  "bytes": 1678504,
+  "chunks": 206,
+  "triangles": 46579,
+  "stats": {
+    "building_polygons": 3612,
+    "levels_times_3m": 1694,
+    "courtyards": 2,
+    "assumed_9m": 1915,
+    "height_tag": 3
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

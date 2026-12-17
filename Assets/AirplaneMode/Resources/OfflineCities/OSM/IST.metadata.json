@@ -1,0 +1,24 @@
+{
+  "airportId": "IST",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/IST",
+  "longitude": 28.732136,
+  "latitude": 41.274874,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "a24d9f2a168b1082b40b8ef408b9ce6b127a7f6faf084006d87f789e634532cb",
+  "plateauMaskSha256": null,
+  "meshSha256": "c4bb70da86c9561dc2c86ed1f45ef4dbd5c6c06c4f5623861f33f414e0ca4150",
+  "bytes": 1771016,
+  "chunks": 241,
+  "triangles": 49141,
+  "stats": {
+    "building_polygons": 1328,
+    "assumed_9m": 471,
+    "courtyards": 10,
+    "levels_times_3m": 89,
+    "height_tag": 768
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

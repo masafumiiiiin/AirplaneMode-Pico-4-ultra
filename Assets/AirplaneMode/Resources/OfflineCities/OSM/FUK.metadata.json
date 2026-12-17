@@ -1,0 +1,23 @@
+{
+  "airportId": "FUK",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/FUK",
+  "longitude": 130.4510040283203,
+  "latitude": 33.585899353027344,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "2d77e6c13d867a8678bd0b0defa5e2f007e7202b37c0348b22ed25098b56669f",
+  "meshSha256": "742355a2b528da5ae302bd379b4bce40dbe58ccdb2f17fde63fda5de49b4a5d7",
+  "bytes": 46015596,
+  "chunks": 561,
+  "triangles": 1278086,
+  "stats": {
+    "building_polygons": 77061,
+    "height_tag": 57201,
+    "courtyards": 104,
+    "assumed_9m": 15138,
+    "levels_times_3m": 4722
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

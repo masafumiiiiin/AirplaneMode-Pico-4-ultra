@@ -1,0 +1,23 @@
+{
+  "airportId": "HAK",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/HAK",
+  "longitude": 110.459,
+  "latitude": 19.9349,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "a127f4249d871572a96dfc093fcf408e0716c2c392545be689fb7438d6b18eb5",
+  "meshSha256": "409b8a4560a14ae4337522312492884e16da0504fee249df17d2d6c392ba4293",
+  "bytes": 151080,
+  "chunks": 105,
+  "triangles": 4173,
+  "stats": {
+    "building_polygons": 264,
+    "levels_times_3m": 3,
+    "courtyards": 6,
+    "assumed_9m": 259,
+    "height_tag": 2
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

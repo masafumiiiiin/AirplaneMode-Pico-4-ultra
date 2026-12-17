@@ -1,0 +1,24 @@
+{
+  "airportId": "HKG",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/HKG",
+  "longitude": 113.914862,
+  "latitude": 22.31184,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "6fcc4a7404a91654c20f0093d4848b258e35f9ac25eadc8f897744143db11440",
+  "meshSha256": "a41826a0795946ea406d36c9ef2b1e288f6d5cc85b4b929f20999cc10e0dbf57",
+  "bytes": 2015784,
+  "chunks": 192,
+  "triangles": 55951,
+  "stats": {
+    "building_polygons": 1285,
+    "levels_times_3m": 469,
+    "courtyards": 9,
+    "assumed_9m": 792,
+    "invalid_min_height_reset": 9,
+    "height_tag": 24
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

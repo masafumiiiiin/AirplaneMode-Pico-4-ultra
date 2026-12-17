@@ -1,0 +1,24 @@
+{
+  "airportId": "HSG",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/HSG",
+  "longitude": 130.302002,
+  "latitude": 33.1497,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "e0b249c4c0f3a33a9eed73b631dd516091f7d4df858097320a70e13d5ade98ad",
+  "meshSha256": "386a52dee72022fc3c5bb4a868f82c381671d98090606a9651f5c2123d4ba1a8",
+  "bytes": 2542344,
+  "chunks": 204,
+  "triangles": 70575,
+  "stats": {
+    "building_polygons": 5487,
+    "height_tag": 54,
+    "courtyards": 3,
+    "assumed_9m": 5355,
+    "levels_times_3m": 78,
+    "invalid_min_height_reset": 9
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

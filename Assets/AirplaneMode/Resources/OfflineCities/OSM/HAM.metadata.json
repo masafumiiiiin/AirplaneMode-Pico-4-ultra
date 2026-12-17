@@ -1,0 +1,25 @@
+{
+  "airportId": "HAM",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/HAM",
+  "longitude": 9.98823,
+  "latitude": 53.630402,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "bfb67774bce49f37015f8bd88cef582ce18183a5c31396fd0cd8c06a158b62ee",
+  "plateauMaskSha256": null,
+  "meshSha256": "889a6ec1ac2cf11ebea5a00c448babddab985e6723c462da49569588b4513cca",
+  "bytes": 35499808,
+  "chunks": 614,
+  "triangles": 985969,
+  "stats": {
+    "building_polygons": 57314,
+    "levels_times_3m": 32195,
+    "courtyards": 148,
+    "assumed_9m": 22820,
+    "height_tag": 2299,
+    "invalid_min_height_reset": 8
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}
