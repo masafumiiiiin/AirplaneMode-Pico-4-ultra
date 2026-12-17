@@ -1,0 +1,23 @@
+{
+  "airportId": "NGO",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/NGO",
+  "longitude": 136.804993,
+  "latitude": 34.858398,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "6b99b572b732652944e73381c04c5647901e4d63a01e41b0bbc8e2df36c47d76",
+  "meshSha256": "b4000498985443f7be2f03d0b9a1d2ac35d2e925bc0dabdb7be8af2cb45af0b1",
+  "bytes": 586912,
+  "chunks": 98,
+  "triangles": 16281,
+  "stats": {
+    "building_polygons": 1072,
+    "levels_times_3m": 17,
+    "courtyards": 1,
+    "assumed_9m": 1054,
+    "height_tag": 1
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

@@ -1,0 +1,24 @@
+{
+  "airportId": "MIA",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/MIA",
+  "longitude": -80.289751,
+  "latitude": 25.796011,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "22c4ec5d0895b87de48592a4b05d868458b64ecf22fae4f40c3850374623c7c6",
+  "plateauMaskSha256": null,
+  "meshSha256": "3c948fa31ab299f3251797ea7c5929f44539c57dce32645091014c2044469f57",
+  "bytes": 36349676,
+  "chunks": 634,
+  "triangles": 1009572,
+  "stats": {
+    "building_polygons": 41245,
+    "assumed_9m": 2669,
+    "courtyards": 157,
+    "height_tag": 38536,
+    "levels_times_3m": 40
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

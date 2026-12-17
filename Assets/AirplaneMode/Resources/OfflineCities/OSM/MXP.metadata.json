@@ -1,0 +1,24 @@
+{
+  "airportId": "MXP",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/MXP",
+  "longitude": 8.72811,
+  "latitude": 45.6306,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "8fa29189f5e0f062f2a99a6dcbd24f88a67968a824a74405d2fbea5dcdadc4fe",
+  "plateauMaskSha256": null,
+  "meshSha256": "d36928ff76bfd53f001ea28390162b031360d40ec9cf8ae7fb07b4288860ee79",
+  "bytes": 10608560,
+  "chunks": 508,
+  "triangles": 294569,
+  "stats": {
+    "building_polygons": 17479,
+    "assumed_9m": 11193,
+    "courtyards": 29,
+    "height_tag": 4752,
+    "levels_times_3m": 1534
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

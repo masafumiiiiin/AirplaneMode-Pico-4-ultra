@@ -1,0 +1,23 @@
+{
+  "airportId": "MLE",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/MLE",
+  "longitude": 73.529099,
+  "latitude": 4.19183,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "e855e3e6f907d35781972a72ebf7d0a727a16e45598ff0f89b6594f0f1136c23",
+  "meshSha256": "457e2fdee59c7834a01877b0728bbfe501bdcb5038ff5c41a48340bd9d0a67e8",
+  "bytes": 2603764,
+  "chunks": 128,
+  "triangles": 72298,
+  "stats": {
+    "building_polygons": 3717,
+    "levels_times_3m": 230,
+    "courtyards": 11,
+    "assumed_9m": 3483,
+    "height_tag": 4
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

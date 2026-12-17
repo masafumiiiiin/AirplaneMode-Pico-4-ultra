@@ -1,0 +1,26 @@
+{
+  "airportId": "MNL",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/MNL",
+  "longitude": 121.019997,
+  "latitude": 14.5086,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "9bf87250143deb1047d7c00a3650bc378d28751c7142af49b9813f8d98beba29",
+  "plateauMaskSha256": null,
+  "meshSha256": "da172738b161ae85aa66db9145811e0aa113a29a15ffab5774144ea10bce943d",
+  "bytes": 49031804,
+  "chunks": 640,
+  "triangles": 1361852,
+  "stats": {
+    "skipped_open_building_ways": 2,
+    "building_polygons": 124578,
+    "assumed_9m": 123111,
+    "courtyards": 97,
+    "height_tag": 464,
+    "levels_times_3m": 1003,
+    "invalid_min_height_reset": 3
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

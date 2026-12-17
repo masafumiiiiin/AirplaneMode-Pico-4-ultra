@@ -1,0 +1,24 @@
+{
+  "airportId": "NBO",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/NBO",
+  "longitude": 36.928233,
+  "latitude": -1.318886,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "02692d8df4917ac133f78efd913da4603cb9fda71034d671aa128c20ad04d113",
+  "plateauMaskSha256": null,
+  "meshSha256": "1a7b494730241f33d28c3299d1abb99065e76a310b69c152f1d64b6d2403a6a0",
+  "bytes": 22462588,
+  "chunks": 389,
+  "triangles": 623874,
+  "stats": {
+    "building_polygons": 42856,
+    "assumed_9m": 41852,
+    "courtyards": 34,
+    "levels_times_3m": 282,
+    "height_tag": 722
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

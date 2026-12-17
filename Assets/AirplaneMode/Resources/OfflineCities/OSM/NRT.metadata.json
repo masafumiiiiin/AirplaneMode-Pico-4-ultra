@@ -1,0 +1,23 @@
+{
+  "airportId": "NRT",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/NRT",
+  "longitude": 140.388714,
+  "latitude": 35.76858,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "caf8167dcc3031a565c7a8368a3b347c4ebce78ca937d38de19b7cfa3be9bfcf",
+  "meshSha256": "97104ba3af3ddc985f61e84f09bc03b7b8cb4ace5dfbc9eaf78ddb495beed1b2",
+  "bytes": 2294336,
+  "chunks": 433,
+  "triangles": 63635,
+  "stats": {
+    "building_polygons": 4266,
+    "assumed_9m": 4143,
+    "courtyards": 16,
+    "levels_times_3m": 115,
+    "height_tag": 8
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}
