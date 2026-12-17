@@ -1,0 +1,66 @@
+{
+  "license": "CC0 1.0",
+  "licenseUrl": "https://docs.ambientcg.com/license/",
+  "sets": [
+    {
+      "asset": "Metal012",
+      "material": "SuitcaseShell",
+      "source": "https://ambientcg.com/a/Metal012",
+      "roughnessRange": [
+        0.4,
+        0.62
+      ],
+      "zipSha256": "c4792207f133357c6a6bfb008f6192b8691268fb0a2ca95b45825ac797e5028f"
+    },
+    {
+      "asset": "Metal051A",
+      "material": "SuitcaseMachined",
+      "source": "https://ambientcg.com/a/Metal051A",
+      "roughnessRange": [
+        0.26,
+        0.48
+      ],
+      "zipSha256": "a9165804feb3b40e5759e525be4e0692549d999b4af588e191f589b58a1a4534"
+    },
+    {
+      "asset": "Plastic001",
+      "material": "SuitcaseNavy",
+      "source": "https://ambientcg.com/a/Plastic001",
+      "roughnessRange": [
+        0.46,
+        0.71
+      ],
+      "zipSha256": "622134cc4a4280f60ddc340d86ebfcecb4d06d571849605bcdfde5736b720ff1"
+    },
+    {
+      "asset": "Rubber004",
+      "material": "SuitcaseRubber",
+      "source": "https://ambientcg.com/a/Rubber004",
+      "roughnessRange": [
+        0.64,
+        0.86
+      ],
+      "zipSha256": "d8933e73c3b983892209bb143ca4bc13a48e4d55720ab12f6e6a303c96c84a31"
+    },
+    {
+      "asset": "Metal034",
+      "material": "GlobeBrass",
+      "source": "https://ambientcg.com/a/Metal034",
+      "roughnessRange": [
+        0.35,
+        0.58
+      ],
+      "zipSha256": "f5b6324dc99379d21b696eb19f332bce89dacdfe8a9dbcb6938ba5fbc53db6bb"
+    },
+    {
+      "asset": "Metal034",
+      "material": "GlobeGoldTrim",
+      "source": "https://ambientcg.com/a/Metal034",
+      "roughnessRange": [
+        0.23,
+        0.46
+      ],
+      "zipSha256": "f5b6324dc99379d21b696eb19f332bce89dacdfe8a9dbcb6938ba5fbc53db6bb"
+    }
+  ]
+}
