@@ -1,0 +1,24 @@
+{
+  "airportId": "BNE",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/BNE",
+  "longitude": 153.11700439453125,
+  "latitude": -27.384199142456055,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "eaae6a94888b3da2d11ffe24181f9c6c252f997d0ea51570f7830fc033460105",
+  "plateauMaskSha256": null,
+  "meshSha256": "1ced502e6b20247a6d39722aacbd96d644c4e49784451d464ec3164bb73573bd",
+  "bytes": 2453256,
+  "chunks": 300,
+  "triangles": 68079,
+  "stats": {
+    "building_polygons": 2595,
+    "assumed_9m": 2449,
+    "courtyards": 6,
+    "levels_times_3m": 136,
+    "height_tag": 10
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

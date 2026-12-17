@@ -1,0 +1,23 @@
+{
+  "airportId": "CEB",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/CEB",
+  "longitude": 123.97974,
+  "latitude": 10.309261,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "1ed912b359dcd127d1277fb3fdffccbd6ac39dd085691b3858c7124812264575",
+  "meshSha256": "14368dacf39e6dc6d5d9fe7b603f2c9a937048d2013c089825dc9c7ed63fcc6c",
+  "bytes": 4258304,
+  "chunks": 427,
+  "triangles": 118191,
+  "stats": {
+    "building_polygons": 9664,
+    "assumed_9m": 9458,
+    "courtyards": 7,
+    "levels_times_3m": 187,
+    "height_tag": 19
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

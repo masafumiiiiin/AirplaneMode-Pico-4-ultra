@@ -1,0 +1,23 @@
+{
+  "airportId": "BUD",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/BUD",
+  "longitude": 19.262393,
+  "latitude": 47.43018,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "0760f17edbf23223a81bc84964ddb85ba63833f8b87a59d2ee891fdaea8e2f66",
+  "meshSha256": "5db1f3215d5dcf20224c116d9b585251ea99c636fdf0edbd3ad3bc22f209e574",
+  "bytes": 16771584,
+  "chunks": 522,
+  "triangles": 465761,
+  "stats": {
+    "building_polygons": 31950,
+    "assumed_9m": 31724,
+    "courtyards": 10,
+    "height_tag": 39,
+    "levels_times_3m": 187
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

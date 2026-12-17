@@ -1,0 +1,24 @@
+{
+  "airportId": "AUH",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/AUH",
+  "longitude": 54.649237,
+  "latitude": 24.440966,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "91e124d4683dbe8db13bd35b1d25af4157aee9f8de1e3ffbd57f42fdfafbf3b6",
+  "plateauMaskSha256": null,
+  "meshSha256": "3c1a1d70e130cac79ad485e040f56cd48a28c80835546d840f66b85d38b79f96",
+  "bytes": 2481316,
+  "chunks": 365,
+  "triangles": 68844,
+  "stats": {
+    "building_polygons": 4603,
+    "levels_times_3m": 130,
+    "courtyards": 25,
+    "assumed_9m": 4373,
+    "height_tag": 100
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

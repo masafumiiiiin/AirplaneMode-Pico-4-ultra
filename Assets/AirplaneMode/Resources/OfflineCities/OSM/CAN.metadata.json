@@ -1,0 +1,24 @@
+{
+  "airportId": "CAN",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/CAN",
+  "longitude": 113.299004,
+  "latitude": 23.392401,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "90e1070d63ab4c3e0b4b66fadf24bc4b624c17c9bce948efff1f1b84b97a0d0f",
+  "plateauMaskSha256": null,
+  "meshSha256": "7053427be9f0aaa7fed44b0ce82e418b74f7f8aea04cec2abede4eaa8d2f24d2",
+  "bytes": 603952,
+  "chunks": 167,
+  "triangles": 16739,
+  "stats": {
+    "building_polygons": 218,
+    "height_tag": 7,
+    "courtyards": 15,
+    "assumed_9m": 194,
+    "levels_times_3m": 17
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

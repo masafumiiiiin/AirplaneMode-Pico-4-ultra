@@ -1,0 +1,24 @@
+{
+  "airportId": "CJU",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/CJU",
+  "longitude": 126.492548,
+  "latitude": 33.512058,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "5887ff3d2b6b99fd5b0c29bf5e4b196a80c1755b5e6bb4b316c447e4755675fe",
+  "meshSha256": "5239cf4ed7d7d6859df9a97c1efc34f153610e285e30d57167f1f343cb038c36",
+  "bytes": 7634080,
+  "chunks": 254,
+  "triangles": 212001,
+  "stats": {
+    "building_polygons": 9685,
+    "assumed_9m": 8908,
+    "courtyards": 49,
+    "levels_times_3m": 761,
+    "height_tag": 16,
+    "invalid_min_height_reset": 3
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

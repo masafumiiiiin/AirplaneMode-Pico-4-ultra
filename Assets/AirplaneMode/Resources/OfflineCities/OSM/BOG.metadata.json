@@ -1,0 +1,24 @@
+{
+  "airportId": "BOG",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/BOG",
+  "longitude": -74.1469,
+  "latitude": 4.70159,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "9df28d548704a85405877d7741dc9b635f175649640a3d164090a0d1a2dc6595",
+  "plateauMaskSha256": null,
+  "meshSha256": "6f224d8de0682dc0014edf6b03412bba4b90310344c07dfe5012c61ffff08d1a",
+  "bytes": 3102548,
+  "chunks": 502,
+  "triangles": 86070,
+  "stats": {
+    "building_polygons": 5662,
+    "assumed_9m": 4712,
+    "courtyards": 34,
+    "levels_times_3m": 915,
+    "height_tag": 35
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

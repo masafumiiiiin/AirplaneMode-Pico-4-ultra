@@ -1,0 +1,24 @@
+{
+  "airportId": "CGK",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/CGK",
+  "longitude": 106.655998,
+  "latitude": -6.12557,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "1c851c1ac8e0fee88a32af1109f7e56ee9b6e9f6dfa7c782bb69a79cf7df0f8f",
+  "plateauMaskSha256": null,
+  "meshSha256": "8a5a7407159443a0203e61feb184e7f2804d3c5df6659306ee0bba7f58e91bc4",
+  "bytes": 17391912,
+  "chunks": 528,
+  "triangles": 482991,
+  "stats": {
+    "building_polygons": 44934,
+    "levels_times_3m": 150,
+    "courtyards": 57,
+    "assumed_9m": 44781,
+    "height_tag": 3
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

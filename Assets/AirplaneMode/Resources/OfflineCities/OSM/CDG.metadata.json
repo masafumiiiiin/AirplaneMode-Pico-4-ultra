@@ -1,0 +1,25 @@
+{
+  "airportId": "CDG",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/CDG",
+  "longitude": 2.554117,
+  "latitude": 49.00896,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "6ce637d02fb99737314f1c979b86d845d0ff543b697a409e075a1833560b0f34",
+  "plateauMaskSha256": null,
+  "meshSha256": "0e77853ad72c08d51c865c686a5729e16c5548669f5f487599b2182e9b0b81f4",
+  "bytes": 7144692,
+  "chunks": 411,
+  "triangles": 198372,
+  "stats": {
+    "building_polygons": 9468,
+    "assumed_9m": 9146,
+    "courtyards": 141,
+    "levels_times_3m": 95,
+    "height_tag": 227,
+    "invalid_min_height_reset": 1
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

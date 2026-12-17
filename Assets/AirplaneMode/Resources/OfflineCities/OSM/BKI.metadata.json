@@ -1,0 +1,24 @@
+{
+  "airportId": "BKI",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/BKI",
+  "longitude": 116.049324,
+  "latitude": 5.932743,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "d0779c0ef52c383ce9e817a16192a9dd2d0542b01fbadddcec58865a2d9ffa8a",
+  "plateauMaskSha256": null,
+  "meshSha256": "e3dc45b33c343c91f8407760a5b0ca8bde721fc64c60ab2649b5c67e8c2ae621",
+  "bytes": 5159468,
+  "chunks": 307,
+  "triangles": 143250,
+  "stats": {
+    "building_polygons": 7800,
+    "assumed_9m": 7066,
+    "courtyards": 3,
+    "levels_times_3m": 707,
+    "height_tag": 27
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

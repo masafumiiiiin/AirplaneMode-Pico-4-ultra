@@ -1,0 +1,23 @@
+{
+  "airportId": "ARN",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/ARN",
+  "longitude": 17.928829,
+  "latitude": 59.64849,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "69d588bc358143fc3ba7bc05b23835abef8c45c37bb64df178a9893ffbd9a567",
+  "meshSha256": "ad18917ed719ae2ca999b90a348eefd147736b320cfa1a80df2e7889e3d8c6ee",
+  "bytes": 1344048,
+  "chunks": 429,
+  "triangles": 37239,
+  "stats": {
+    "building_polygons": 2589,
+    "assumed_9m": 2467,
+    "courtyards": 0,
+    "levels_times_3m": 121,
+    "height_tag": 1
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

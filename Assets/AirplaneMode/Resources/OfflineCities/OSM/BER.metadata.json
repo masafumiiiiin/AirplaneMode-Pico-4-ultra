@@ -1,0 +1,24 @@
+{
+  "airportId": "BER",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/BER",
+  "longitude": 13.502341,
+  "latitude": 52.361738,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "47c8a57c02b1ce0f34f42dc71a804343d8ce209ed82541ab9d1360c7de14c1a8",
+  "meshSha256": "4feb1f85d5c028e07d052eebb361264454bd84a40ef46c6664754818d5ff464f",
+  "bytes": 5053332,
+  "chunks": 405,
+  "triangles": 140280,
+  "stats": {
+    "building_polygons": 8957,
+    "levels_times_3m": 1190,
+    "courtyards": 17,
+    "assumed_9m": 7634,
+    "height_tag": 133,
+    "invalid_min_height_reset": 5
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

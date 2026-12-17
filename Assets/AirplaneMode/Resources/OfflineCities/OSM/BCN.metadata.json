@@ -1,0 +1,24 @@
+{
+  "airportId": "BCN",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/BCN",
+  "longitude": 2.07846,
+  "latitude": 41.2971,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "08abbf97cfa5a79d308ee552756e9fd55c0516d639284ee7a9bf184fabee03b0",
+  "plateauMaskSha256": null,
+  "meshSha256": "74906786dd921d09476fe012e4425f6780f5b06f4bd73c11cb65ba75c4015c3f",
+  "bytes": 19882420,
+  "chunks": 419,
+  "triangles": 552196,
+  "stats": {
+    "building_polygons": 21932,
+    "assumed_9m": 3496,
+    "courtyards": 1663,
+    "levels_times_3m": 17187,
+    "height_tag": 1249
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

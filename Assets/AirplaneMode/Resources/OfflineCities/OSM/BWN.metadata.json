@@ -1,0 +1,23 @@
+{
+  "airportId": "BWN",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/BWN",
+  "longitude": 114.928001,
+  "latitude": 4.9442,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "7f65bff05271cbed2ea81d0dde9eda0d27398142c898b29d8232ef583c27d429",
+  "meshSha256": "803c642ed64f05d75adaf38b0edf902385bdb50b57b2337f209c617018de6173",
+  "bytes": 7545168,
+  "chunks": 543,
+  "triangles": 209467,
+  "stats": {
+    "building_polygons": 13164,
+    "levels_times_3m": 655,
+    "courtyards": 29,
+    "assumed_9m": 12508,
+    "height_tag": 1
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

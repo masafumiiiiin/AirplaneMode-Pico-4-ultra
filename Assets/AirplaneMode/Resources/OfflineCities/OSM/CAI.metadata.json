@@ -1,0 +1,24 @@
+{
+  "airportId": "CAI",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/CAI",
+  "longitude": 31.396694,
+  "latitude": 30.111534,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "850d0964c61914bdfc2b2338a4dac7703b3adcb49274a48aef5770f9ff756cf7",
+  "plateauMaskSha256": null,
+  "meshSha256": "c88d2030cbb20b0d1595243b4ae311e7c9ab0aa73890c0371b5487ca2c4039f6",
+  "bytes": 1065560,
+  "chunks": 259,
+  "triangles": 29541,
+  "stats": {
+    "building_polygons": 1506,
+    "assumed_9m": 1483,
+    "courtyards": 3,
+    "levels_times_3m": 21,
+    "height_tag": 2
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

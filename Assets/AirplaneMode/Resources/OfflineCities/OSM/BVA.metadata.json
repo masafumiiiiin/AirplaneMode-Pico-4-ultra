@@ -1,0 +1,24 @@
+{
+  "airportId": "BVA",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/BVA",
+  "longitude": 2.11278,
+  "latitude": 49.454399,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "ecb27b13953a22c99c43e8115f921a83ee24ba0d669344e086722493687c3c06",
+  "plateauMaskSha256": null,
+  "meshSha256": "9d1ac479c0488c1cb7e44964d0f8aee34103c7ff92a1bf85f1c497a87adb65b9",
+  "bytes": 18732612,
+  "chunks": 369,
+  "triangles": 520268,
+  "stats": {
+    "building_polygons": 31221,
+    "assumed_9m": 30843,
+    "courtyards": 31,
+    "levels_times_3m": 273,
+    "height_tag": 105
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

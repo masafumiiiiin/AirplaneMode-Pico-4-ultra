@@ -1,0 +1,23 @@
+{
+  "airportId": "BKK",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/BKK",
+  "longitude": 100.747002,
+  "latitude": 13.6811,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "f3ae751aedb93f7e46c08998f27fb096979920822b71e861b7aa4affa442a47e",
+  "meshSha256": "3cfa526c7953db3a2f4342757733004434dc97bd89aa254aba7e2043fcf5a86d",
+  "bytes": 931448,
+  "chunks": 316,
+  "triangles": 25803,
+  "stats": {
+    "building_polygons": 1988,
+    "assumed_9m": 1800,
+    "courtyards": 2,
+    "levels_times_3m": 187,
+    "height_tag": 1
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}
