@@ -1,0 +1,24 @@
+{
+  "airportId": "ZRH",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/ZRH",
+  "longitude": 8.548056,
+  "latitude": 47.458056,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "97f025418d306d52febba404df89b2218bb3baf5870f4d475e40f4f646c00217",
+  "meshSha256": "a997e3a573be7583da7fc44cef58d9662f962b65c3a8e84be2027ddacc474d85",
+  "bytes": 10666924,
+  "chunks": 563,
+  "triangles": 296178,
+  "stats": {
+    "building_polygons": 15073,
+    "assumed_9m": 12908,
+    "courtyards": 40,
+    "levels_times_3m": 2019,
+    "height_tag": 146,
+    "invalid_min_height_reset": 11
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

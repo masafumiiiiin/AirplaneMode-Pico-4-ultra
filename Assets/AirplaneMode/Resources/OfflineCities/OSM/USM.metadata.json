@@ -1,0 +1,23 @@
+{
+  "airportId": "USM",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/USM",
+  "longitude": 100.061996,
+  "latitude": 9.54779,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "db01b1e24613ee2db3782068d55f6bc5b8d3f135a7badd7863c44ef7b35a5341",
+  "meshSha256": "6f58abf1a81ea3ce623970a13d46675c523f477183c2707455f447e746ea37b9",
+  "bytes": 1413900,
+  "chunks": 201,
+  "triangles": 39230,
+  "stats": {
+    "building_polygons": 3268,
+    "assumed_9m": 1968,
+    "courtyards": 2,
+    "levels_times_3m": 1258,
+    "height_tag": 42
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

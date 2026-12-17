@@ -1,0 +1,23 @@
+{
+  "airportId": "VTE",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/VTE",
+  "longitude": 102.566692,
+  "latitude": 17.985052,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "c7aded596923b33de72081eb3e4dbce9afa754fbf9ef0c41e0d75d2abf3cefb9",
+  "meshSha256": "1b414e9abbdccbd6068f31ad57385008b56310fe31702379210ca7c174f2af1a",
+  "bytes": 6922684,
+  "chunks": 317,
+  "triangles": 192226,
+  "stats": {
+    "building_polygons": 11887,
+    "assumed_9m": 11770,
+    "courtyards": 9,
+    "levels_times_3m": 116,
+    "height_tag": 1
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

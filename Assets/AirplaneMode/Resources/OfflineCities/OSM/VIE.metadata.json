@@ -1,0 +1,23 @@
+{
+  "airportId": "VIE",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/VIE",
+  "longitude": 16.5697,
+  "latitude": 48.110298,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "2f8e1f62129b18f815a94f29b619be7a38759b727701b6d7dcb93ccc17f50be3",
+  "meshSha256": "5a09238b55ef61f5c14c53aaf7582e64b0e76285fe127f0159c67bbd43ca8d31",
+  "bytes": 4122740,
+  "chunks": 334,
+  "triangles": 114446,
+  "stats": {
+    "building_polygons": 6596,
+    "assumed_9m": 6124,
+    "courtyards": 9,
+    "levels_times_3m": 373,
+    "height_tag": 99
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

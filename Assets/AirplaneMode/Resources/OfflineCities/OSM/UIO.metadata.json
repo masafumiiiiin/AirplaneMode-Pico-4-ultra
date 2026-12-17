@@ -1,0 +1,24 @@
+{
+  "airportId": "UIO",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/UIO",
+  "longitude": -78.354306,
+  "latitude": -0.125399,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "e8e407778da611f0c27954a5ae6c2d643d227422f5f1fb530dac3acb4218d622",
+  "plateauMaskSha256": null,
+  "meshSha256": "e65cd2d04aa3213994abd65746a2799f7d45d22e98688a15d138d8760449d73a",
+  "bytes": 442008,
+  "chunks": 129,
+  "triangles": 12249,
+  "stats": {
+    "building_polygons": 918,
+    "assumed_9m": 907,
+    "courtyards": 0,
+    "levels_times_3m": 10,
+    "height_tag": 1
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

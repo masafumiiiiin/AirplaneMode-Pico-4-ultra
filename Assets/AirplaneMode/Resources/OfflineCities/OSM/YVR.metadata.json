@@ -1,0 +1,24 @@
+{
+  "airportId": "YVR",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/YVR",
+  "longitude": -123.183998,
+  "latitude": 49.193901,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "8dbd29cb0abc3859201f628d8b733db5ee2634f330b7bea9f2429be6f7197e70",
+  "plateauMaskSha256": null,
+  "meshSha256": "adee3408bd441d259c6c221bbb4c05638054b9ea9df92be73c6df7c14d7fe3f1",
+  "bytes": 16172092,
+  "chunks": 380,
+  "triangles": 449140,
+  "stats": {
+    "building_polygons": 25085,
+    "assumed_9m": 18597,
+    "courtyards": 28,
+    "levels_times_3m": 2390,
+    "height_tag": 4098
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

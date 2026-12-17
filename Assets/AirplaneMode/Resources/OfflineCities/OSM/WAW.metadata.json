@@ -1,0 +1,24 @@
+{
+  "airportId": "WAW",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/WAW",
+  "longitude": 20.9671,
+  "latitude": 52.165699,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "921c67071c8167fac7289db0b959a1e839074ff8365a10c90f13bf22caefcd14",
+  "meshSha256": "b7a6f3dfc20c6b1313d5959dad113c4b7db49a0a7b4088aec04d4ce1fb03d2f2",
+  "bytes": 33347404,
+  "chunks": 623,
+  "triangles": 926178,
+  "stats": {
+    "building_polygons": 34678,
+    "levels_times_3m": 31924,
+    "courtyards": 64,
+    "height_tag": 356,
+    "assumed_9m": 2398,
+    "invalid_min_height_reset": 14
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

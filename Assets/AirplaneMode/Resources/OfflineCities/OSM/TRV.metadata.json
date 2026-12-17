@@ -1,0 +1,24 @@
+{
+  "airportId": "TRV",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/TRV",
+  "longitude": 76.920029,
+  "latitude": 8.481889,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "c761ed44cdd577efcf4e56d53f8069ce8db70151dcfd463422799cdaf51dca0a",
+  "meshSha256": "1099b4d352bc5987ebf7f901a09a4f7c01d4253f7b321d991a3297454ab685ae",
+  "bytes": 26159264,
+  "chunks": 436,
+  "triangles": 726549,
+  "stats": {
+    "skipped_open_building_ways": 16,
+    "building_polygons": 60461,
+    "assumed_9m": 60014,
+    "courtyards": 17,
+    "height_tag": 293,
+    "levels_times_3m": 154
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}

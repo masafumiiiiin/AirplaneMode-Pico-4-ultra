@@ -1,0 +1,23 @@
+{
+  "airportId": "XMN",
+  "kind": "osm",
+  "resourcePath": "OfflineCities/OSM/XMN",
+  "longitude": 118.127454,
+  "latitude": 24.543889,
+  "radiusMetres": 4500.0,
+  "originHeight": 0,
+  "sourceSha256": "5e34c11c7392a280c430d0a53bc5262e98ab20925cc23a2eec9cff1fa4c44652",
+  "plateauMaskSha256": null,
+  "meshSha256": "c1405e661034f962721de48f399f71bcae9df30ed81fdce958531e4fd733f340",
+  "bytes": 1577444,
+  "chunks": 358,
+  "triangles": 43738,
+  "stats": {
+    "building_polygons": 2136,
+    "assumed_9m": 2109,
+    "courtyards": 26,
+    "levels_times_3m": 27
+  },
+  "attribution": "OpenStreetMap contributors | ODbL 1.0 | edited",
+  "assumptions": "Buildings only; flat roofs and local ground; tags/levels*3m/default9m; no photographic textures or DEM"
+}
