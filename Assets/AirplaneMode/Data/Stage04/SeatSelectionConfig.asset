@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23b3c61bc4e3f7f4695d877a5677bbec, type: 3}
+  m_Name: SeatSelectionConfig
+  m_EditorClassIdentifier: Assembly-CSharp::AirplaneMode.CheckIn.SeatSelectionConfig
+  frontFraction: 0.25
+  midFraction: 0.5
+  rearFraction: 0.75
+  sideOffsetMetres: 0.014
+  headSafetyBoundaryMetres: 0.25
+  defaultRegion: 1
+  defaultSide: 0
+  reducedMotion: 0
+  markerMoveSeconds: 0.25

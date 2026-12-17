@@ -1,0 +1,19 @@
+{
+  "airports": [
+    {"iata":"DXB","airportName":"Dubai International Airport","city":"Dubai","country":"United Arab Emirates","latitude":25.249790,"longitude":55.370992},
+    {"iata":"CDG","airportName":"Paris Charles de Gaulle Airport","city":"Paris","country":"France","latitude":49.008960,"longitude":2.554117},
+    {"iata":"FRA","airportName":"Frankfurt Airport","city":"Frankfurt","country":"Germany","latitude":50.026706,"longitude":8.558350},
+    {"iata":"MUC","airportName":"Munich Airport","city":"Munich","country":"Germany","latitude":48.353802,"longitude":11.786100},
+    {"iata":"ICN","airportName":"Incheon International Airport","city":"Seoul","country":"South Korea","latitude":37.469101,"longitude":126.450996},
+    {"iata":"SIN","airportName":"Singapore Changi Airport","city":"Singapore","country":"Singapore","latitude":1.350190,"longitude":103.994003},
+    {"iata":"KUL","airportName":"Kuala Lumpur International Airport","city":"Kuala Lumpur","country":"Malaysia","latitude":2.745580,"longitude":101.709999},
+    {"iata":"NRT","airportName":"Narita International Airport","city":"Tokyo","country":"Japan","latitude":35.768580,"longitude":140.388714}
+  ],
+  "routes": [
+    {"id":"DXB-CDG","airline":"Emirates","aircraft":"Airbus A380-800","from":"DXB","to":"CDG","publishedDurationMinutes":455,"durationSource":"https://www.emirates.com/english/destinations/dxb/cdg/flights-from-dubai-to-paris/"},
+    {"id":"FRA-MUC","airline":"Lufthansa","aircraft":"Unverified sample aircraft","from":"FRA","to":"MUC","publishedDurationMinutes":55,"durationSource":"https://www.lufthansa.com/lhg/de/en/o-d/cy-cy/frankfurt-munich"},
+    {"id":"FRA-ICN","airline":"Lufthansa","aircraft":"Unverified sample aircraft","from":"FRA","to":"ICN","publishedDurationMinutes":680,"durationSource":"https://www.lufthansa.com/lhg/kr/en/o-d/cy-cy/frankfurt-seoul"},
+    {"id":"SIN-KUL","airline":"Singapore Airlines","aircraft":"Unverified sample aircraft","from":"SIN","to":"KUL","publishedDurationMinutes":70,"durationSource":"https://www.singaporeair.com/sg/en/plan-travel/destinations/flights-to-kuala-lumpur/"},
+    {"id":"SIN-NRT","airline":"Singapore Airlines","aircraft":"Unverified sample aircraft","from":"SIN","to":"NRT","publishedDurationMinutes":420,"durationSource":"https://www.singaporeair.com/sg/en/plan-travel/destinations/flights-to-tokyo/"}
+  ]
+}

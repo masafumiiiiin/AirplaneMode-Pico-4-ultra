@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8a238c343b280a49bd7fbb215121291, type: 3}
+  m_Name: FlightSelectionDataSettings
+  m_EditorClassIdentifier: AirplaneMode.FlightSelection::AirplaneMode.FlightSelection.FlightSelectionDataSettings
+  routeCatalog: {fileID: 4900000, guid: da1510ee8a5be6d41a8fbf4f94a647f4, type: 3}
+  enableDemoInEditor: 0
+  cacheFileName: flight-routes-v2.json
+  preferValidatedCache: 1
+  offlineReferenceOnly: 1
+  referenceLibraryFileName: flight-reference-library.json
+  minimumFocusMinutes: 20
+  maximumFocusMinutes: 720
+  defaultFocusMinutes: 25
+  toleranceRatio: 0.1
+  toleranceCapMinutes: 15
+  candidateCount: 10

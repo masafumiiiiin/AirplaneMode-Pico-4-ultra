@@ -1,0 +1,22 @@
+[Ll]ibrary/
+[Tt]emp/
+[Ll]ogs/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Uu]ser[Ss]ettings/
+[Rr]eports/
+.vs/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.lock
+!Packages/packages-lock.json
+
+# Local SDK restore copies may contain prior project credentials.
+/Docs/PassportV4/Restoration/Phase06-Batch05-OfflineCities/LegacyCesium/
+
+# Local restoration copies can include prior Inspector credentials.
+/Docs/PassportV4/Restoration/Phase06-Batch06-SnowCity/

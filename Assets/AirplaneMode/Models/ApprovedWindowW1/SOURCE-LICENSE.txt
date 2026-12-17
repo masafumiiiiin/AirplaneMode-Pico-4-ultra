@@ -1,0 +1,10 @@
+Airplane Window · Blendkit W1
+Source: https://www.blendkit.com/asset-gallery-detail/7250f009-c88a-4cca-bc7f-1d09f4e65541/
+Asset base ID: 7250f009-c88a-4cca-bc7f-1d09f4e65541
+Version ID: 8a7390a7-c4de-4f30-b231-f06552881f00
+Author display name in public metadata: Nobody
+License: BlenderKit / Blendkit Royalty Free
+Terms: https://www.blendkit.com/docs/licenses/
+Retrieved: 2026-12-12
+Original .blend retained in Tools/SourceAssets/W1. Do not redistribute as a standalone asset library.
+Changes: mesh names, FBX axis conversion, smoothed normals, additional reduced LOD1. Glass surface is used as a stencil aperture, frame and handle retain opaque PBR material. No upstream image textures were present in the source.

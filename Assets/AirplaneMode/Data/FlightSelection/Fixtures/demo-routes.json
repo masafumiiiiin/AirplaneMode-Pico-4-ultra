@@ -1,0 +1,27 @@
+{
+  "demoData": true,
+  "airports": [
+    {"airportId":"SIN","cityId":"SIN_CITY","name":"Changi","latitude":1.3502,"longitude":103.9940},
+    {"airportId":"XSP","cityId":"SIN_CITY","name":"Seletar","latitude":1.4169,"longitude":103.8670},
+    {"airportId":"KUL","cityId":"KUL_CITY","name":"Kuala Lumpur","latitude":2.7456,"longitude":101.7100},
+    {"airportId":"SZB","cityId":"KUL_CITY","name":"Sultan Abdul Aziz Shah","latitude":3.1306,"longitude":101.5493},
+    {"airportId":"PEN","cityId":"PEN_CITY","name":"Penang","latitude":5.2971,"longitude":100.2768},
+    {"airportId":"CGK","cityId":"JKT_CITY","name":"Soekarno-Hatta","latitude":-6.1256,"longitude":106.6559},
+    {"airportId":"CDG","cityId":"PAR_CITY","name":"Charles de Gaulle","latitude":49.0090,"longitude":2.5541}
+  ],
+  "cities": [
+    {"cityId":"SIN_CITY","name":"Singapore","countryCode":"SG","continentId":"Asia","latitude":1.3521,"longitude":103.8198,"airportIds":["SIN","XSP"],"searchAliases":["新加坡","樟宜","亚洲"]},
+    {"cityId":"KUL_CITY","name":"Kuala Lumpur","countryCode":"MY","continentId":"Asia","latitude":3.1390,"longitude":101.6869,"airportIds":["KUL","SZB"],"searchAliases":["吉隆坡","马来西亚","亚洲"]},
+    {"cityId":"PEN_CITY","name":"Penang","countryCode":"MY","continentId":"Asia","latitude":5.4141,"longitude":100.3288,"airportIds":["PEN"],"searchAliases":["槟城","马来西亚","亚洲"]},
+    {"cityId":"JKT_CITY","name":"Jakarta","countryCode":"ID","continentId":"Asia","latitude":-6.2088,"longitude":106.8456,"airportIds":["CGK"],"searchAliases":["雅加达","印度尼西亚","印尼","亚洲"]},
+    {"cityId":"PAR_CITY","name":"Paris","countryCode":"FR","continentId":"Europe","latitude":48.8566,"longitude":2.3522,"airportIds":["CDG"],"searchAliases":["巴黎","法国","欧洲"]}
+  ],
+  "routes": [
+    {"routeId":"DEMO-SIN-KUL-65","originAirportId":"SIN","destinationAirportId":"KUL","referenceDurationMinutes":65,"durationType":"demoSynthetic","sourceName":"Airplane Mode test fixture","sourceUrlOrDatasetId":"fixture:stage01","retrievedAtUtc":"2026-12-04T00:00:00Z"},
+    {"routeId":"DEMO-XSP-SZB-70","originAirportId":"XSP","destinationAirportId":"SZB","referenceDurationMinutes":70,"durationType":"demoSynthetic","sourceName":"Airplane Mode test fixture","sourceUrlOrDatasetId":"fixture:stage01","retrievedAtUtc":"2026-12-04T00:00:00Z"},
+    {"routeId":"DEMO-SIN-PEN-80","originAirportId":"SIN","destinationAirportId":"PEN","referenceDurationMinutes":80,"durationType":"demoSynthetic","sourceName":"Airplane Mode test fixture","sourceUrlOrDatasetId":"fixture:stage01","retrievedAtUtc":"2026-12-04T00:00:00Z"},
+    {"routeId":"DEMO-SIN-CGK-105","originAirportId":"SIN","destinationAirportId":"CGK","referenceDurationMinutes":105,"durationType":"demoSynthetic","sourceName":"Airplane Mode test fixture","sourceUrlOrDatasetId":"fixture:stage01","retrievedAtUtc":"2026-12-04T00:00:00Z"},
+    {"routeId":"DEMO-SIN-CDG-780","originAirportId":"SIN","destinationAirportId":"CDG","referenceDurationMinutes":780,"durationType":"demoSynthetic","sourceName":"Airplane Mode test fixture","sourceUrlOrDatasetId":"fixture:stage01","retrievedAtUtc":"2026-12-04T00:00:00Z"}
+  ]
+}
+
